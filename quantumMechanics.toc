@@ -1,8 +1,6 @@
 \xpginauxfiletrue 
 \selectlanguage *{urdu}
 \contentsline {chapter}{دیباچہ}{ix}{}%
-\contentsline {chapter}{ دیباچہ}{viii}{}%
-\contentsline {chapter}{پہلی کتاب کا دیباچہ}{x}{}%
 \contentsline {chapter}{\numberline {\farsidigits {1}}تفاعل موج}{\farsidigits {1}}{}%
 \contentsline {section}{\numberline {\farsidigits {1}.\farsidigits {1}}مساوات شروڈنگر}{\farsidigits {1}}{}%
 \contentsline {section}{\numberline {\farsidigits {1}.\farsidigits {2}}شماریاتی مفہوم}{\farsidigits {2}}{}%
@@ -35,8 +33,10 @@
 \contentsline {section}{\numberline {\farsidigits {3}.\farsidigits {5}}اصول عدم یقینیت}{\farsidigits {107}}{}%
 \contentsline {subsection}{\numberline {\farsidigits {3}.\farsidigits {5}.\farsidigits {1}}اصول عدم یقینیت کا ثبوت}{\farsidigits {107}}{}%
 \contentsline {subsection}{\numberline {\farsidigits {3}.\farsidigits {5}.\farsidigits {2}}اقل عدم یقینیت کا موجی اکٹھ}{\farsidigits {110}}{}%
-\contentsline {subsection}{\numberline {\farsidigits {3}.\farsidigits {5}.\farsidigits {3}}توانائی و وقت اصول عدم یقینیت}{\farsidigits {110}}{}%
+\contentsline {subsection}{\numberline {\farsidigits {3}.\farsidigits {5}.\farsidigits {3}}توانائی و وقت کا اصول عدم یقینیت}{\farsidigits {110}}{}%
 \contentsline {section}{\numberline {\farsidigits {3}.\farsidigits {6}}ڈیراک علامتیت}{\farsidigits {115}}{}%
+\contentsline {chapter}{ دیباچہ}{\farsidigits {90}}{}%
+\contentsline {chapter}{پہلی کتاب کا دیباچہ}{\farsidigits {90}}{}%
 \contentsline {chapter}{\numberline {\farsidigits {4}}تین ابعادی کوانٹائی میکانیات}{\farsidigits {127}}{}%
 \contentsline {section}{\numberline {\farsidigits {4}.\farsidigits {1}}کروی محدد میں مساوات شروڈنگر}{\farsidigits {127}}{}%
 \contentsline {subsection}{\numberline {\farsidigits {4}.\farsidigits {1}.\farsidigits {1}}علیحدگی متغیرات}{\farsidigits {129}}{}%
