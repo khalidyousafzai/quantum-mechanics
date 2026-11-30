@@ -1735,12 +1735,23 @@ This file is placed in    khalid\.local\share\gtksourceview-3.0\language-specs\k
 <keyword>پایہ</keyword>
 <keyword>پایے</keyword>
 <keyword>پیوند</keyword>
+<keyword>کنبہ</keyword>
+<keyword>کنبے</keyword>
+<keyword>گردونواح</keyword>
+<keyword>حذف</keyword>
+<keyword>موضع</keyword>
+<keyword>مواضع</keyword>
+<keyword>مدعا</keyword>
+<keyword>وجود</keyword>
 
         </context>
 
     <context id="kFem" style-ref="kFeminine">
 <keyword>مونث</keyword>
 <keyword>اساس</keyword>
+<keyword>اصل</keyword>
+<keyword>قید</keyword>
+<keyword>یاد</keyword>
 <keyword>گراوٹ</keyword>
 <keyword>الجھن</keyword>
 <keyword>جان</keyword>
@@ -2664,6 +2675,9 @@ This file is placed in    khalid\.local\share\gtksourceview-3.0\language-specs\k
 	<keyword>سمتیے</keyword>
 	<keyword>سمتیات</keyword>
 	<keyword>سمتیوں</keyword>
+	<keyword>عددیہ</keyword>
+	<keyword>عددیے</keyword>
+	<keyword>عددیوں</keyword>
 	<keyword>وسطانیہ</keyword>
 	<keyword>دباؤ</keyword>
 	<keyword>بہاؤ</keyword>
@@ -2687,6 +2701,7 @@ This file is placed in    khalid\.local\share\gtksourceview-3.0\language-specs\k
 	<keyword>ارتعاشات</keyword>
 	<keyword>انحراف</keyword>
 	<keyword>طیف</keyword>
+	<keyword>طیوف</keyword>
 	<keyword>مشاہدہ</keyword>
 	<keyword>مشاہدے</keyword>
 	<keyword>مشاہدوں</keyword>
@@ -2801,6 +2816,7 @@ This file is placed in    khalid\.local\share\gtksourceview-3.0\language-specs\k
 	<keyword>صفروں</keyword>
 	<keyword>انعطاف</keyword>
 <keyword>تفاعل</keyword>
+<keyword>تفاعلوں</keyword>
 <keyword>تفاعلات</keyword>
 <keyword>تفرق</keyword>
 <keyword>تفارق</keyword>
@@ -2838,6 +2854,7 @@ This file is placed in    khalid\.local\share\gtksourceview-3.0\language-specs\k
 	<keyword>برقی رو</keyword>
 	<keyword>وصف</keyword>
 	<keyword>تعویض</keyword>
+<keyword>دقّت</keyword>
 	<keyword>منشورات</keyword>
 	<keyword>سرعت</keyword>
 	<keyword>خطیت</keyword>
@@ -2865,6 +2882,8 @@ This file is placed in    khalid\.local\share\gtksourceview-3.0\language-specs\k
 	<keyword>ہیملٹنیاں</keyword>
 	<keyword>ہیملٹنیے</keyword>
 	<keyword>فضا</keyword>
+	<keyword>فضائیں</keyword>
+	<keyword>فضاؤں</keyword>
 	<keyword>شماریات</keyword>
 	<keyword>طبیعیات</keyword>
 	<keyword>قدر</keyword>
@@ -3291,7 +3310,7 @@ This file is placed in    khalid\.local\share\gtksourceview-3.0\language-specs\k
     <keyword>کثیر\s+الاضلاع</keyword>
     <keyword>قطع\s+زائد</keyword>
     <keyword>قطع\s+مکافی</keyword>
-    <keyword>لیگرینج\s+ضاربین</keyword>
+    <keyword>لگرانج\s+ضاربین</keyword>
     <keyword>چو\s+سطحہ</keyword>
     <keyword>نلکی\s+محدد</keyword>
     <keyword>کروی\s+محدد</keyword>
@@ -3320,12 +3339,21 @@ This file is placed in    khalid\.local\share\gtksourceview-3.0\language-specs\k
 <keyword>طول\s+موج</keyword>
 <keyword>موجی\s+اکٹھ</keyword>
 <keyword>جوڑی\s+دار</keyword>
+<keyword>مشخَّص\s+حال</keyword>
+<keyword>مشخَّص\s+احوال</keyword>
+    <keyword>امتیازی\s+تفاعل</keyword>
+    <keyword>امتیازی\s+تفاعلات</keyword>
+    <keyword>گرام\s+و\s+شمد</keyword>
 </context>
 
 <context id="kTechFeminineCoinedMulti" style-ref="kTechnicalFeminineCoined">
-    <keyword>ترکیب\s+لیگرینج\s+ضاربین</keyword>
+    <keyword>ترکیب\s+لگرانج\s+ضاربین</keyword>
     <keyword>کثافتِ\s+دائری\s+سیلان</keyword>
     <keyword>کثیر\s+رکنی</keyword>
+    <keyword>امتیازی\s+قیمت</keyword>
+    <keyword>امتیازی\s+قیمتیں</keyword>
+    <keyword>امتیازی\s+قیمتوں</keyword>
+    <keyword>امتیازی\s+قیمت\s+مساوات</keyword>
     <keyword>سرنگ\s+زنی</keyword>
     <keyword>سمتیہ\s+فضا</keyword>
     <keyword>کوانٹائی\s+میکانیات</keyword>
@@ -3454,6 +3482,13 @@ This file is placed in    khalid\.local\share\gtksourceview-3.0\language-specs\k
 	<keyword>ڈیراک </keyword>
 	<keyword>ہلبرٹ </keyword>
 	<keyword>ہرمشی</keyword>
+	<keyword>تشخُّص</keyword>
+	<keyword>سمتاویہ</keyword>
+	<keyword>سمتاویے</keyword>
+	<keyword>سمتاویوں</keyword>
+	<keyword>تفاعلیہ</keyword>
+	<keyword>تفاعلیے</keyword>
+	<keyword>تفاعلیوں</keyword>
 
         </context>
 
@@ -3464,6 +3499,8 @@ This file is placed in    khalid\.local\share\gtksourceview-3.0\language-specs\k
  <context id="kTechFeminineCoined" style-ref="kTechnicalFeminineCoined">
 	<keyword>تعیّنیت</keyword>
 	<keyword>ہیت</keyword>
+	<keyword>سمتاویات</keyword>
+	<keyword>تفاعلیات</keyword>
 	<keyword>ہیتیں</keyword>
 	<keyword>تغیریت</keyword>
 	<keyword>ضربیات</keyword>
