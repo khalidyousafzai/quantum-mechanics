@@ -1192,6 +1192,8 @@ This file is placed in    khalid\.local\share\gtksourceview-3.0\language-specs\k
 <keyword>چپو</keyword>
 <keyword>ہمراہ</keyword>
 <keyword>احاطہ</keyword>
+<keyword>احاطے</keyword>
+<keyword>احاطوں</keyword>
 <keyword>نظارہ</keyword>
 <keyword>مترادف</keyword>
 <keyword>تکون</keyword>
@@ -1743,6 +1745,7 @@ This file is placed in    khalid\.local\share\gtksourceview-3.0\language-specs\k
 <keyword>مواضع</keyword>
 <keyword>مدعا</keyword>
 <keyword>وجود</keyword>
+<keyword>توسّط</keyword>
 
         </context>
 
@@ -1750,6 +1753,8 @@ This file is placed in    khalid\.local\share\gtksourceview-3.0\language-specs\k
 <keyword>مونث</keyword>
 <keyword>اساس</keyword>
 <keyword>اصل</keyword>
+<keyword>پیروی</keyword>
+<keyword>تحریر</keyword>
 <keyword>قید</keyword>
 <keyword>یاد</keyword>
 <keyword>گراوٹ</keyword>
@@ -2845,6 +2850,8 @@ This file is placed in    khalid\.local\share\gtksourceview-3.0\language-specs\k
 <keyword>تخمینے</keyword>
 <keyword>تخمینوں</keyword>
 <keyword>شوارز</keyword>
+<keyword>صحن</keyword>
+<keyword>لیژانڈر</keyword>
 
         </context>
 
@@ -2905,6 +2912,8 @@ This file is placed in    khalid\.local\share\gtksourceview-3.0\language-specs\k
 	<keyword>چوکھٹ</keyword>
 	<keyword>قوسین</keyword>
 	<keyword>گردش</keyword>
+	<keyword>گردشہ</keyword>
+	<keyword>گردشے</keyword>
 	<keyword>روایت</keyword>
 	<keyword>تابعیت</keyword>
 	<keyword>استعداد</keyword>
@@ -3349,6 +3358,7 @@ This file is placed in    khalid\.local\share\gtksourceview-3.0\language-specs\k
 <context id="kTechFeminineCoinedMulti" style-ref="kTechnicalFeminineCoined">
     <keyword>ترکیب\s+لگرانج\s+ضاربین</keyword>
     <keyword>کثافتِ\s+دائری\s+سیلان</keyword>
+    <keyword>معیار\s+حرکت\s+فضا</keyword>
     <keyword>کثیر\s+رکنی</keyword>
     <keyword>امتیازی\s+قیمت</keyword>
     <keyword>امتیازی\s+قیمتیں</keyword>
@@ -3489,6 +3499,9 @@ This file is placed in    khalid\.local\share\gtksourceview-3.0\language-specs\k
 	<keyword>تفاعلیہ</keyword>
 	<keyword>تفاعلیے</keyword>
 	<keyword>تفاعلیوں</keyword>
+	<keyword>حرکیہ</keyword>
+	<keyword>حرکیے</keyword>
+	<keyword>حرکیوں</keyword>
 
         </context>
 

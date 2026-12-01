@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999995 (TeX Live 2023/Debian) (preloaded format=xelatex 2026.6.2)  29 NOV 2026 15:30
+This is XeTeX, Version 3.141592653-2.6-0.999995 (TeX Live 2023/Debian) (preloaded format=xelatex 2026.6.2)  1 DEC 2026 14:12
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1629,9 +1629,9 @@ Package: verbatim 2023-11-06 v1.5v LaTeX2e package for verbatim enhancements
 Package: catchfile 2019/12/09 v1.8 Catch the contents of a file (HO)
 )
 \verbatim@out=\write5
-runsystem(touch w18-test-20261129930.tex)...disabled (restricted).
+runsystem(touch w18-test-2026121852.tex)...disabled (restricted).
 
-runsystem(rm -f w18-test-20261129930.tex)...disabled (restricted).
+runsystem(rm -f w18-test-2026121852.tex)...disabled (restricted).
 
 runsystem(rm -f "quantumMechanics.gnuploterrors")...disabled (restricted).
 
@@ -1670,8 +1670,14 @@ Package: newfile 2009/09/03 v1.0c Output and input files
 Writing index file quantumMechanics.idx
 (./quantumMechanics.aux (./tex/quantumPreface.aux) (./tex/prefaceFirstBook.aux)
 (./tex/quantumTheWaveFunction.aux)
-(./tex/quantumMechanicsTime_independentSchrodingerEquation.aux)
-(./tex/quantumFormalism.aux) (./tex/quantumMechanicsInThreeDimensions.aux
+(./tex/quantumMechanicsTime_independentSchrodingerEquation.aux
+
+LaTeX Warning: Label `footdir@97' multiply defined.
+
+
+LaTeX Warning: Label `footdir@98' multiply defined.
+
+) (./tex/quantumFormalism.aux) (./tex/quantumMechanicsInThreeDimensions.aux
 
 LaTeX Warning: Label `footdir@483' multiply defined.
 
@@ -1877,7 +1883,13 @@ LaTeX Font Info:    Font shape `U/msb/m/n' will be
 (Font)              scaled to size 7.91925pt on input line 5.
 LaTeX Font Info:    Font shape `U/msb/m/n' will be
 (Font)              scaled to size 6.25204pt on input line 5.
- [3]
+
+
+LaTeX Font Warning: Font shape `TU/JameelNooriNastaleeq(0)/b/n' undefined
+(Font)              using `TU/JameelNooriNastaleeq(0)/m/n' instead on input lin
+e 26.
+
+[3]
 LaTeX Font Info:    Font shape `TU/JameelNooriNastaleeq(2)/m/sl' in size <10> n
 ot available
 (Font)              Font shape `TU/JameelNooriNastaleeq(2)/m/it' tried instead 
@@ -1889,52 +1901,23 @@ LaTeX Font Info:    Font shape `TU/JameelNooriNastaleeq(2)/m/it' will be
 \openout7 = `quantumMechanics.toc'.
 
  [7]
-\openout2 = `./tex/quantumFormalism.aux'.
+\openout2 = `./tex/quantumTheWaveFunction.aux'.
 
- (./tex/quantumFormalism.tex
-[90
-
-
-
-
-
-
-
-
-
-]
-باب \farsidigits{3}.
+ (./tex/quantumTheWaveFunction.tex
+باب \farsidigits{1}.
 LaTeX Font Info:    Font shape `TU/JameelNooriNastaleeq(2)/m/n' will be
-(Font)              scaled to size 20.74pt on input line 3.
+(Font)              scaled to size 20.74pt on input line 7.
 LaTeX Font Info:    Font shape `TU/JameelNooriNastaleeq(2)/b/n' will be
-(Font)              scaled to size 20.74pt on input line 3.
+(Font)              scaled to size 20.74pt on input line 7.
 LaTeX Font Info:    Font shape `TU/JameelNooriNastaleeq(2)/b/n' will be
-(Font)              scaled to size 24.88pt on input line 3.
+(Font)              scaled to size 24.88pt on input line 7.
 LaTeX Font Info:    Font shape `TU/JameelNooriNastaleeq(2)/m/n' will be
-(Font)              scaled to size 14.4pt on input line 6.
+(Font)              scaled to size 14.4pt on input line 8.
 LaTeX Font Info:    Font shape `TU/JameelNooriNastaleeq(2)/b/n' will be
-(Font)              scaled to size 14.4pt on input line 6.
-
-Underfull \hbox (badness 10000) in paragraph at lines 7--8
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 گزشتہ دو ابواب میں سادہ ہارمونی نظام کے چن
-د دلچسپ خواص ہماری نظروں سے گزرے۔ان میں سے بعض مخصوص مخفیے کے ”ناگہاں“ خدوخال ت
-ھے ( مثلاً[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 7--8
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 ہارمونی مرتعش میں توانائی کی سطحوں میں جفت
- فاصلے) ، جبکہ باقی (مثلاً عدم یقینیت کا اصول اور ساکن احوال کا تعامد) زیادہ عم
-ومی معلوم ہوتے ہیں، جنہیں ایک[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 7--8
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 ہی مرتبہ ثابت کرنا مفید ہوگا۔ اس کو مد نظر
- رکھتے ہوئے اس باب میں نظریے کو زیادہ مضبوط روپ میں پیش کیا جائے گا۔ یہاں کوئی 
-نئی بات نہیں کی جائے گی[]
- []
-
+(Font)              scaled to size 14.4pt on input line 8.
+LaTeX Info: Redefining \rmfamily on input line 9.
+LaTeX Info: Redefining \sffamily on input line 9.
+LaTeX Info: Redefining \ttfamily on input line 9.
 LaTeX Font Info:    Font shape `TU/AASameerSagarNastaleeqBold(0)/m/n' will be
 (Font)              scaled to size 10.0pt on input line 9.
 LaTeX Font Info:    Font shape `TU/JameelNooriNastaleeq(2)/m/n' will be
@@ -1956,1980 +1939,1418 @@ LaTeX Info: Redefining \sffamily on input line 9.
 LaTeX Info: Redefining \ttfamily on input line 9.
 LaTeX Font Info:    Font shape `TU/JameelNooriNastaleeq(0)/m/n' will be
 (Font)              scaled to size 8.0pt on input line 9.
-LaTeX Info: Redefining \rmfamily on input line 9.
-LaTeX Info: Redefining \sffamily on input line 9.
-LaTeX Info: Redefining \ttfamily on input line 9.
-LaTeX Info: Redefining \rmfamily on input line 9.
-LaTeX Info: Redefining \sffamily on input line 9.
-LaTeX Info: Redefining \ttfamily on input line 9.
 
 Underfull \hbox (badness 10000) in paragraph at lines 9--10
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 کوانٹائی نظریہ کا دارومدار \TU/JameelNoo
-riNastaleeq(2)/m/n/9 تفاعل موج \TU/JameelNooriNastaleeq(2)/b/n/10 اور \TU/Jamee
-lNooriNastaleeq(2)/m/n/9 عاملین \TU/JameelNooriNastaleeq(2)/b/n/10 کے تصور پر م
-بنی ہے۔ نظام کے حال کو تفاعل موج ظاہر کرتا ہے جبکہ قابل مشاہدہ کو عاملین ظاہر ک
-رتے ہیں۔ تفاعل[]
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 فرض کریں محور $\OML/zplm/m/it/10 x$ \TU/Ja
+meelNooriNastaleeq(2)/b/n/10 پر رہنے کا پابند ایک ذرہ ، جس کی کمیت $\OML/zplm/m
+/it/10 m$ \TU/JameelNooriNastaleeq(2)/b/n/10 ہو، پر قوت $\OML/zplm/m/it/10 F\OT
+1/zplm/m/n/10 (\OML/zplm/m/it/10 x\OT1/ppl/m/n/10 , \OML/zplm/m/it/10 t\OT1/zpl
+m/m/n/10 )$ \TU/JameelNooriNastaleeq(2)/b/n/10 عمل کرتی ہے (شکل [][]۱.۱[][][])۔
+ کلاسیکی میکانیات میں اس ذرے کا مقام[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 9--10
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 موج، ریاضیاتی طور پر، تصوراتی \TU/AASameer
-SagarNastaleeqBold(0)/m/n/10 سمتیات[][][][] \TU/JameelNooriNastaleeq(2)/b/n/10 
-کی تعریفی شرائط پر پورا اترتے ہیں؛ جبکہ عاملین ان پر \TU/AASameerSagarNastaleeq
-Bold(0)/m/n/10 خطی تبادلہ[][][][] \TU/JameelNooriNastaleeq(2)/b/n/10 کا عمل کرت
-ے ہیں۔ یوں کوانٹائی میکانیات کی[]
+Underfull \hbox (badness 3250) in paragraph at lines 9--10
+[]$\OML/zplm/m/it/10 x\OT1/zplm/m/n/10 (\OML/zplm/m/it/10 t\OT1/zplm/m/n/10 )$ 
+\TU/JameelNooriNastaleeq(2)/b/n/10 کسی بھی وقت $\OML/zplm/m/it/10 t$ \TU/Jameel
+NooriNastaleeq(2)/b/n/10 پر متعین کرنا درکار ہوتا ہے۔ ذرے کا مقام جاننے کے بعد 
+ہم اس کا اسراع، سرعت $\OML/zplm/m/it/10 v \OT1/zplm/m/n/10 = []$\TU/JameelNoori
+Nastaleeq(2)/b/n/10 ، \TU/AASameerSagarNastaleeqBold(0)/m/n/10 حرکیہ [][][][][]
+ \TU/JameelNooriNastaleeq(2)/b/n/10 (معیار حرکت)[]
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 33.
+LaTeX Info: Redefining \sffamily on input line 33.
+LaTeX Info: Redefining \ttfamily on input line 33.
+LaTeX Info: Redefining \rmfamily on input line 33.
+LaTeX Info: Redefining \sffamily on input line 33.
+LaTeX Info: Redefining \ttfamily on input line 33.
+
+Underfull \hbox (badness 10000) in paragraph at lines 33--34
+[][]\TU/JameelNooriNastaleeq(2)/b/n/10 کوانٹائی میکانیات اس مسئلے کو بالکل مختل
+ف انداز سے دیکھتی ہے۔ اب ہم ذرے کے \TU/AASameerSagarNastaleeqBold(0)/m/n/10 تفا
+عل موج[][][][] \TU/JameelNooriNastaleeq(2)/b/n/10 ، جس کی علامت $\OT1/zplm/m/n/
+10 ^^I(\OML/zplm/m/it/10 x\OT1/ppl/m/n/10 , \OML/zplm/m/it/10 t\OT1/zplm/m/n/10
+ )$ \TU/JameelNooriNastaleeq(2)/b/n/10 ہے، \TU/AASameerSagarNastaleeqBold(0)/m/
+n/10 مساوات[]
+ []
+
+[1
+
+
+
+
+
+
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 40--42
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 مساوات شروڈنگر، نیوٹن کے دوسرے قانون کا مم
+اثل کردار ادا کرتی ہے۔ دی گئی ابتدائی معلومات ( عموماً $\OT1/zplm/m/n/10 ^^I(\O
+ML/zplm/m/it/10 x\OT1/ppl/m/n/10 , 0\OT1/zplm/m/n/10 )$ \TU/JameelNooriNastalee
+q(2)/b/n/10 ) استعمال کرتے ہوئے مساوات[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 11--12
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 مجھے خدشہ ہے کہ یہاں مستعمل خطی الجبرا س
-ے آپ واقف نہیں ہوں گے۔ سمتیہ$\OMS/zplm/m/n/10 j\OML/zplm/m/it/10 ^^K\OMS/zplm/m
-/n/10 i$ \TU/JameelNooriNastaleeq(2)/b/n/10 کو $\OML/zplm/m/it/10 N$ \TU/Jameel
-NooriNastaleeq(2)/b/n/10 بُعدی فضا میں کسی مخصوص اکائی متعامد اساس کے لحاظ سے[]
-
- []
-
-LaTeX Info: Redefining \rmfamily on input line 20.
-LaTeX Info: Redefining \sffamily on input line 20.
-LaTeX Info: Redefining \ttfamily on input line 20.
-[91]
-LaTeX Info: Redefining \rmfamily on input line 25.
-LaTeX Info: Redefining \sffamily on input line 25.
-LaTeX Info: Redefining \ttfamily on input line 25.
-
-Underfull \hbox (badness 10000) in paragraph at lines 24--26
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 خطی تبادلات ، $\OML/zplm/m/it/10 T$\TU/Jam
-eelNooriNastaleeq(2)/b/n/10 ، کو (کسی مخصوص اساس کے لحاظ سے ) \TU/AASameerSagar
-NastaleeqBold(0)/m/n/10 قوالب[][][][] \TU/JameelNooriNastaleeq(2)/b/n/10 سے ظاہ
-ر کیا جاتا ہے، جو قالبی ضرب کے سادہ قواعد کے تحت سمتیات پر عمل کرتے ([]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 40.
-LaTeX Info: Redefining \sffamily on input line 40.
-LaTeX Info: Redefining \ttfamily on input line 40.
-
-Underfull \hbox (badness 10000) in paragraph at lines 39--41
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 کوانٹائی میکانیات میں زیر استعمال ”سمتیات“
- ( زیادہ تر) تفاعلات ہوتے ہیں ، جو لامتناہی بُعدی فضا میں بستے ہیں۔ انہیں $\OML
-/zplm/m/it/10 N$ \TU/JameelNooriNastaleeq(2)/b/n/10 رکنی قالبی علامت سے ظاہر[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 39--41
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 کرنا موزوں نہیں ہوگا ، اور متناہی ابعاد می
-ں اچھا رویہ رکھنے والے ریاضیاتی اعمال، لامتناہی ابعاد میں پریشان کن ثابت ہو سکت
-ے ہیں۔ ( اس کی بنیادی وجہ یہ ہے کہ[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 39--41
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 مساوات [][]۳.۲[][] []کا متناہی مجموعہ ہر ص
-ورت موجود ہوتا ہے،البتہ، لامتناہی مجموعہ یا تکمل، عدم ارتکاز کا شکار ہو سکتا ہے
-، اور ایسی صورت میں اندرونی ضرب غیر موجود[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 39--41
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 ہوگی لہٰذا اندرونی ضرب پر مبنی کوئی بھی دل
-یل مشکوک ہوگی۔) یوں اگرچہ مستعمل خطی الجبرا کی زیادہ تر اصطلاحات اور علامتیت سے
- آپ واقف ہوں گے، تاہم[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 42--43
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 متغیر $\OML/zplm/m/it/10 x$ \TU/JameelNo
-oriNastaleeq(2)/b/n/10 کے تمام تفاعلات مل کر سمتیہ فضا قائم کرتے ہیں، جو ہمارے 
-مقصد کے لیے ضرورت سے زیادہ بڑی فضا ہے۔ کسی بھی ممکنہ طبیعی حال کو ظاہر کرنے[]
+Underfull \hbox (badness 10000) in paragraph at lines 40--42
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 شروڈنگر، مستقبل کے تمام اوقات کے لیے، $\OT
+1/zplm/m/n/10 ^^I(\OML/zplm/m/it/10 x\OT1/ppl/m/n/10 , \OML/zplm/m/it/10 t\OT1/
+zplm/m/n/10 )$ \TU/JameelNooriNastaleeq(2)/b/n/10 کا تعین کرتی ہے، جیسے کلاسیکی
+ میکانیات میں تمام مستقبل اوقات کے لیے قاعدہ نیوٹن $\OML/zplm/m/it/10 x\OT1/zpl
+m/m/n/10 (\OML/zplm/m/it/10 t\OT1/zplm/m/n/10 )$[]
  []
 
 LaTeX Info: Redefining \rmfamily on input line 46.
 LaTeX Info: Redefining \sffamily on input line 46.
 LaTeX Info: Redefining \ttfamily on input line 46.
-LaTeX Info: Redefining \rmfamily on input line 50.
-LaTeX Info: Redefining \sffamily on input line 50.
-LaTeX Info: Redefining \ttfamily on input line 50.
-LaTeX Info: Redefining \rmfamily on input line 50.
-LaTeX Info: Redefining \sffamily on input line 50.
-LaTeX Info: Redefining \ttfamily on input line 50.
+
+Underfull \hbox (badness 10000) in paragraph at lines 46--47
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 کہ اس کے نام سے ظاہر ہے) فضا میں پھیلا ہُو
+ا ہوتا ہے۔ کسی بھی لمحے $\OML/zplm/m/it/10 t$ \TU/JameelNooriNastaleeq(2)/b/n/1
+0 پر یہ متغیر $\OML/zplm/m/it/10 x$ \TU/JameelNooriNastaleeq(2)/b/n/10 کا تفاعل
+ ہو گا۔ تفاعل ایک ذرے کی حالت کو کس طرح بیان کر پائے گا،[]
+ []
+
+
+Underfull \hbox (badness 1394) in paragraph at lines 46--47
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 اس کا جواب تفاعل موج کا \TU/AASameerSagarN
+astaleeqBold(0)/m/n/10 شماریاتی مفہوم[][][][] \TU/JameelNooriNastaleeq(2)/b/n/1
+0 پیش کر کے جناب بارن نے دیا ، جس کے تحت لمحہ $\OML/zplm/m/it/10 t$ \TU/JameelN
+ooriNastaleeq(2)/b/n/10 پر نقطہ $\OML/zplm/m/it/10 x$ \TU/JameelNooriNastaleeq(
+2)/b/n/10 پر ذرہ پائے جانے کا احتمال $\OMS/zplm/m/n/10 j\OT1/zplm/m/n/10 ^^I(\O
+ML/zplm/m/it/10 x\OT1/ppl/m/n/10 , \OML/zplm/m/it/10 t\OT1/zplm/m/n/10 )\OMS/zp
+lm/m/n/10 j[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 ہو[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 56--56
+[][][] \TU/JameelNooriNastaleeq(2)/b/n/10 لمحہ $\OML/zplm/m/it/10 t$ \TU/Jameel
+NooriNastaleeq(2)/b/n/10 پر $\OML/zplm/m/it/10 a$ \TU/JameelNooriNastaleeq(2)/b
+/n/10 اور $\OML/zplm/m/it/10 b$ \TU/JameelNooriNastaleeq(2)/b/n/10 کے[][]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 56--56
+[][][] \TU/JameelNooriNastaleeq(2)/b/n/10 لمحہ $\OML/zplm/m/it/10 t$ \TU/Jameel
+NooriNastaleeq(2)/b/n/10 پر $\OML/zplm/m/it/10 a$ \TU/JameelNooriNastaleeq(2)/b
+/n/10 اور $\OML/zplm/m/it/10 b$ \TU/JameelNooriNastaleeq(2)/b/n/10 کے[][]
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 57.
+LaTeX Info: Redefining \sffamily on input line 57.
+LaTeX Info: Redefining \ttfamily on input line 57.
+
+Underfull \hbox (badness 10000) in paragraph at lines 56--58
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 احتمال $\OMS/zplm/m/n/10 j\OT1/zplm/m/n/10
+ ^^I\OMS/zplm/m/n/10 j[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی ترسیم کے نیچے ر
+قبے کے برابر ہو گا۔ شکل [][]۱.۲[][] []میں دکھائے گئے تفاعل موج کے مطابق، ذرہ نق
+طہ $\OML/zplm/m/it/10 A$ \TU/JameelNooriNastaleeq(2)/b/n/10 کے قریب پائے جانے ک
+ا امکان سب[]
+ []
+
+Package pgfplots info on input line 66: fill between: activating layered graphi
+cs
+\pgf@layerbox@axis background=\box146
+\pgf@layerboxsaved@axis background=\box147
+\pgf@layerbox@axis grid=\box148
+\pgf@layerboxsaved@axis grid=\box149
+\pgf@layerbox@axis ticks=\box150
+\pgf@layerboxsaved@axis ticks=\box151
+\pgf@layerbox@axis lines=\box152
+\pgf@layerboxsaved@axis lines=\box153
+\pgf@layerbox@axis tick labels=\box154
+\pgf@layerboxsaved@axis tick labels=\box155
+\pgf@layerbox@pre main=\box156
+\pgf@layerboxsaved@pre main=\box157
+\pgf@layerbox@axis descriptions=\box158
+\pgf@layerboxsaved@axis descriptions=\box159
+\pgf@layerbox@axis foreground=\box160
+\pgf@layerboxsaved@axis foreground=\box161
+Package pgfplots info on input line 66: Setting layers 'axis background,axis gr
+id,axis ticks,axis lines,axis tick labels,pre main,main,axis descriptions,axis 
+foreground'...
+
+Underfull \hbox (badness 10000) in paragraph at lines 70--70
+[][]\TU/JameelNooriNastaleeq(2)/b/n/10 شكل ۱.۲: |ایک عمومی تفاعل موج۔ نقطہ $\OM
+L/zplm/m/it/10 a$ \TU/JameelNooriNastaleeq(2)/b/n/10 اور $\OML/zplm/m/it/10 b$ 
+\TU/JameelNooriNastaleeq(2)/b/n/10 کے درمیان ذرہ پایا جانے کا احتمال ، سایہ دار
+ رقبے سے ظاہر ہوتا ہے۔نقطہ $\OML/zplm/m/it/10 A$ \TU/JameelNooriNastaleeq(2)/b/
+n/10 کے قریب ذرہ پایا جانے کا[]
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 73.
+LaTeX Info: Redefining \sffamily on input line 73.
+LaTeX Info: Redefining \ttfamily on input line 73.
+
+Underfull \hbox (badness 10000) in paragraph at lines 73--74
+[][]\TU/JameelNooriNastaleeq(2)/b/n/10 شماریاتی مفہوم کی بدولت اس نظریے سے ذرے 
+کے بارے میں تمام قابل حصول معلومات (یعنی اس کا تفاعل موج) جاننے کے باوجود ہم کو
+ئی سادہ تجربہ کر کے[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 73--74
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 ذرے کا مقام یا کوئی دیگر متغیر، ٹھیک ٹھیک 
+معلوم کرنے سے قاصر رہتے ہیں۔ کوانٹائی میکانیات ہمیں تمام ممکنہ نتائج کی صرف شما
+ریاتی معلومات فراہم کر سکتی[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 75--76
+[][]\TU/JameelNooriNastaleeq(2)/b/n/10 فرض کریں کہ ہم تجربہ کر کے معلوم کرتے ہی
+ں کہ ایک ذرہ مقام $\OML/zplm/m/it/10 C$ \TU/JameelNooriNastaleeq(2)/b/n/10 پر [
+][] واقع ہے۔ اب سوال پیدا ہوتا ہے کہ پیمائش سے فوراً قبل یہ ذرہ کہاں ہوتا ہو گا
+؟ اس[]
+ []
+
+
+LaTeX Font Warning: Font shape `TU/AASameerSagarNastaleeqBold(0)/b/n' undefined
+
+(Font)              using `TU/AASameerSagarNastaleeqBold(0)/m/n' instead on inp
+ut line 80.
+
+LaTeX Info: Redefining \rmfamily on input line 81.
+LaTeX Info: Redefining \sffamily on input line 81.
+LaTeX Info: Redefining \ttfamily on input line 81.
+
+Underfull \hbox (badness 10000) in paragraph at lines 81--84
+[][]\TU/JameelNooriNastaleeq(2)/m/n/9 ذرہ مقام $\OML/zplm/m/it/9 C$ \TU/JameelN
+ooriNastaleeq(2)/m/n/9 پر تھا۔ \TU/JameelNooriNastaleeq(2)/b/n/10 یعنی ذرہ مقام
+ $\OML/zplm/m/it/10 C$ \TU/JameelNooriNastaleeq(2)/b/n/10 پر تھا، اسی لئے تجربے
+ سے یہی جواب حاصل ہُوا۔یہ ایک معقول جواب ہے جس کی آئن شٹائن[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 81--84
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 بھی وکالت کرتے تھے۔ اگر یہ درست ہو تب کوان
+ٹائی میکانیات ایک نامکمل نظریہ ہو گی کیونکہ ذرہ دراصل نقطہ $\OML/zplm/m/it/10 C
+$ \TU/JameelNooriNastaleeq(2)/b/n/10 پر ہی تھا اور کوانٹائی میکانیات[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 81--84
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 ہے۔ ان کے مطابق کسی بھی لمحے پر ذرے کا مقا
+م غیر معین نہیں تھا بلکہ یہ صرف تجربہ کرنے والے کو معلوم نہیں تھا۔ یوں $\OT1/zp
+lm/m/n/10 ^^I$ \TU/JameelNooriNastaleeq(2)/b/n/10 مکمل کہانی بیان[]
+ []
+
+[2]
+LaTeX Font Info:    Font shape `TU/AASameerSagarNastaleeqBold(0)/b/n' will be
+(Font)              scaled to size 10.0pt on input line 84.
+LaTeX Info: Redefining \rmfamily on input line 85.
+LaTeX Info: Redefining \sffamily on input line 85.
+LaTeX Info: Redefining \ttfamily on input line 85.
+
+Underfull \hbox (badness 10000) in paragraph at lines 85--86
+[][]\TU/JameelNooriNastaleeq(2)/m/n/9 ذرہ حقیقتاً کہیں پر بھی نہیں تھا۔ \TU/Jam
+eelNooriNastaleeq(2)/b/n/10 پیمائشی عمل ذرے کو مجبور کرتا ہے کہ وہ ایک مقام پر 
+”ظاہر ہو جائے“ (ہمیں اس بارے میں سوال[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 85--86
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 کرنے کی اجازت نہیں کہ ذرہ مقام $\OML/zplm/
+m/it/10 C$ \TU/JameelNooriNastaleeq(2)/b/n/10 کو کیوں منتخب کرتا ہے)۔ ”مشاہدہ و
+ہ عمل ہے جو نہ صرف پیمائش میں خلل ڈالتا ہے بلکہ یہ وہ پیمائشی نتیجہ بھی[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 85--86
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 پیدا کرتا ہے جس کی پیمائش کی جاتی ہے۔ پیما
+ئشی عمل ذرے کو مجبور کرتا ہے کہ وہ کسی مخصوص مقام کو اختیار کرے۔“ ہم ذرے کو کسی
+ ایک مقام کو[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 85--86
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 منتخب کرنے پر مجبور کرتے ہیں۔ یہ تصور، جو 
+\TU/AASameerSagarNastaleeqBold(0)/b/n/10 کوپن ہیگن مفہوم[][][][] \TU/JameelNoor
+iNastaleeq(2)/b/n/10 کہلاتا ہے ، جناب بوہر اور ان کے ساتھیوں سے منسوب ہے۔ ماہری
+ن طبیعیات[]
+ []
+
+
+Underfull \hbox (badness 2181) in paragraph at lines 85--86
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 میں یہ تصور سب سے زیادہ مقبول ہے۔اگر یہ تص
+ور درست ہو تب پیمائشی عمل ایک انوکھا عمل ہے جو نصف صدی سے زائد عرصے کے بحث و مب
+احثے[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 90--91
+[][]\TU/JameelNooriNastaleeq(2)/m/n/9 جواب دینے سے گریز کریں۔ \TU/JameelNooriNa
+staleeq(2)/b/n/10 یہ سوچ اتنی بیوقوفانہ نہیں جتنی نظر آتی ہے۔ چونکہ کسی ذرے کا 
+مقام جاننے کے لیے آپ کو ایک تجربہ کرنا[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 90--91
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 ہو گا، اور تجربے کے نتائج سے ”تجربے سے قبل
+ نتائج “ حاصل نہیں کیے جا سکتے۔ چونکہ کوئی بھی تجربہ ماضی کا حال نہیں بتا پاتا 
+، لہٰذا ماضی کے بارے[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 90--91
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 میں بات کرنی بے معنی ہے۔ کئی دہائیوں تک ،ع
+موماً ماہر طبیعیات، آپ کو پہلے روایت پسند نقطہ نظر پیش کرتے، اور اگر آپ اس پر ی
+قین کرنے سے[]
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 93.
+LaTeX Info: Redefining \sffamily on input line 93.
+LaTeX Info: Redefining \ttfamily on input line 93.
 LaTeX Font Info:    Font shape `TU/AASameerSagarNastaleeqBold(0)/m/n' will be
-(Font)              scaled to size 8.0pt on input line 50.
+(Font)              scaled to size 8.0pt on input line 93.
 
-Underfull \hbox (badness 10000) in paragraph at lines 50--50
-[]\TU/JameelNooriNastaleeq(0)/m/n/8 ہلبرٹ فضا ہو گی۔ چونکہ $\OML/zplm/m/it/8 L[
-]$ \TU/JameelNooriNastaleeq(0)/m/n/8 کوانٹائی میکانیات کا اکھاڑا ہے لہٰذا ماہر 
-طبیعیات اسی کو”ہلبرٹ فضا“ کہتے ہیں۔ ویسے یہاں لفظ \TU/AASameerSagarNastaleeqBol
-d(0)/m/n/8 مکمل \TU/JameelNooriNastaleeq(0)/m/n/8 سے مراد یہ ہے کہ ہلبرٹ فضا کے
- تفاعلات کی ہر کوشی ترتیب جس[]
+Underfull \hbox (badness 10000) in paragraph at lines 93--93
+[][][]\TU/JameelNooriNastaleeq(0)/m/n/8 یہ فقرہ کچھ زیادہ مثالی ہے۔چند نظریاتی 
+اور تجرباتی مسائل باقی ہیں جن میں سے چند پر میں باب [][]۱۲[][] []میں تبصرہ کروں
+ گا۔ایسے غیر مقامی خفیہ متغیر نظریات اور دیگر بناوٹیں مثلاً \TU/AASameerSagarNa
+staleeqBold(0)/m/n/8 متعدد دنیاوں[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 50--50
-[]\TU/JameelNooriNastaleeq(0)/m/n/8 تفاعل پر مرتکز ہو، وہ اسی فضا میں پایا جائے
-؛ اس میں کوئی ”سوراخ“ نہیں پایا جاتا، جیسا کہ تمام حقیقی اعداد کے سلسلہ میں کوئ
-ی سوراخ نہیں پایا جاتا (اس کے برعکس،مثلاً، تمام کثیر رکنیوں کی فضا میں اور[]
+Underfull \hbox (badness 10000) in paragraph at lines 93--94
+[][][] \TU/JameelNooriNastaleeq(2)/b/n/10 تک تینوں مکتب ہائے فکر کے حامی موجود 
+تھے ۔ تاہم ، اسی سال جان بل نے ثابت کیا کہ تجربے سے قبل ذرے کا ٹھیک ایک مقام پر
+ ہونے یا نہ ہونے کا[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 50--50
-[]\TU/JameelNooriNastaleeq(0)/m/n/8 تمام ناطق اعداد کے سلسلہ میں یقیناً سوراخ پ
-ائے جاتے ہیں)۔فضا کی مکملیت کا تفاعلات کے سلسلہ کی مکملیت کے ساتھ (ایک ہی لفظ ا
-ستعمال کیے جانے کے باوجود) کوئی تعلق نہیں۔ تفاعلات کی مکملیت[]
+Underfull \hbox (badness 5331) in paragraph at lines 93--94
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 نتائج پر قابل مشاہدہ اثر ہو گا (ظاہر ہے کہ
+ ہمیں یہ مقام معلوم نہیں ہو گا)۔ اس ثبوت نے لا ادری سوچ کو غلط ثابت کیا اور ممک
+ن بنایا کہ تجربہ کر کے فیصلہ کیا جائے[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 49--51
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 مل کر( اس سے بہت چھوٹی) سمتیہ فضا قائم کرت
-ے ہیں ( سوال [][]۳.۱[][][]-ا دیکھیں)۔ ریاضی دان اسے $\OML/zplm/m/it/10 L[]\OT1/
-zplm/m/n/10 (\OML/zplm/m/it/10 a\OT1/ppl/m/n/10 , \OML/zplm/m/it/10 b\OT1/zplm/
-m/n/10 )$ \TU/JameelNooriNastaleeq(2)/b/n/10 جبکہ ماہر طبیعیات اسے \TU/AASameer
-SagarNastaleeqBold(0)/m/n/10 ہلبرٹ فضا[][][][]\TU/JameelNooriNastaleeq(2)/b/n/1
-0 کہتے[][][]
- []
-
-[92]
-LaTeX Info: Redefining \rmfamily on input line 58.
-LaTeX Info: Redefining \sffamily on input line 58.
-LaTeX Info: Redefining \ttfamily on input line 58.
-LaTeX Info: Redefining \rmfamily on input line 58.
-LaTeX Info: Redefining \sffamily on input line 58.
-LaTeX Info: Redefining \ttfamily on input line 58.
-LaTeX Info: Redefining \rmfamily on input line 58.
-LaTeX Info: Redefining \sffamily on input line 58.
-LaTeX Info: Redefining \ttfamily on input line 58.
-LaTeX Info: Redefining \rmfamily on input line 58.
-LaTeX Info: Redefining \sffamily on input line 58.
-LaTeX Info: Redefining \ttfamily on input line 58.
-
-Underfull \hbox (badness 10000) in paragraph at lines 57--59
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 اگر $\OML/zplm/m/it/10 f$ \TU/JameelNooriN
-astaleeq(2)/b/n/10 اور $\OML/zplm/m/it/10 g$ \TU/JameelNooriNastaleeq(2)/b/n/10
- دونوں مربع تکمل پذیر ہوں ( یعنی دونوں ہلبرٹ فضا میں پائے جاتے ہوں)، تب ہم ضمان
-ت کے ساتھ کہہ سکتے ہیں کہ ان کی اندرونی ضرب[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 62.
-LaTeX Info: Redefining \sffamily on input line 62.
-LaTeX Info: Redefining \ttfamily on input line 62.
-LaTeX Info: Redefining \rmfamily on input line 62.
-LaTeX Info: Redefining \sffamily on input line 62.
-LaTeX Info: Redefining \ttfamily on input line 62.
-
-Underfull \hbox (badness 10000) in paragraph at lines 61--63
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 آپ تصدیق کر سکتے ہیں کہ مساوات [][]۳.۶[][]
- []اندرونی ضرب کی تمام شرائط پر پوری اترتی ہے (سوال [][]۳.۱[][][]-ب)۔ بالخصوص د
-رج ذیل تعلق ضرور ذہن نشین رکھیں[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 70.
-LaTeX Info: Redefining \sffamily on input line 70.
-LaTeX Info: Redefining \ttfamily on input line 70.
-
-Underfull \hbox (badness 10000) in paragraph at lines 70--70
-[][][]\TU/JameelNooriNastaleeq(0)/m/n/8 ایسے تفاعل کے لیے کیا کہا جا سکتا ہے جو
- چند مخصوص تنہا نقاط کے علاوہ ہر مقام پر صفر ہو؟ اگرچہ تفاعل معدوم نہیں لیکن تک
-مل (مساوات [][]۳.۹[][][]) اب بھی معدوم ہو گا۔ اگر آپ کو اس بات پر[]
+Underfull \hbox (badness 10000) in paragraph at lines 93--94
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 کہ حقیقت پسند سوچ درست ہے یا روایت پسند سو
+چ۔ اس پر کتاب کے آخر میں بات کی جائے گی جب آپ کی علمی فکر اتنی بڑھ چکی ہو گی کہ
+ آپ کو جان بل کی[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 70--70
-[]\TU/JameelNooriNastaleeq(0)/m/n/8 تشویش ہو تو آپ کو ریاضی پڑھنی چاہیے۔ طبیعیا
-ت میں ایسے گھمبیر تفاعلات نہیں پائے جاتے، تاہم ہلبرٹ فضا میں ایسے دو تفاعلات، ج
-ن کے مربع تکمل برابر ہوں، کو معادل تصور کیا جاتا ہے۔فنی طور پر[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 72.
-LaTeX Info: Redefining \sffamily on input line 72.
-LaTeX Info: Redefining \ttfamily on input line 72.
-LaTeX Info: Redefining \rmfamily on input line 72.
-LaTeX Info: Redefining \sffamily on input line 72.
-LaTeX Info: Redefining \ttfamily on input line 72.
-LaTeX Info: Redefining \rmfamily on input line 72.
-LaTeX Info: Redefining \sffamily on input line 72.
-LaTeX Info: Redefining \ttfamily on input line 72.
-
-Underfull \hbox (badness 5802) in paragraph at lines 72--73
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 ایک تفاعل اس صورت میں  \TU/AASameerSagar
-NastaleeqBold(0)/m/n/10 اکائی شدہ[][][][] \TU/JameelNooriNastaleeq(2)/b/n/10 کہ
-لاتا ہے جب اس کی اپنی ہی ساتھ اندرونی ضرب ایک $\OT1/zplm/m/n/10 (\OT1/ppl/m/n/1
-0 1\OT1/zplm/m/n/10 )$ \TU/JameelNooriNastaleeq(2)/b/n/10 کے برابر ہو؛ دو تفاعل
-ات اس صورت میں \TU/AASameerSagarNastaleeqBold(0)/m/n/10 متعامد[][][][][]
+Underfull \hbox (badness 10000) in paragraph at lines 93--94
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 دلیل سمجھ میں آ سکے گی۔ یہاں اتنا بتانا کا
+فی ہو گا کہ تجربات روایت پسند سوچ کی درستگی کی تصدیق کرتے ہیں[][]۔ یوں تجربے سے
+ قبل ذرہ ٹھیک کسی ایک مقام پر[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 72--73
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 ہوں گے جب ان کی اندرونی ضرب صفر $\OT1/zplm
-/m/n/10 (\OT1/ppl/m/n/10 0\OT1/zplm/m/n/10 )$ \TU/JameelNooriNastaleeq(2)/b/n/1
-0 ہو؛ اور تفاعلات کا سلسلہ$\OMS/zplm/m/n/10 f\OML/zplm/m/it/10 f[]\OMS/zplm/m/n
-/10 g$ \TU/JameelNooriNastaleeq(2)/b/n/10 اس صورت میں \TU/AASameerSagarNastalee
-qBold(0)/m/n/10 اکائی متعامد[][][][] \TU/JameelNooriNastaleeq(2)/b/n/10 ہوگا جب
- تمام تفاعلات (درج ذیل[]
+Underfull \hbox (badness 10000) in paragraph at lines 93--94
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 نہیں پایا جاتا، جیسا جھیل میں موج ایک نقطے
+ پر نہیں پائی جاتی۔ پیمائشی عمل ذرے کو ایک مخصوص عدد اختیار کرنے پر مجبور کرتے 
+ہوئے ایک مخصوص نتیجہ پیدا[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 76.
-LaTeX Info: Redefining \sffamily on input line 76.
-LaTeX Info: Redefining \ttfamily on input line 76.
-[93]
-LaTeX Info: Redefining \rmfamily on input line 84.
-LaTeX Info: Redefining \sffamily on input line 84.
-LaTeX Info: Redefining \ttfamily on input line 84.
-LaTeX Info: Redefining \rmfamily on input line 84.
-LaTeX Info: Redefining \sffamily on input line 84.
-LaTeX Info: Redefining \ttfamily on input line 84.
-LaTeX Info: Redefining \rmfamily on input line 84.
-LaTeX Info: Redefining \sffamily on input line 84.
-LaTeX Info: Redefining \ttfamily on input line 84.
-LaTeX Info: Redefining \rmfamily on input line 84.
-LaTeX Info: Redefining \sffamily on input line 84.
-LaTeX Info: Redefining \ttfamily on input line 84.
+[3]
+LaTeX Info: Redefining \rmfamily on input line 95.
+LaTeX Info: Redefining \sffamily on input line 95.
+LaTeX Info: Redefining \ttfamily on input line 95.
+LaTeX Info: Redefining \rmfamily on input line 95.
+LaTeX Info: Redefining \sffamily on input line 95.
+LaTeX Info: Redefining \ttfamily on input line 95.
+LaTeX Info: Redefining \rmfamily on input line 95.
+LaTeX Info: Redefining \sffamily on input line 95.
+LaTeX Info: Redefining \ttfamily on input line 95.
 
-Underfull \hbox (badness 10000) in paragraph at lines 83--86
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 جس کی تصدیق آپ خود کر سکتے ہیں۔ میں نے باب
- [][]۲[][] []میں یہی اصطلاح استعمال کی تھی۔ (لامتناہی چوکور کنویں کے ساکن احوال
- (مساوات [][]۲.۲۸[][][]) وقفہ[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 90.
-LaTeX Info: Redefining \sffamily on input line 90.
-LaTeX Info: Redefining \ttfamily on input line 90.
-LaTeX Info: Redefining \rmfamily on input line 90.
-LaTeX Info: Redefining \sffamily on input line 90.
-LaTeX Info: Redefining \ttfamily on input line 90.
-
-Underfull \hbox (badness 10000) in paragraph at lines 90--92
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 دکھائیں کہ تمام مربع تکمل پذیر تفاعلات ک
-ا سلسلہ سمتیہ فضا دے گا ( صفحہ ۴۱۳[] پر ضمیمہ [][]A-۱[][] []میں تعریف کا موازنہ
- کریں)۔  \TU/JameelNooriNastaleeq(2)/m/n/9 اشارہ: \TU/JameelNooriNastaleeq(2)/b
-/n/10 آپ نے دکھانا ہوگا کہ دو[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 92.
-LaTeX Info: Redefining \sffamily on input line 92.
-LaTeX Info: Redefining \ttfamily on input line 92.
-LaTeX Info: Redefining \rmfamily on input line 92.
-LaTeX Info: Redefining \sffamily on input line 92.
-LaTeX Info: Redefining \ttfamily on input line 92.
-
-Underfull \hbox (badness 10000) in paragraph at lines 100--101
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 کیا $\OML/zplm/m/it/10 v \OT1/zplm/m/n/1
-0 = []$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی مخصوص صورت میں $\OML/zplm/m/it/10
- f\OT1/zplm/m/n/10 (\OML/zplm/m/it/10 x\OT1/zplm/m/n/10 )$ \TU/JameelNooriNasta
-leeq(2)/b/n/10 ہلبرٹ فضا میں پایا جائے گا؟ تفاعل $\OML/zplm/m/it/10 xf\OT1/zplm
-/m/n/10 (\OML/zplm/m/it/10 x\OT1/zplm/m/n/10 )$ \TU/JameelNooriNastaleeq(2)/b/n
-/10 کے بارے میں آپ کیا کہیں گے؟ تفاعل[]
- []
-
-LaTeX Font Info:    Font shape `TU/JameelNooriNastaleeq(2)/b/n' will be
-(Font)              scaled to size 12.0pt on input line 107.
-LaTeX Info: Redefining \rmfamily on input line 110.
-LaTeX Info: Redefining \sffamily on input line 110.
-LaTeX Info: Redefining \ttfamily on input line 110.
-LaTeX Info: Redefining \rmfamily on input line 110.
-LaTeX Info: Redefining \sffamily on input line 110.
-LaTeX Info: Redefining \ttfamily on input line 110.
-[94]
-LaTeX Info: Redefining \rmfamily on input line 118.
-LaTeX Info: Redefining \sffamily on input line 118.
-LaTeX Info: Redefining \ttfamily on input line 118.
-LaTeX Info: Redefining \rmfamily on input line 132.
-LaTeX Info: Redefining \sffamily on input line 132.
-LaTeX Info: Redefining \ttfamily on input line 132.
-LaTeX Info: Redefining \rmfamily on input line 132.
-LaTeX Info: Redefining \sffamily on input line 132.
-LaTeX Info: Redefining \ttfamily on input line 132.
-
-Underfull \hbox (badness 10000) in paragraph at lines 131--133
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 تاہم مختلف نظر آنے کے باوجود، جیسا آپ سوال
- [][]۳.۳[][] []میں ثابت کریں گے، یہ شرط میری پیش کردہ تعریف ( مساوات [][]۳.۱۶[]
-[][]) کے عین معادل ہے۔ یوں جو[]
+Underfull \hbox (badness 10000) in paragraph at lines 95--95
+[][][]\TU/JameelNooriNastaleeq(0)/m/n/8 کوانٹائی میکانیات میں پیمائش کا کردار ا
+تنا کلیدی اور حیران کن ہے کہ انسان سوچ میں پڑ جاتا ہے کہ پیمائش درحقیقت ہے کیا۔
+ کیا یہ خوردبینی (کوانٹائی) نظام اور کلاں بینی (کلاسیکی) پیمائشی آلات[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 131--133
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 تعریف آپ کو آسان لگتی ہو، آپ اسی کو استعما
-ل کر سکتے ہیں۔ اصل نکتہ یہ ہے کہ ہرمشی عامل کو اندرونی ضرب کے اول یا دوم رکن پر
- لاگو کرنے سے نتیجہ[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 140.
-LaTeX Info: Redefining \sffamily on input line 140.
-LaTeX Info: Redefining \ttfamily on input line 140.
-
-Underfull \hbox (badness 10000) in paragraph at lines 140--140
-[][][]\TU/JameelNooriNastaleeq(0)/m/n/8 حقیقت میں ایسا کہنا مکمل درست نہیں۔ جیس
-ا میں نے باب [][]۱[][] []میں ذکر کیا، ایسے گھمبیر تفاعلات پائے جاتے ہیں جو مربع
- تکمل پذیر ہونے کے باوجود لامتناہی پر صفر کو نہیں پہنچتے۔ اگرچہ ایسے[]
+Underfull \hbox (badness 10000) in paragraph at lines 95--95
+[]\TU/JameelNooriNastaleeq(0)/m/n/8 کیا)؟ میں اس کٹھن مسئلہ پر دوبارہ باب [][]۱
+۲[][] []میں بات کروں گا؛ ابھی کے لیے ہم سادہ سوچ لے کر چلتے ہیں: پیمائش سے مراد
+ ایک ایسا عمل ہے جو سائنسدان تجربہ گاہ میں فیتا، گھڑی، وغیرہ استعمال کرتے[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 140--140
-[]\TU/JameelNooriNastaleeq(0)/m/n/8 تفاعلات طبیعیات میں نہیں پائے جاتے، لیکن اگ
-ر آپ اس کے باوجود اس حقیقت کو نظرانداز نہیں کر سکتے تو ہم عاملین کے دائرہ کار ک
-و یوں پابند کر دیتے ہیں کہ ایسے گھمبیر تفاعلات شامل نہ ہوں۔ متناہی[]
+Underfull \hbox (badness 10000) in paragraph at lines 95--96
+[][]\TU/JameelNooriNastaleeq(2)/b/n/10 کیا ایک پیمائش کے فوراً بعد دوسری پیمائش
+ وہی مقام $\OML/zplm/m/it/10 C$ \TU/JameelNooriNastaleeq(2)/b/n/10 دے گی یا نیا
+ مقام حاصل ہو گا؟ اس کے جواب پر سب متفق ہیں۔ ایک تجربے کے فوراً بعد (اسی ذرے[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 140--140
-[]\TU/JameelNooriNastaleeq(0)/m/n/8 وقفے پر آپ کو سرحدی اجزاء پر زیادہ دھیان دی
-نا ہو گا کیونکہ $\OT1/zplm/m/n/8 (\OMS/zplm/m/n/8 ^^@1\OT1/ppl/m/n/8 , \OMS/zpl
-m/m/n/8 1\OT1/zplm/m/n/8 )$ \TU/JameelNooriNastaleeq(0)/m/n/8 پر ہرمشی عامل، $\
-OT1/zplm/m/n/8 (\OT1/ppl/m/n/8 0, \OMS/zplm/m/n/8 1\OT1/zplm/m/n/8 )$ \TU/Jamee
-lNooriNastaleeq(0)/m/n/8 یا $\OT1/zplm/m/n/8 (\OMS/zplm/m/n/8 ^^@\OML/zplm/m/it
-/8 ^^Y\OT1/ppl/m/n/8 , \OML/zplm/m/it/8 ^^Y\OT1/zplm/m/n/8 )$ \TU/JameelNooriNa
-staleeq(0)/m/n/8 پر غیر ہرمشی ہو سکتا ہے۔اگر آپ لامتناہی چوکور کنویں کے بارے می
-ں[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 139--141
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 میں نے تکمل بالحصص استعمال کیا، اور چونکہ 
-$\OML/zplm/m/it/10 f\OT1/zplm/m/n/10 (\OML/zplm/m/it/10 x\OT1/zplm/m/n/10 )$ \T
-U/JameelNooriNastaleeq(2)/b/n/10 اور $\OML/zplm/m/it/10 g\OT1/zplm/m/n/10 (\OML
-/zplm/m/it/10 x\OT1/zplm/m/n/10 )$ \TU/JameelNooriNastaleeq(2)/b/n/10 مربع تکمل
- پذیر ہیں لہٰذا $\OMS/zplm/m/n/10 ^^F1$ \TU/JameelNooriNastaleeq(2)/b/n/10 پر ا
-ن دونوں کو صفر کے قریب پہنچنا چاہیے[][] جس کی وجہ[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 139--141
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 سے میں نے تکمل میں سرحدی اجزاء کو رد کیا ہ
-ے۔ آپ نے دیکھا کہ تکمل بالحصص سے پیدا منفی کی علامت کو $\OML/zplm/m/it/10 i$ \T
-U/JameelNooriNastaleeq(2)/b/n/10 کے مخلوط جوڑی دار سے حاصل منفی کی علامت[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 144.
-LaTeX Info: Redefining \sffamily on input line 144.
-LaTeX Info: Redefining \ttfamily on input line 144.
-LaTeX Info: Redefining \rmfamily on input line 144.
-LaTeX Info: Redefining \sffamily on input line 144.
-LaTeX Info: Redefining \ttfamily on input line 144.
-[95]
-LaTeX Info: Redefining \rmfamily on input line 159.
-LaTeX Info: Redefining \sffamily on input line 159.
-LaTeX Info: Redefining \ttfamily on input line 159.
-LaTeX Info: Redefining \rmfamily on input line 159.
-LaTeX Info: Redefining \sffamily on input line 159.
-LaTeX Info: Redefining \ttfamily on input line 159.
-LaTeX Info: Redefining \rmfamily on input line 168.
-LaTeX Info: Redefining \sffamily on input line 168.
-LaTeX Info: Redefining \ttfamily on input line 168.
-LaTeX Info: Redefining \rmfamily on input line 175.
-LaTeX Info: Redefining \sffamily on input line 175.
-LaTeX Info: Redefining \ttfamily on input line 175.
-
-Underfull \hbox (badness 10000) in paragraph at lines 175--176
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 عام طور پر، یکساں تیار کردہ نظاموں کے فرقہ
- پر، جو یکساں حال $\OT1/zplm/m/n/10 ^^I$ \TU/JameelNooriNastaleeq(2)/b/n/10 میں
- ہوں، قابل مشاہدہ $\OML/zplm/m/it/10 Q$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی پ
-یمائش سے ہر مرتبہ ایک جیسا نتیجہ حاصل نہیں ہوتا؛ یہ ہے[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 175--176
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 کوانٹائی میکانیات کی \TU/JameelNooriNastal
-eeq(2)/m/n/9 عدم تشخُّص\TU/JameelNooriNastaleeq(2)/b/n/10 ۔[][] \TU/JameelNoori
-Nastaleeq(2)/m/n/9 سوال: \TU/JameelNooriNastaleeq(2)/b/n/10 کیا یہ ممکن ہوگا کہ
- ہم ایسا حال تیار کریں کہ $\OML/zplm/m/it/10 Q$ \TU/JameelNooriNastaleeq(2)/b/n
-/10 کی ہر پیمائش ایک مخصوص قیمت (جسے ہم $\OML/zplm/m/it/10 q$ \TU/JameelNooriNa
-staleeq(2)/b/n/10 کہہ سکتے ہیں) دے ؟[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 175--176
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 اس کو آپ قابل مشاہدہ $\OML/zplm/m/it/10 Q$
- \TU/JameelNooriNastaleeq(2)/b/n/10 کا \TU/AASameerSagarNastaleeqBold(0)/m/n/10
- مشخَّص حال[][][][] \TU/JameelNooriNastaleeq(2)/b/n/10 کہہ سکتے ہیں۔ (درحقیقت، 
-ہم ایسی ایک مثال دیکھ چکے ہیں: ساکن احوال، ہیملٹنی کے مشخَّص احوال ہیں؛[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 185.
-LaTeX Info: Redefining \sffamily on input line 185.
-LaTeX Info: Redefining \ttfamily on input line 185.
-LaTeX Info: Redefining \rmfamily on input line 185.
-LaTeX Info: Redefining \sffamily on input line 185.
-LaTeX Info: Redefining \ttfamily on input line 185.
-LaTeX Info: Redefining \rmfamily on input line 185.
-LaTeX Info: Redefining \sffamily on input line 185.
-LaTeX Info: Redefining \ttfamily on input line 185.
-[96]
-LaTeX Info: Redefining \rmfamily on input line 192.
-LaTeX Info: Redefining \sffamily on input line 192.
-LaTeX Info: Redefining \ttfamily on input line 192.
-LaTeX Info: Redefining \rmfamily on input line 192.
-LaTeX Info: Redefining \sffamily on input line 192.
-LaTeX Info: Redefining \ttfamily on input line 192.
-
-Underfull \hbox (badness 10000) in paragraph at lines 192--193
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 دھیان رہے کہ امتیازی قیمت ایک \TU/Jameel
-NooriNastaleeq(2)/m/n/9 عدد \TU/JameelNooriNastaleeq(2)/b/n/10 ہے (نہ کہ عامل ی
-ا تفاعل)۔ امتیازی تفاعل کو کسی مستقل سے ضرب دینے سے امتیازی تفاعل ہی حاصل ہوتا 
-ہے، جس کی[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 192--193
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 امتیازی قیمت وہی ہوگی۔ صفر کو امتیازی تفاع
-ل نہیں لیا جا سکتا؛ ( ہم تعریفاً اس کو امتیازی تفاعلات میں شامل نہیں کرتے؛ ورنہ
- کسی بھی عامل $[]$ اور تمام $\OML/zplm/m/it/10 q$ \TU/JameelNooriNastaleeq(2)/b
-/n/10 کے[]
- []
-
-
-Underfull \hbox (badness 7221) in paragraph at lines 192--193
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 امتیازی قیمتوں کو اکٹھا کرنے سے اس عامل کا
- \TU/AASameerSagarNastaleeqBold(0)/m/n/10 طیف[][][][] \TU/JameelNooriNastaleeq(
-2)/b/n/10 حاصل ہوگا۔ بعض اوقات دو (یا دو سے زیادہ) خطی غیر تابع امتیازی تفاعلات
- کی امتیازی قیمت ایک جیسی[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 197--199
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 جو ہوبہو غیر تابع وقت مساوات شروڈنگر ہے۔ ا
-س سیاق و سباق میں ہم امتیازی قیمت کے لیے حرف $\OML/zplm/m/it/10 E$ \TU/JameelNo
-oriNastaleeq(2)/b/n/10 اور امتیازی تفاعل کے لیے (یونانی چھوٹا حرف) $\OML/zplm/m
-/it/10  $[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 205.
-LaTeX Info: Redefining \sffamily on input line 205.
-LaTeX Info: Redefining \ttfamily on input line 205.
-LaTeX Info: Redefining \rmfamily on input line 216.
-LaTeX Info: Redefining \sffamily on input line 216.
-LaTeX Info: Redefining \ttfamily on input line 216.
-[97]
-LaTeX Info: Redefining \rmfamily on input line 226.
-LaTeX Info: Redefining \sffamily on input line 226.
-LaTeX Info: Redefining \ttfamily on input line 226.
-LaTeX Info: Redefining \rmfamily on input line 234.
-LaTeX Info: Redefining \sffamily on input line 234.
-LaTeX Info: Redefining \ttfamily on input line 234.
-LaTeX Info: Redefining \rmfamily on input line 234.
-LaTeX Info: Redefining \sffamily on input line 234.
-LaTeX Info: Redefining \ttfamily on input line 234.
-LaTeX Info: Redefining \rmfamily on input line 234.
-LaTeX Info: Redefining \sffamily on input line 234.
-LaTeX Info: Redefining \ttfamily on input line 234.
-LaTeX Info: Redefining \rmfamily on input line 240.
-LaTeX Info: Redefining \sffamily on input line 240.
-LaTeX Info: Redefining \ttfamily on input line 240.
-LaTeX Info: Redefining \rmfamily on input line 240.
-LaTeX Info: Redefining \sffamily on input line 240.
-LaTeX Info: Redefining \ttfamily on input line 240.
-
-Underfull \hbox (badness 10000) in paragraph at lines 240--241
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 یوں ہم ہرمشی عاملین کے امتیازی تفاعلات (جو
- طبیعی طور پر قابل مشاہدہ کے مشخَّص احوال ہیں) کی طرف متوجہ ہوتے ہیں۔ ان کی دو 
-اقسام ہیں: اگر طیف[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 240--241
-[]\TU/AASameerSagarNastaleeqBold(0)/m/n/10 منفصل[][][][] \TU/JameelNooriNastale
-eq(2)/b/n/10 ہو ( یعنی امتیازی قیمتیں ایک دوسرے سے جدا ہوں) تو امتیازی تفاعلات 
-ہلبرٹ فضا میں پائے جائیں گے اور یہ طبیعی طور پر قابل حصول احوال ہوں[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 240--241
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 گے۔ اگر طیف \TU/AASameerSagarNastaleeqBold
-(0)/m/n/10 استمراری[][][][] \TU/JameelNooriNastaleeq(2)/b/n/10 ہو ( یعنی امتیاز
-ی قیمتیں ایک وقفے کو بھرتے ہوں) تو امتیازی تفاعلات غیر اکائی پذیر ہوں گے ، اور 
-یہ کسی بھی ممکن تفاعل موج کو[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 240--241
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 ظاہر نہیں کرتے (اگرچہ ان کے خطی جوڑ، جن می
-ں لازماً امتیازی قیمتوں کی ایک وسعت موجود ہو گی، اکائی پذیر ہو سکتے ہیں)۔ کچھ ع
-املین کا صرف منفصل طیف[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 240--241
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 ہو گا ( مثلاً ہارمونی مرتعش کی ہیملٹنی)، ک
-چھ کا صرف استمراری طیف ہو گا (مثلاً آزاد ذرے کی ہیملٹنی)، اور کچھ کا ایک حصہ من
-فصل اور دوسرا حصہ استمراری ہو[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 240--241
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 گا (مثلاً متناہی چوکور کنویں کی ہیملٹنی)۔ 
-منفصل صورت نبھانا زیادہ آسان ہے، چونکہ متعلقہ اندرونی ضربیں لازماً موجود ہوں گی
-؛ در حقیقت، یہ متناہی ابعادی[]
- []
-
-[98]
-LaTeX Info: Redefining \rmfamily on input line 261.
-LaTeX Info: Redefining \sffamily on input line 261.
-LaTeX Info: Redefining \ttfamily on input line 261.
-
-Underfull \hbox (badness 10000) in paragraph at lines 260--262
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 (چونکہ $\OML/zplm/m/it/10 q$ \TU/JameelNoo
-riNastaleeq(2)/b/n/10 ایک عدد ہے لہٰذا اس کو تکمل سے باہر نکالا جا سکتا ہے، اور
- چونکہ اندرونی ضرب میں پہلا تفاعل مخلوط جوڑی دار ہے ( مساوات [][]۳.۶[][] [])، ل
-ہٰذا دائیں طرف[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 278.
-LaTeX Info: Redefining \sffamily on input line 278.
-LaTeX Info: Redefining \ttfamily on input line 278.
-
-Underfull \hbox (badness 10000) in paragraph at lines 277--279
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 ہو گا۔ (یہاں بھی چونکہ ہم نے فرض کیا ہے کہ
- امتیازی تفاعلات ہلبرٹ فضا میں پائے جاتے ہیں لہٰذا ان کی اندرونی ضربیں موجود ہو
-ں گی۔) اب (مسئلہ [][]۳.۱[][] []کے[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 281--282
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 یہی وجہ ہے کہ لامتناہی چوکور کنویں یا ہا
-رمونی مرتعش کے امتیازی احوال متعامد ہیں؛ یہ منفرد امتیازی قیمتوں والی ہیملٹنی ک
-ے امتیازی تفاعلات ہیں۔ تاہم یہ[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 283.
-LaTeX Info: Redefining \sffamily on input line 283.
-LaTeX Info: Redefining \ttfamily on input line 283.
-LaTeX Info: Redefining \rmfamily on input line 283.
-LaTeX Info: Redefining \sffamily on input line 283.
-LaTeX Info: Redefining \ttfamily on input line 283.
-LaTeX Info: Redefining \rmfamily on input line 283.
-LaTeX Info: Redefining \sffamily on input line 283.
-LaTeX Info: Redefining \ttfamily on input line 283.
-LaTeX Info: Redefining \rmfamily on input line 283.
-LaTeX Info: Redefining \sffamily on input line 283.
-LaTeX Info: Redefining \ttfamily on input line 283.
-LaTeX Info: Redefining \rmfamily on input line 283.
-LaTeX Info: Redefining \sffamily on input line 283.
-LaTeX Info: Redefining \ttfamily on input line 283.
-
-Underfull \hbox (badness 2990) in paragraph at lines 283--284
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 بدقسمتی سے مسئلہ [][]۳.۲[][] []ہمیں انحط
-اطی احوال $\OT1/zplm/m/n/10 (\OML/zplm/m/it/10 q[] \OT1/zplm/m/n/10 = \OML/zplm
-/m/it/10 q\OT1/zplm/m/n/10 )$ \TU/JameelNooriNastaleeq(2)/b/n/10 کے بارے میں کو
-ئی معلومات فراہم نہیں کرتا۔ تاہم، اگر دو (یا دو سے زیادہ) امتیازی احوال[]
- []
-
-
-Underfull \hbox (badness 3514) in paragraph at lines 283--284
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 ایک جیسی امتیازی قیمت رکھتے ہوں، تو ان کا 
-ہر خطی جوڑ بھی اسی امتیازی قیمت والا امتیازی حال ہو گا (سوال [][]۳.۷[][][]-ا ) 
-، اور ہم \TU/AASameerSagarNastaleeqBold(0)/m/n/10 گرام و شمد کی ترکیب متعامد[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 283--284
-[]\TU/AASameerSagarNastaleeqBold(0)/m/n/10 سازی[][][][] \TU/JameelNooriNastalee
-q(2)/b/n/10 (صفحہ ۴۱۸[] پر سوال [][]A-۴[][][]) استعمال کرتے ہوئے ہر ایک انحطاطی
- ذیلی فضا میں متعامد امتیازی تفاعلات مرتب کر سکتے ہیں۔ اصولاً ایسا کرنا ہر صورت
+Underfull \hbox (badness 10000) in paragraph at lines 95--96
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 پر) دوسرا تجربہ لازماً وہی مقام دوبارہ دے 
+گا۔ حقیقت میں اگر دوسرا تجربہ مقام $\OML/zplm/m/it/10 C$ \TU/JameelNooriNastale
+eq(2)/b/n/10 کی تصدیق نہ کرے تب یہ ثابت کرنا نہایت مشکل ہو گا کہ پہلے تجربے میں
 []
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 283--284
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 ممکن ہو گا، تاہم ( اللہ کا شکر ہے) ہمیں عم
-وماً ایسا کرنے کی ضرورت پیش نہیں آتی۔ یوں انحطاط کی صورت میں بھی ہم متعامد امتی
-ازی تفاعلات منتخب کر سکتے ہیں،[]
+Underfull \hbox (badness 10000) in paragraph at lines 95--96
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 مقام $\OML/zplm/m/it/10 C$ \TU/JameelNoori
+Nastaleeq(2)/b/n/10 ہی حاصل ہوا تھا۔ روایت پسند اس کو کس طرح دیکھتا ہے کہ دوسری
+ پیمائش ہر صورت $\OML/zplm/m/it/10 C$ \TU/JameelNooriNastaleeq(2)/b/n/10 قیمت د
+ے گی؟ ظاہری طور پر پہلی پیمائش تفاعل موج میں[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 283--284
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 اور کوانٹائی میکانیات کے ضوابط طے کرتے ہوئ
-ے ہم فرض کریں گے کہ ہم ایسا کر چکے ہیں۔ یوں ہم فوریئر کی ترکیب استعمال کر سکتے 
-ہیں ، جو اساسی تفاعلات[]
+Underfull \hbox (badness 10000) in paragraph at lines 95--96
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 ایسی بنیادی تبدیلی پیدا کرتی ہے کہ تفاعل م
+وج $\OML/zplm/m/it/10 C$ \TU/JameelNooriNastaleeq(2)/b/n/10 پر نوکیلی صورت اختی
+ار کرتا ہے جیسا کہ شکل [][]۱.۳[][] []میں دکھایا گیا ہے۔ ہم کہتے ہیں کہ پیمائش ک
+ا عمل تفاعل موج[]
  []
 
-[99]
-Underfull \hbox (badness 10000) in paragraph at lines 285--286
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 متناہی بُعدی سمتیہ فضا میں ہرمشی قالب کے
- امتیازی سمتیے تیسری بنیادی خاصیت بھی رکھتے ہیں۔ یہ فضا کا احاطہ کرتے ہیں ( یعن
-ی ہر سمتیے کو ان کے خطی جوڑ کی[]
- []
-
-
-Underfull \hbox (badness 1122) in paragraph at lines 285--286
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 صورت میں لکھا جا سکتا ہے)۔ بد قسمتی سے، اس
- ثبوت کو لامتناہی بُعدی فضاؤں تک وسعت نہیں دی جا سکتی۔ تاہم یہ خاصیت کوانٹائی م
-یکانیات کے اندرونی ثبات[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 288--288
-[][][]\TU/JameelNooriNastaleeq(0)/m/n/8 چند مخصوص صورتوں میں مکملیت کو ثابت کیا
- جا سکتا ہے (مثلاً ہم جانتے ہیں کہ مسئلہ ڈرشلے کے تحت، لامتناہی چوکور کنویں کے 
-ساکن احوال مکمل ہیں)۔ چند صورتوں میں قابلِ ثبوت بات کو[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 295--297
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 فرض کریں کہ عامل $[]$ کے دو امتیازی تفاع
-لات $\OML/zplm/m/it/10 f\OT1/zplm/m/n/10 (\OML/zplm/m/it/10 x\OT1/zplm/m/n/10 )
-$ \TU/JameelNooriNastaleeq(2)/b/n/10 اور $\OML/zplm/m/it/10 g\OT1/zplm/m/n/10 (
-\OML/zplm/m/it/10 x\OT1/zplm/m/n/10 )$ \TU/JameelNooriNastaleeq(2)/b/n/10 ہیں ا
-ور ان دونوں کی امتیازی قیمت $\OML/zplm/m/it/10 q$ \TU/JameelNooriNastaleeq(2)/b
-/n/10 ہے۔ دکھائیں کہ $\OML/zplm/m/it/10 f$ \TU/JameelNooriNastaleeq(2)/b/n/10 ا
-ور $\OML/zplm/m/it/10 g$ \TU/JameelNooriNastaleeq(2)/b/n/10 کا ہر خطی[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 303.
-LaTeX Info: Redefining \sffamily on input line 303.
-LaTeX Info: Redefining \ttfamily on input line 303.
-LaTeX Info: Redefining \rmfamily on input line 305.
-LaTeX Info: Redefining \sffamily on input line 305.
-LaTeX Info: Redefining \ttfamily on input line 305.
-LaTeX Info: Redefining \rmfamily on input line 311.
-LaTeX Info: Redefining \sffamily on input line 311.
-LaTeX Info: Redefining \ttfamily on input line 311.
-LaTeX Info: Redefining \rmfamily on input line 311.
-LaTeX Info: Redefining \sffamily on input line 311.
-LaTeX Info: Redefining \ttfamily on input line 311.
-
-Underfull \hbox (badness 10000) in paragraph at lines 311--312
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 اگر ہرمشی عامل کا طیف  \TU/JameelNooriNast
-aleeq(2)/m/n/9 استمراری \TU/JameelNooriNastaleeq(2)/b/n/10 ہو تو امتیازی تفاعلا
-ت غیر اکائی پذیر ہوں گے،لہٰذا اندرونی ضربیں غیر موجود ہو سکتی ہیں اور یوں مسئلہ
- [][]۳.۱[][] []اور مسئلہ [][]۳.۲[][] []کے[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 311--312
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 ثبوت کارآمد نہیں ہوں گے۔ اس کے باوجود ایک 
-لحاظ سے تین لازم خصوصیات (حقیقت، تعامد، اور مکملیت ) اب بھی کارآمد ہوں گی۔ اس پ
-راسرار صورت کو[]
- []
-
-[100]
-LaTeX Info: Redefining \rmfamily on input line 328.
-LaTeX Info: Redefining \sffamily on input line 328.
-LaTeX Info: Redefining \ttfamily on input line 328.
-LaTeX Info: Redefining \rmfamily on input line 328.
-LaTeX Info: Redefining \sffamily on input line 328.
-LaTeX Info: Redefining \ttfamily on input line 328.
-
-Underfull \hbox (badness 10000) in paragraph at lines 327--329
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 چونکہ $\OML/zplm/m/it/10 p$ \TU/JameelNoor
-iNastaleeq(2)/b/n/10 کی کسی بھی( مخلوط) قیمت کے لیے یہ مربع تکمل پذیر نہیں؛اس ل
-یے ہلبرٹ فضا میں عامل معیار حرکت کے امتیازی تفاعلات نہیں پائے جاتے۔[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 327--329
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 اس کے باوجود، اگر ہم حقیقی امتیازی قیمتوں 
-تک اپنے آپ کو محدود رکھیں تو ہمیں ”اکائی تعامد“ کی ایک متبادل ”ظاہری“ صورت حاصل
- ہوتی ہے۔ سوال[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 340.
-LaTeX Info: Redefining \sffamily on input line 340.
-LaTeX Info: Redefining \ttfamily on input line 340.
-LaTeX Info: Redefining \rmfamily on input line 340.
-LaTeX Info: Redefining \sffamily on input line 340.
-LaTeX Info: Redefining \ttfamily on input line 340.
-LaTeX Info: Redefining \rmfamily on input line 340.
-LaTeX Info: Redefining \sffamily on input line 340.
-LaTeX Info: Redefining \ttfamily on input line 340.
-
-Underfull \hbox (badness 10000) in paragraph at lines 339--341
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 ہو گا جو اصل اکائی تعامد (مساوات [][]۳.۱۰[
-][] []) کی یاد دلاتی ہے؛ اشاریے استمراری متغیرات ہیں، اور کرونیکر ڈیلٹا کی جگہ 
-ڈیراک ڈیلٹا ہے؛ تاہم، اس کے علاوہ یہ ایک[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 342.
-LaTeX Info: Redefining \sffamily on input line 342.
-LaTeX Info: Redefining \ttfamily on input line 342.
-
-Underfull \hbox (badness 10000) in paragraph at lines 342--343
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 سب سے اہم بات یہ ہے کہ یہ امتیازی تفاعلا
-ت \TU/JameelNooriNastaleeq(2)/m/n/9 مکمل \TU/JameelNooriNastaleeq(2)/b/n/10 ہیں
- اور مجموعے ( مساوات [][]۳.۱۱[][][]) کی جگہ تکمل استعمال ہوتا ہے: کسی بھی ( مرب
-ع تکمل پذیر ) تفاعل $\OML/zplm/m/it/10 f\OT1/zplm/m/n/10 (\OML/zplm/m/it/10 x\O
-T1/zplm/m/n/10 )$[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 350.
-LaTeX Info: Redefining \sffamily on input line 350.
-LaTeX Info: Redefining \ttfamily on input line 350.
-LaTeX Info: Redefining \rmfamily on input line 350.
-LaTeX Info: Redefining \sffamily on input line 350.
-LaTeX Info: Redefining \ttfamily on input line 350.
-LaTeX Info: Redefining \rmfamily on input line 353.
-LaTeX Info: Redefining \sffamily on input line 353.
-LaTeX Info: Redefining \ttfamily on input line 353.
-LaTeX Info: Redefining \rmfamily on input line 357.
-LaTeX Info: Redefining \sffamily on input line 357.
-LaTeX Info: Redefining \ttfamily on input line 357.
-
-Underfull \hbox (badness 10000) in paragraph at lines 356--358
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 یہ وہ ڈی بروگ لی کلیہ (مساوات [][]۱.۳۹[][]
-[]) ہے جس کا ثبوت مناسب وقت پر پیش کرنے کا وعدہ میں نے کیا تھا۔ یہ کلیہ، ڈی برو
-گ لی کے تصور سے زیادہ پراسرار[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 356--358
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 ہے، چونکہ اب ہم جانتے ہیں کہ حقیقت میں ایس
-ا کوئی ذرہ نہیں پایا جاتا جس کا معیار حرکت مشخَّص ہو۔ہاں ، ہم اکائی پذیر ایسا م
-وجی اکٹھ بنا سکتے ہیں جس کے معیار[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 359.
-LaTeX Info: Redefining \sffamily on input line 359.
-LaTeX Info: Redefining \ttfamily on input line 359.
-LaTeX Info: Redefining \rmfamily on input line 359.
-LaTeX Info: Redefining \sffamily on input line 359.
-LaTeX Info: Redefining \ttfamily on input line 359.
-
-Underfull \hbox (badness 10000) in paragraph at lines 359--359
-[][][]\TU/JameelNooriNastaleeq(0)/m/n/8 غیر حقیقی امتیازی قیمتوں والے امتیازی ت
-فاعلات کے بارے میں کیا کہا جا سکتا ہے؟ یہ نہ صرف غیر اکائی پذیر ہیں بلکہ $\OMS/
-zplm/m/n/8 ^^F1$ \TU/JameelNooriNastaleeq(0)/m/n/8 پر بے قابو بڑھتے ہیں۔ اس خطے
- میں، جس کو میں ”مضافات“[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 359--359
-[]\TU/JameelNooriNastaleeq(0)/m/n/8 کہہ چکا ہوں، اگرچہ تفاعلات کی اپنے ساتھ (مت
-ناہی) اندرونی ضرب نہیں پائی جاتی، تاہم یہ ہلبرٹ فضا میں تمام ارکان کے ساتھ اندر
-ونی ضرب دیتے ہیں۔ ایسا $[]$ کے ان امتیازی تفاعلات کے لیے[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 359--359
-[]\TU/JameelNooriNastaleeq(0)/m/n/8 درست نہیں جن کی امتیازی قیمتیں غیر حقیقی ہی
-ں۔ بالخصوص، میں دکھا چکا ہوں کہ ہلبرٹ فضا میں تفاعلات کے لیے عامل معیار حرکت ہر
-مشی ہو گا، اگرچہ اس کی دلیل پیش کرتے ہوئے (مساوات[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 359--359
-[][][]\TU/JameelNooriNastaleeq(0)/m/n/8 ۳.۱۹[][] []میں) سرحدی جزو کو رد کیا گیا
-۔(جب تک $\OML/zplm/m/it/8 f$ \TU/JameelNooriNastaleeq(0)/m/n/8 ہلبرٹ فضا میں پا
-یا جاتا ہو) یہ رکن تب بھی صفر ہو گا جب $[]$ کا امتیازی تفاعل $\OML/zplm/m/it/8 
-g$ \TU/JameelNooriNastaleeq(0)/m/n/8 ہو جس کی امتیازی قیمت حقیقی ہو، تاہم امتیا
-زی قیمت کا خیالی حصہ[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 359--359
-[]\TU/JameelNooriNastaleeq(0)/m/n/8 پایا جانے کی صورت میں ایسا نہیں ہو گا۔ اس ن
-قطہ نظر سے ہر مخلوط عدد، عامل $[]$ کی امتیازی قیمت ہو گا، تاہم صرف حقیقی اعداد 
-ہرمشی عامل $[]$ کی امتیازی قیمتیں ہوں گے؛ باقی اعداد اس خطے سے باہر[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 359--360
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 ہم مثال [][]۳.۲[][] []سے کیا سمجھیں؟ اگر
-چہ $[]$ کا کوئی بھی امتیازی تفاعل ہلبرٹ فضا میں نہیں بستا، ان کا ایک مخصوص کنبہ
- (وہ جن کی امتیازی قیمتیں حقیقی ہیں) قریبی[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 359--360
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 ”مضافات“ میں بستا ہے ، اور ”ظاہری“ طور پر 
-اکائی پذیر ہے۔ یہ ممکنہ طبیعی احوال کو ظاہر نہیں کرتے، لیکن اس کے باوجود کارآمد
- ثابت ہوتے ہیں (جیسا کہ ہم[]
- []
-
-[101]
-Underfull \hbox (badness 7944) in paragraph at lines 369--371
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 یہاں (کسی بھی ایک امتیازی تفاعل کے لیے) $\
-OML/zplm/m/it/10 y$ \TU/JameelNooriNastaleeq(2)/b/n/10 ایک مقررہ عدد، جبکہ $\OM
-L/zplm/m/it/10 x$ \TU/JameelNooriNastaleeq(2)/b/n/10 استمراری متغیر ہے۔متغیر $\
-OML/zplm/m/it/10 x$ \TU/JameelNooriNastaleeq(2)/b/n/10 کا ایسا کون سا تفاعل ہو 
-گا جس کی خاصیت یہ ہو کہ اسے[]
- []
-
-[102]
-Underfull \hbox (badness 10000) in paragraph at lines 398--400
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 اگر کسی ہرمشی عامل کا طیف استمراری ہو ( 
-جس کی امتیازی قیمتوں کو استمراری متغیر $\OML/zplm/m/it/10 p$ \TU/JameelNooriNas
-taleeq(2)/b/n/10 یا یہاں پیش کردہ مثالوں میں $\OML/zplm/m/it/10 y$\TU/JameelNoo
-riNastaleeq(2)/b/n/10 ، اور بعد ازاں عموماً $\OML/zplm/m/it/10 z$ \TU/JameelNoo
-riNastaleeq(2)/b/n/10 کا نام دیا جائے[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 398--400
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 گا)، تو اس کے امتیازی تفاعلات غیر اکائی پذ
-یر ہوں گے، یہ ہلبرٹ فضا میں نہیں پائے جائیں گے اور کسی بھی ممکنہ طبیعی حال کو ظ
-اہر نہیں کریں گے؛ ہاں حقیقی[]
- []
-
-
-Underfull \hbox (badness 2057) in paragraph at lines 398--400
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 امتیازی قیمتوں والے امتیازی تفاعلات ڈیراک 
-اکائی تعامد پر پورا اترتے ہیں اور مکمل ہوتے ہیں (اور مجموعے کی جگہ اب تکمل استع
-مال ہو گا)۔ خوش قسمتی سے ہمیں[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 405.
-LaTeX Info: Redefining \sffamily on input line 405.
-LaTeX Info: Redefining \ttfamily on input line 405.
-LaTeX Info: Redefining \rmfamily on input line 407.
-LaTeX Info: Redefining \sffamily on input line 407.
-LaTeX Info: Redefining \ttfamily on input line 407.
-LaTeX Info: Redefining \rmfamily on input line 409.
-LaTeX Info: Redefining \sffamily on input line 409.
-LaTeX Info: Redefining \ttfamily on input line 409.
-
-Underfull \hbox (badness 10000) in paragraph at lines 411--415
-[] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۳.۱۰:  کیا لامتناہی چوکور کنویں کا 
-زمینی حال ، معیار حرکت کا امتیازی تفاعل ہے؟ اگر ایسا ہو تو اس کا معیار حرکت کیا
- ہو گا؟ اگر ایسا نہیں ہو تو ایسا کیوں[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 419.
-LaTeX Info: Redefining \sffamily on input line 419.
-LaTeX Info: Redefining \ttfamily on input line 419.
-LaTeX Info: Redefining \rmfamily on input line 419.
-LaTeX Info: Redefining \sffamily on input line 419.
-LaTeX Info: Redefining \ttfamily on input line 419.
-LaTeX Info: Redefining \rmfamily on input line 419.
-LaTeX Info: Redefining \sffamily on input line 419.
-LaTeX Info: Redefining \ttfamily on input line 419.
-
-Underfull \hbox (badness 10000) in paragraph at lines 419--420
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 ایک ذرے کا کسی مخصوص مقام پر پائے جانے کے 
-احتمال کا حساب، اور کسی قابل مشاہدہ مقدار کی توقعاتی قیمت تعین کرنا میں نے آپ ک
-و باب [][]۱[][] []میں دکھایا۔ باب [][]۲[][][]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 419--420
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 اور جو ہمیں ہر پیمائش کے ممکنہ نتائج اور ا
-ن کا احتمال حاصل کرنے کے قابل بناتی ہے۔متعمم شماریاتی مفہوم اور مساوات شروڈنگر(
- جو وقت کے ساتھ تفاعل موج[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 421--422
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 کی کوئی ایک امتیازی قیمت دے گی۔ اگر $[]$ ک
-ا طیف منفصل ہو تو اکائی متعامد شدہ امتیازی تفاعل $\OML/zplm/m/it/10 f[]\OT1/zpl
-m/m/n/10 (\OML/zplm/m/it/10 x\OT1/zplm/m/n/10 )$ \TU/JameelNooriNastaleeq(2)/b/
-n/10 سے منسلک کوئی مخصوص امتیازی قیمت $\OML/zplm/m/it/10 q[]$ \TU/JameelNooriNa
-staleeq(2)/b/n/10 کے[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 424--426
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 استمراری طیف کی صورت میں، جہاں امتیازی قیم
-تیں $\OML/zplm/m/it/10 q\OT1/zplm/m/n/10 (\OML/zplm/m/it/10 z\OT1/zplm/m/n/10 )
-$ \TU/JameelNooriNastaleeq(2)/b/n/10 حقیقی اور منسلک ڈیراک اکائی متعامد شدہ امت
-یازی تفاعلات $\OML/zplm/m/it/10 f[]\OT1/zplm/m/n/10 (\OML/zplm/m/it/10 x\OT1/zp
-lm/m/n/10 )$ \TU/JameelNooriNastaleeq(2)/b/n/10 ہوں گے، وقفہ $[] \OML/zplm/m/it
-/10 z$ \TU/JameelNooriNastaleeq(2)/b/n/10 میں[]
- []
-
-[103]
-LaTeX Info: Redefining \rmfamily on input line 429.
-LaTeX Info: Redefining \sffamily on input line 429.
-LaTeX Info: Redefining \ttfamily on input line 429.
-
-Underfull \hbox (badness 10000) in paragraph at lines 431--432
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 شماریاتی مفہوم ان تمام تصورات سے یکسر مخ
-تلف ہے جو کلاسیکی طبیعیات میں پائے جاتے ہیں۔اس کو ایک مختلف نقطہ نظر سے دیکھنا 
-بہتر ہو گا: چونکہ قابل مشاہدہ[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 434--436
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 لکھا جا سکتا ہے۔(اپنی آسانی کے لیے میں فرض
- کرتا ہوں کہ طیف منفصل ہے؛ اس دلیل کو باآسانی وسعت دے کر استمراری صورت کے لیے پ
-یش کیا جا سکتا[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 439--439
-[][][]\TU/JameelNooriNastaleeq(0)/m/n/8 یہاں بھی، احتیاط سے کام لیتے ہوئے ، میں
- یہ دعویٰ نہیں کرتا کہ ”اس ذرے کا حال $\OML/zplm/m/it/8 f[]$ \TU/JameelNooriNas
-taleeq(0)/m/n/8 میں پائے جانے کا احتمال $[][]$ ہے۔“ ایسا کہنا بالکل غلط ہو گا۔ 
-صرف یہ کہنا درست ہو گا کہ ذرہ[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 439--439
-[]\TU/JameelNooriNastaleeq(0)/m/n/8 حال $\OT1/zplm/m/n/8 ^^I$[] \TU/JameelNoori
-Nastaleeq(0)/m/n/8 میں ہے۔ ہاں $\OML/zplm/m/it/8 Q$ \TU/JameelNooriNastaleeq(0)
-/m/n/8 کی پیمائش سے قیمت $\OML/zplm/m/it/8 q[]$ \TU/JameelNooriNastaleeq(0)/m/n
-/8 کے حصول کا احتمال $[][]$ ہو گا۔ پیمائش اس حال کو تفاعل موج $\OML/zplm/m/it/8
- f[]$ \TU/JameelNooriNastaleeq(0)/m/n/8 پر منہدم کرتی ہے ، لہٰذا ہم کہہ سکتے ہی
-ں کہ ایک ذرہ، جو اس وقت حال[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 438--440
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 کیفی طور پر ”$\OT1/zplm/m/n/10 ^^I$ \TU/Ja
-meelNooriNastaleeq(2)/b/n/10 میں $\OML/zplm/m/it/10 f[]$ \TU/JameelNooriNastale
-eq(2)/b/n/10 کی مقدار“ کو $\OML/zplm/m/it/10 c[]$ \TU/JameelNooriNastaleeq(2)/b
-/n/10 ظاہر کرتی ہے اور چونکہ کوئی ایک پیمائش $[]$ کی کوئی ایک امتیازی قیمت دے گ
-ی لہٰذا ہم توقع کرتے ہیں کہ اس[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 438--440
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 مخصوص امتیازی قیمت $\OML/zplm/m/it/10 q[]$
- \TU/JameelNooriNastaleeq(2)/b/n/10 کے حصول کا احتمال $\OT1/zplm/m/n/10 ^^I$ \T
-U/JameelNooriNastaleeq(2)/b/n/10 میں”$\OML/zplm/m/it/10 f[]$ \TU/JameelNooriNas
-taleeq(2)/b/n/10 کی مقدار“ پر منحصر ہو گا۔اب چونکہ احتمال کو تفاعل موج کی مطلق 
-قیمت کا مربع تعین کرتا[]
- []
-
-[104]
-LaTeX Info: Redefining \rmfamily on input line 466.
-LaTeX Info: Redefining \sffamily on input line 466.
-LaTeX Info: Redefining \ttfamily on input line 466.
-
-Underfull \hbox (badness 10000) in paragraph at lines 466--467
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 کیا ہم مقام کی پیمائشوں کے اصل شماریاتی 
-مفہوم کو اس زبان میں پیش کر سکتے ہیں؟ جی ہاں؛اگرچہ یہ توپ سے چوہا مارنے والی با
-ت ہو گی، آئیں اس کی تصدیق[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 466--467
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 کرتے ہیں۔ حال $\OT1/zplm/m/n/10 ^^I$ \TU/J
-ameelNooriNastaleeq(2)/b/n/10 میں ذرے پر $\OML/zplm/m/it/10 x$ \TU/JameelNooriN
-astaleeq(2)/b/n/10 کی پیمائش لازماً موضعی عامل کی کوئی ایک امتیازی قیمت دے گی۔ 
-ہم مثال [][]۳.۳[][] []میں دیکھ چکے ہیں کہ ہر (حقیقی) عدد $\OML/zplm/m/it/10 y$[
-]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 472.
-LaTeX Info: Redefining \sffamily on input line 472.
-LaTeX Info: Redefining \ttfamily on input line 472.
-LaTeX Info: Redefining \rmfamily on input line 476.
-LaTeX Info: Redefining \sffamily on input line 476.
-LaTeX Info: Redefining \ttfamily on input line 476.
-
-Underfull \hbox (badness 10000) in paragraph at lines 487--489
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 مثال  ۳.۴:  ایک ذرہ ، جس کی کمیت $\OML/zpl
-m/m/it/10 m$ \TU/JameelNooriNastaleeq(2)/b/n/10 ہے ، ڈیلٹا تفاعل کنواں $\OML/zp
-lm/m/it/10 V\OT1/zplm/m/n/10 (\OML/zplm/m/it/10 x\OT1/zplm/m/n/10 ) = \OMS/zplm
-/m/n/10 ^^@\OML/zplm/m/it/10 ^^K^^N\OT1/zplm/m/n/10 (\OML/zplm/m/it/10 x\OT1/zp
-lm/m/n/10 )$ \TU/JameelNooriNastaleeq(2)/b/n/10 میں مقید ہے۔ معیار حرکت کی پیما
-ئش میں[]
- []
-
-[105]
-LaTeX Info: Redefining \rmfamily on input line 491.
-LaTeX Info: Redefining \sffamily on input line 491.
-LaTeX Info: Redefining \ttfamily on input line 491.
-
-Underfull \hbox (badness 10000) in paragraph at lines 508--510
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۳.۱۱:  ہارمونی مرتعش کے زمینی حال می
-ں ذرے کا معیاری حرکی فضا میں تفاعل موج $\OT1/zplm/m/n/10 ^^H(\OML/zplm/m/it/10 
-p\OT1/ppl/m/n/10 , \OML/zplm/m/it/10 t\OT1/zplm/m/n/10 )$ \TU/JameelNooriNastal
-eeq(2)/b/n/10 تلاش کریں۔اس حال میں ( اسی توانائی کے)[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 508--510
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 ذرہ کے $\OML/zplm/m/it/10 p$ \TU/JameelNoo
-riNastaleeq(2)/b/n/10 کی پیمائش کا کلاسیکی سعت کے باہر نتیجہ کا احتمال (دو با م
-عنی ہندسوں تک ) کیا ہو گا؟  \TU/JameelNooriNastaleeq(2)/m/n/9 اشارہ: \TU/Jameel
-NooriNastaleeq(2)/b/n/10 جواب کے عددی حصہ کے لیے ”عمومی تقسیم“ یا ”تفاعل[]
- []
-
-[106]
-LaTeX Info: Redefining \rmfamily on input line 532.
-LaTeX Info: Redefining \sffamily on input line 532.
-LaTeX Info: Redefining \ttfamily on input line 532.
 
-Underfull \hbox (badness 10000) in paragraph at lines 532--533
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 کا ثبوت ہم نے ابھی تک پیش نہیں کیا ہے۔ اس 
-حصہ میں ہم اصول عدم یقینیت کی عمومی صورت پیش کریں گے اور اس کے چند مضمرات جانیں
- گے۔ ثبوت کی[]
+Underfull \hbox (badness 10000) in paragraph at lines 95--96
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 کو نقطہ $\OML/zplm/m/it/10 C$ \TU/JameelNo
+oriNastaleeq(2)/b/n/10 پر \TU/AASameerSagarNastaleeqBold(0)/b/n/10 منہدم[][][][
+] \TU/JameelNooriNastaleeq(2)/b/n/10 کر کے اس کو سوزن نما بننے پر مجبور کرتا ہے
+ (جس کے بعد تفاعل موج مساوات شروڈنگر کے تحت ارتقا پائے گا لہٰذا دوسری پیمائش جل
+د[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 535.
-LaTeX Info: Redefining \sffamily on input line 535.
-LaTeX Info: Redefining \ttfamily on input line 535.
-LaTeX Info: Redefining \rmfamily on input line 543.
-LaTeX Info: Redefining \sffamily on input line 543.
-LaTeX Info: Redefining \ttfamily on input line 543.
-[107]
-LaTeX Info: Redefining \rmfamily on input line 576.
-LaTeX Info: Redefining \sffamily on input line 576.
-LaTeX Info: Redefining \ttfamily on input line 576.
-LaTeX Info: Redefining \rmfamily on input line 580.
-LaTeX Info: Redefining \sffamily on input line 580.
-LaTeX Info: Redefining \ttfamily on input line 580.
-LaTeX Info: Redefining \rmfamily on input line 580.
-LaTeX Info: Redefining \sffamily on input line 580.
-LaTeX Info: Redefining \ttfamily on input line 580.
 
-Underfull \hbox (badness 10000) in paragraph at lines 579--581
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 یہ \TU/AASameerSagarNastaleeqBold(0)/m/n/1
-0 اصول عدم یقینیت[][][][] \TU/JameelNooriNastaleeq(2)/b/n/10 کی \TU/AASameerSag
-arNastaleeqBold(0)/m/n/10 عمومی \TU/JameelNooriNastaleeq(2)/b/n/10 صورت ہے۔ آپ 
-یہاں سوچ سکتے ہیں کہ اس مساوات کا دایاں ہاتھ منفی ہے؟ یقیناً ایسا نہیں؛ دو ہرمش
-ی عاملین کے[]
+Underfull \hbox (badness 10000) in paragraph at lines 95--96
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 کرنا ضروری ہے)۔ اس طرح دو بہت مختلف طبیعی 
+اعمال پائے جاتے ہیں: ایک ”سادہ“ عمل ہے، جس میں تفاعل موج وقت کے ساتھ مساوات شرو
+ڈنگر کے[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 582.
-LaTeX Info: Redefining \sffamily on input line 582.
-LaTeX Info: Redefining \ttfamily on input line 582.
-LaTeX Info: Redefining \rmfamily on input line 582.
-LaTeX Info: Redefining \sffamily on input line 582.
-LaTeX Info: Redefining \ttfamily on input line 582.
-LaTeX Info: Redefining \rmfamily on input line 597.
-LaTeX Info: Redefining \sffamily on input line 597.
-LaTeX Info: Redefining \ttfamily on input line 597.
-LaTeX Info: Redefining \rmfamily on input line 597.
-LaTeX Info: Redefining \sffamily on input line 597.
-LaTeX Info: Redefining \ttfamily on input line 597.
-LaTeX Info: Redefining \rmfamily on input line 597.
-LaTeX Info: Redefining \sffamily on input line 597.
-LaTeX Info: Redefining \ttfamily on input line 597.
+LaTeX Font Info:    Font shape `TU/JameelNooriNastaleeq(2)/b/n' will be
+(Font)              scaled to size 12.0pt on input line 114.
 
-Underfull \hbox (badness 10000) in paragraph at lines 597--597
-[][][]\TU/JameelNooriNastaleeq(0)/m/n/8 یہ اس حقیقت کے ساتھ مطابقت رکھتی ہے کہ 
-غیر تعویض پذیر قالبوں کو بیک وقت وتری نہیں بنایا جا سکتا (یعنی، انہیں ایک جیسی 
-متشابہ تبادلہ سے وتری نہیں بنایا جا سکتا)، جبکہ تعویض پذیر[]
+Underfull \hbox (badness 10000) in paragraph at lines 115--116
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 چونکہ کوانٹائی میکانیات کی شماریاتی تشریح 
+کی جاتی ہے ، لہٰذا اس میں احتمال کلیدی کردار ادا کرتا ہے۔ اسی لیے میں اصل موضوع
+ سے ہٹ کر نظریہ احتمال پر تبصرہ[]
  []
 
+[4]
+LaTeX Info: Redefining \rmfamily on input line 142.
+LaTeX Info: Redefining \sffamily on input line 142.
+LaTeX Info: Redefining \ttfamily on input line 142.
+LaTeX Font Info:    Font shape `TU/JameelNooriNastaleeq(2)/m/n' will be
+(Font)              scaled to size 5.0pt on input line 150.
 
-Underfull \hbox (badness 10000) in paragraph at lines 597--598
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 حقیقتاً، \TU/JameelNooriNastaleeq(2)/m/n
-/9 ہر دو قابل مشاہدہ کے ایسے جوڑے جن کے عاملین غیر تعویض پذیر ہوں \TU/JameelNoo
-riNastaleeq(2)/b/n/10 کے لیے ”اصول عدم یقینیت“ پایا جاتا ہے؛ ہم انہیں \TU/AASam
-eerSagarNastaleeqBold(0)/m/n/10 غیر ہم آہنگ قابل[]
+Underfull \hbox (badness 10000) in paragraph at lines 157--161
+[][]\TU/AASameerSagarNastaleeqBold(0)/b/n/10 سوال ۱: \TU/JameelNooriNastaleeq(2
+)/b/n/10 اگر ہم اس گروہ سے بلا منصوبہ ایک فرد منتخب کریں ، تو اس بات کا کیا \TU
+/AASameerSagarNastaleeqBold(0)/b/n/10 احتمال \TU/JameelNooriNastaleeq(2)/b/n/10
+ ہو گا کہ اس فرد کی عمر $\OT1/ppl/m/n/10 15$ \TU/JameelNooriNastaleeq(2)/b/n/10
+ سال ہو؟ \TU/AASameerSagarNastaleeqBold(0)/b/n/10 جواب: \TU/JameelNooriNastalee
+q(2)/b/n/10 چودہ میں ایک[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 597--598
-[]\TU/AASameerSagarNastaleeqBold(0)/m/n/10 مشاہدہ[][][][] \TU/JameelNooriNastal
-eeq(2)/b/n/10 کہتے ہیں۔ غیر ہم آہنگ قابل مشاہدہ کے مشترکہ امتیازی تفاعل نہیں پا
-ئے جاتے؛ کم از کم ان کے مشترکہ امتیازی تفاعلات کا مکمل سلسلہ نہیں ہو گا ([]
+Underfull \hbox (badness 10000) in paragraph at lines 157--161
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 امکان ہو گا کیونکہ کُل $\OT1/ppl/m/n/10 14
+$ \TU/JameelNooriNastaleeq(2)/b/n/10 افراد ہیں اور ہر ایک فرد کے انتخاب کا امکا
+ن ایک جیسا ہے ، لہٰذا ایسا ہونے کا احتمال چودہ میں سے ایک $\OT1/zplm/m/n/10 ([]
+)$ \TU/JameelNooriNastaleeq(2)/b/n/10 ہو گا۔ اگر $\OML/zplm/m/it/10 j$ \TU/Jame
+elNooriNastaleeq(2)/b/n/10 عمر کے[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 601.
-LaTeX Info: Redefining \sffamily on input line 601.
-LaTeX Info: Redefining \ttfamily on input line 601.
 
-Underfull \hbox (badness 10000) in paragraph at lines 601--602
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 مثال کے طور پر،( جیسا کہ ہم باب [][]۴[][
-] []میں دیکھیں گے) ہائیڈروجن جوہر کی ہیملٹنی، اس کے زاویائی معیار حرکت کی مقدار
-، اور زاویائی معیار حرکت کا $\OML/zplm/m/it/10 z$ \TU/JameelNooriNastaleeq(2)/b
-/n/10 جزو[]
+Underfull \hbox (badness 10000) in paragraph at lines 163--165
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 دھیان رہے کہ چودہ یا پندرہ سال عمر کے فرد 
+کے انتخاب کا احتمال ان دونوں کے انفرادی احتمال کا مجموعہ، یعنی $[]$ ہو گا۔واضح 
+رہے کہ تمام احتمالات کا مجموعہ اکائی[]
  []
 
+[5]
+LaTeX Info: Redefining \rmfamily on input line 170.
+LaTeX Info: Redefining \sffamily on input line 170.
+LaTeX Info: Redefining \ttfamily on input line 170.
 
-Underfull \hbox (badness 10000) in paragraph at lines 601--602
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 باہمی ہم آہنگ قابل مشاہدہ ہیں، اور ہم ان ت
-ینوں کے بیک وقت امتیازی تفاعلات تیار کر کے انہیں متعلقہ امتیازی قیمتوں کے لحاظ 
-سے نام دیں گے۔ اس کے[]
+Underfull \hbox (badness 1701) in paragraph at lines 169--173
+[][]\TU/AASameerSagarNastaleeqBold(0)/b/n/10 سوال ۲:  \TU/JameelNooriNastaleeq(
+2)/b/n/10 کون سی عمر \TU/AASameerSagarNastaleeqBold(0)/b/n/10 سب سے زیادہ محتمل
+[][][][] \TU/JameelNooriNastaleeq(2)/b/n/10 ہے؟ \TU/AASameerSagarNastaleeqBold(
+0)/b/n/10 جواب:  $\OT1/ppl/m/n/10 25$\TU/JameelNooriNastaleeq(2)/b/n/10 ، چونکہ
+ پانچ اشخاص اتنی عمر رکھتے ہیں جبکہ اس کے بعد سب سے زیادہ تعداد[]
  []
 
-[108]
-Underfull \hbox (badness 10000) in paragraph at lines 603--603
-[][][]\TU/JameelNooriNastaleeq(0)/m/n/8 جناب بوہر کو یہ ڈھونڈنے میں کافی دشواری
- پیش آئی کہ (مثلاً) $\OML/zplm/m/it/8 x$ \TU/JameelNooriNastaleeq(0)/m/n/8 کی پ
-یمائش کس طرح اس سے قبل موجود $\OML/zplm/m/it/8 p$ \TU/JameelNooriNastaleeq(0)/m
-/n/8 کی قیمت کو تباہ کرتی ہے۔حقیقت یہ ہے کہ کسی بھی پیمائش کے لیے ضروری[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 603--603
-[]\TU/JameelNooriNastaleeq(0)/m/n/8 ہے کہ ذرے کو کسی طرح کریدا جائے، مثلاً اس پ
-ر شعاع روشن کی جائے۔تاہم، ذرے کا مقام دریافت کرنے کے لئے استعمال کیا گیا نوریہ 
-اس ذرے کو نا معلوم معیار حرکت منتقل کرتا ہے۔اب آپ[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 603--604
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 یاد رہے کہ اصول عدم یقینیت کوانٹائی نظری
-ہ میں اضافی مفروضہ نہیں، بلکہ شماریاتی مفہوم کا نتیجہ ہے۔ آپ تعجب سے پوچھ سکتے 
-ہیں کہ تجربہ گاہ میں ہم ایک[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 603--604
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 ذرے کے مقام اور معیار حرکت دونوں کا تعین ک
-یوں نہیں کر سکتے؟ آپ یقیناً ایک ذرے کا مقام ناپ سکتے ہیں ، تاہم اس پیمائش سے تف
-اعل موج ایک نقطے[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 603--604
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 پر نوکیلی صورت اختیار کرتے ہوئے منہدم ہوتا
- ہے، اور آپ (فوریئر نظریہ سے) جانتے ہیں کہ طول موج کا وسیع پھیلاؤ نوکیلی تفاعل 
-موج پیدا کرتا ہے، لہٰذا[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 603--604
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 اس کے معیار حرکت کا پھیلاؤ بھی زیادہ ہو گا
-۔ اب اگر آپ ذرے کے معیار حرکت کی پیمائش کریں تو یہ حال ایک لمبی سائن نما موج پر
- منہدم ہو گا، جس کا طول[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 603--604
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 موج (اب) پوری طرح معین لیکن مقام پہلی پیما
-ئش سے مختلف ہو گا۔[][] مسئلہ یہ ہے کہ دوسری پیمائش، پہلی پیمائش کے نتیجہ کو متر
-وک کرتی ہے۔ صرف اس[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 603--604
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 صورت دوسری پیمائش ذرے کے حال پر اثر انداز 
-نہیں ہو گی جب تفاعل موج بیک وقت دونوں قابل مشاہدہ کے ا امتیازی حال ہو ( ایسی صو
-رت میں دوسری[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 633--637
-[] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۳.۱۵: []دکھائیں کہ دو غیر تعویض پذی
-ر عاملین کے مشترکہ امتیازی تفاعلات کا مکمل سلسلہ نہیں پایا جاتا۔ \TU/JameelNoor
-iNastaleeq(2)/m/n/9 اشارہ: \TU/JameelNooriNastaleeq(2)/b/n/10 دکھائیں کہ اگر $[
-]$ اور $[]$ کے[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 641.
-LaTeX Info: Redefining \sffamily on input line 641.
-LaTeX Info: Redefining \ttfamily on input line 641.
-LaTeX Info: Redefining \rmfamily on input line 641.
-LaTeX Info: Redefining \sffamily on input line 641.
-LaTeX Info: Redefining \ttfamily on input line 641.
-LaTeX Info: Redefining \rmfamily on input line 642.
-LaTeX Info: Redefining \sffamily on input line 642.
-LaTeX Info: Redefining \ttfamily on input line 642.
-LaTeX Info: Redefining \rmfamily on input line 642.
-LaTeX Info: Redefining \sffamily on input line 642.
-LaTeX Info: Redefining \ttfamily on input line 642.
-
-Underfull \hbox (badness 10000) in paragraph at lines 641--643
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 ہم ہارمونی مرتعش کے زمینی حال (سوال [][]۲.
-۱۱[][][]) اور آزاد ذرے کے گاؤسی موجی اکٹھ( سوال [][]۲.۲۲[][][]) کے تفاعل موج دی
-کھ چکے ہیں جو موضع و معیار حرکت کے[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 641--643
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 کیا ہو گا؟ اصول عدم یقینیت کے ثبوت کے دلائ
-ل میں عدم مساوات دو نقطوں پر پیش آئی: مساوات [][]۳.۵۹[][] []اور مساوات [][]۳.۶۰
-[][][]۔ ہم دونوں کو عدم مساوات کے[]
- []
-
-[109]
-LaTeX Info: Redefining \rmfamily on input line 644.
-LaTeX Info: Redefining \sffamily on input line 644.
-LaTeX Info: Redefining \ttfamily on input line 644.
-LaTeX Info: Redefining \rmfamily on input line 644.
-LaTeX Info: Redefining \sffamily on input line 644.
-LaTeX Info: Redefining \ttfamily on input line 644.
-
-Underfull \hbox (badness 10000) in paragraph at lines 647--649
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 ہو تب مساوات کی صورت پائی جائے گی۔ اب $\OM
-S/zplm/m/n/10 h\OML/zplm/m/it/10 f\OMS/zplm/m/n/10 j\OML/zplm/m/it/10 f\OMS/zpl
-m/m/n/10 i$ \TU/JameelNooriNastaleeq(2)/b/n/10 یقیناً حقیقی ہے، لہٰذا مستقل $\O
-ML/zplm/m/it/10 c$ \TU/JameelNooriNastaleeq(2)/b/n/10 لازماً خالص خیالی ہو گا؛ 
-جسے ہم $\OML/zplm/m/it/10 ia$ \TU/JameelNooriNastaleeq(2)/b/n/10 لکھتے ہیں۔ یوں
- اقل عدم یقینیت[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 656.
-LaTeX Info: Redefining \sffamily on input line 656.
-LaTeX Info: Redefining \ttfamily on input line 656.
-
-Underfull \hbox (badness 10000) in paragraph at lines 660--660
-[][][]\TU/JameelNooriNastaleeq(0)/m/n/8 دھیان رہے کہ یہاں صرف $\OT1/zplm/m/n/8 
-^^I$ \TU/JameelNooriNastaleeq(0)/m/n/8 کا $\OML/zplm/m/it/8 x$ \TU/JameelNooriN
-astaleeq(0)/m/n/8 کے تابع ہونا زیرِ بحث ہے؛ ”مستقلات“ $\OML/zplm/m/it/8 A$\TU/J
-ameelNooriNastaleeq(0)/m/n/8 ،$\OML/zplm/m/it/8 a$\TU/JameelNooriNastaleeq(0)/m
-/n/8 ، $\OMS/zplm/m/n/8 h\OML/zplm/m/it/8 x\OMS/zplm/m/n/8 i$ \TU/JameelNooriNa
-staleeq(0)/m/n/8 ، اور $\OMS/zplm/m/n/8 h\OML/zplm/m/it/8 p\OMS/zplm/m/n/8 i$ \
-TU/JameelNooriNastaleeq(0)/m/n/8 تمام وقت کے تابع ہو سکتے ہیں، بلکہ $\OT1/zplm/
-m/n/8 ^^I$ \TU/JameelNooriNastaleeq(0)/m/n/8 اقل صورت سے ارتقا کر سکتا[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 664.
-LaTeX Info: Redefining \sffamily on input line 664.
-LaTeX Info: Redefining \ttfamily on input line 664.
-LaTeX Info: Redefining \rmfamily on input line 674.
-LaTeX Info: Redefining \sffamily on input line 674.
-LaTeX Info: Redefining \ttfamily on input line 674.
-LaTeX Info: Redefining \rmfamily on input line 674.
-LaTeX Info: Redefining \sffamily on input line 674.
-LaTeX Info: Redefining \ttfamily on input line 674.
-
-Underfull \hbox (badness 10000) in paragraph at lines 673--675
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 یکساں تیار کردہ نظام پر بار بار پیمائش کے 
-نتائج کا معیاری انحراف بعض اوقات لاپرواہی سے $\OT1/zplm/m/n/10 ^^A\OML/zplm/m/i
-t/10 x$ \TU/JameelNooriNastaleeq(2)/b/n/10 (متغیر $\OML/zplm/m/it/10 x$ \TU/Jam
-eelNooriNastaleeq(2)/b/n/10 کی”عدم یقینیت“) لکھا جاتا ہے جو ایک کمزور[]
- []
-
-[110]
-LaTeX Info: Redefining \rmfamily on input line 678.
-LaTeX Info: Redefining \sffamily on input line 678.
-LaTeX Info: Redefining \ttfamily on input line 678.
-LaTeX Info: Redefining \rmfamily on input line 678.
-LaTeX Info: Redefining \sffamily on input line 678.
-LaTeX Info: Redefining \ttfamily on input line 678.
-LaTeX Info: Redefining \rmfamily on input line 679.
-LaTeX Info: Redefining \sffamily on input line 679.
-LaTeX Info: Redefining \ttfamily on input line 679.
-LaTeX Info: Redefining \rmfamily on input line 679.
-LaTeX Info: Redefining \sffamily on input line 679.
-LaTeX Info: Redefining \ttfamily on input line 679.
-
-Underfull \hbox (badness 10000) in paragraph at lines 677--680
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 چونکہ خصوصی نظریہ اضافیت کے مقام و وقت کے 
-چار سمتیات [][] میں $\OML/zplm/m/it/10 x$ \TU/JameelNooriNastaleeq(2)/b/n/10 او
-ر $\OML/zplm/m/it/10 t$ \TU/JameelNooriNastaleeq(2)/b/n/10 ( بلکہ $\OML/zplm/m/
-it/10 ct$\TU/JameelNooriNastaleeq(2)/b/n/10 ) اکٹھے شامل ہوتے ہیں، جبکہ توانائی
- و معیار حرکت کے چار[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 677--680
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 سمتیات میں $\OML/zplm/m/it/10 p$ \TU/Jamee
-lNooriNastaleeq(2)/b/n/10 اور $\OML/zplm/m/it/10 E$ \TU/JameelNooriNastaleeq(2)
-/b/n/10 ( بلکہ $\OML/zplm/m/it/10 E\OT1/zplm/m/n/10 /\OML/zplm/m/it/10 c$\TU/Ja
-meelNooriNastaleeq(2)/b/n/10 ) اکٹھے شامل ہوتے ہیں لہٰذا خصوصی نظریہ اضافیت کے 
-نقطہ نظر سے توانائی و وقت کے روپ کو موضع و معیار حرکت[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 677--680
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 کے روپ کا نتیجہ تصور کیا جا سکتا ہے۔ یوں ن
-ظریہ اضافیت میں مساوات [][]۳.۷۰[][] []اور مساوات [][]۳.۶۹[][] []ایک دوسرے کے لی
-ے لازم و ملزوم ہیں۔ لیکن ہم اضافیتی[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 677--680
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 کوانٹائی میکانیات نہیں کر رہے۔ مساوات شروڈ
-نگر صریحاً غیر اضافیتی ہے۔ یہ $\OML/zplm/m/it/10 t$ \TU/JameelNooriNastaleeq(2)
-/b/n/10 اور $\OML/zplm/m/it/10 x$ \TU/JameelNooriNastaleeq(2)/b/n/10 کو ایک جیس
-ی اہمیت نہیں دیتی ( بطور تفرقی مساوات یہ $\OML/zplm/m/it/10 t$ \TU/JameelNooriN
-astaleeq(2)/b/n/10 میں یک[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 677--680
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 رتبی جبکہ $\OML/zplm/m/it/10 x$ \TU/Jameel
-NooriNastaleeq(2)/b/n/10 میں دو رتبی ہے)، اور مساوات [][]۳.۶۹[][] []سے قطعاً مس
-اوات [][]۳.۷۰[][] []مراد نہیں لی جا سکتی۔ میں اب توانائی و وقت کا اصول عدم یقین
-یت اخذ کرتا ہوں اور[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 681--682
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 اب مقام، معیار حرکت، اور توانائی تمام حر
-کیاتی متغیرات ہیں، جو کسی بھی وقت پر نظام کے قابل پیمائش خواص ہیں۔ تاہم ( کم از
- کم غیر اضافیتی نظریہ میں) وقت[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 681--682
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 حرکیاتی متغیر نہیں؛ آپ مقام اور توانائی کی
- پیمائش کے طرز پر ذرے کا ”وقت“ نہیں ناپ سکتے۔ وقت ایک \TU/JameelNooriNastaleeq(
-2)/m/n/9 غیر تابع \TU/JameelNooriNastaleeq(2)/b/n/10 متغیر ہے اور حرکیاتی مقادی
-ر اس کے تفاعلات[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 683--684
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 یہ جاننے کے لیے کہ نظام کتنا تیزی سے تبد
-یل ہوتا ہے، ہم وقت کے لحاظ سے کسی قابل مشاہدہ $\OML/zplm/m/it/10 Q\OT1/zplm/m/n
-/10 (\OML/zplm/m/it/10 x\OT1/ppl/m/n/10 , \OML/zplm/m/it/10 p\OT1/ppl/m/n/10 , 
-\OML/zplm/m/it/10 t\OT1/zplm/m/n/10 )$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی تو
-قعاتی قیمت کے تفرق کا حساب کرتے[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 700.
-LaTeX Info: Redefining \sffamily on input line 700.
-LaTeX Info: Redefining \ttfamily on input line 700.
-LaTeX Info: Redefining \rmfamily on input line 700.
-LaTeX Info: Redefining \sffamily on input line 700.
-LaTeX Info: Redefining \ttfamily on input line 700.
-
-Underfull \hbox (badness 10000) in paragraph at lines 699--701
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 یہ خود ایک دلچسپ اور کارآمد نتیجہ ہے ( سوا
-ل [][]۳.۱۷[][] []اور [][]۳.۳۱[][] []دیکھیں)۔ عمومی صورت میں جہاں عامل صریحاً وق
-ت کا تابع نہیں ہو گا،[][] یہ کہتی ہے کہ توقعاتی[]
- []
-
-[111]
-LaTeX Info: Redefining \rmfamily on input line 702.
-LaTeX Info: Redefining \sffamily on input line 702.
-LaTeX Info: Redefining \ttfamily on input line 702.
-
-Underfull \hbox (badness 10000) in paragraph at lines 721--724
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 ہے ، لہٰذا $\OT1/zplm/m/n/10 ^^A\OML/zplm/
-m/it/10 t$ \TU/JameelNooriNastaleeq(2)/b/n/10 اتنے وقت کو ظاہر کرتا ہے جتنے میں
- $\OML/zplm/m/it/10 Q$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی توقعاتی قیمت ایک م
-عیاری انحراف کے برابر تبدیل ہو۔ بالخصوص $\OT1/zplm/m/n/10 ^^A\OML/zplm/m/it/10 
-t$ \TU/JameelNooriNastaleeq(2)/b/n/10 اس قابل مشاہدہ $\OML/zplm/m/it/10 Q$ \TU/
-JameelNooriNastaleeq(2)/b/n/10 پر[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 721--724
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 منحصر ہو گا جس پر آپ غور کر رہے ہوں؛ کسی ا
-یک قابل مشاہدہ کی تبدیلی بہت تیز ہو سکتی ہے جبکہ دوسرے کی بہت سست ہو سکتی ہے۔ ت
-اہم چھوٹی $\OT1/zplm/m/n/10 ^^A\OML/zplm/m/it/10 E$ \TU/JameelNooriNastaleeq(2)
-/b/n/10 کی[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 721--724
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 صورت میں تمام قابل مشاہدہ کی تبدیلی کی شرح
- بہت سست رفتار ہو گی؛ اس کو یوں بھی بیان کیا جا سکتا ہے کہ اگر ایک قابل مشاہدہ 
-بہت تیزی سے تبدیل ہوتا ہو[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 727.
-LaTeX Info: Redefining \sffamily on input line 727.
-LaTeX Info: Redefining \ttfamily on input line 727.
-
-Underfull \hbox (badness 10000) in paragraph at lines 726--728
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 مثال  ۳.۵: []ساکن حال کی انتہائی صورت میں 
-جہاں توانائی یکتا طور پر معین ہو گی، تمام توقعاتی قیمتیں وقت کے لحاظ سے مستقل ہ
-وں گی ([]
- []
-
-[112]
-LaTeX Info: Redefining \rmfamily on input line 739.
-LaTeX Info: Redefining \sffamily on input line 739.
-LaTeX Info: Redefining \ttfamily on input line 739.
-LaTeX Info: Redefining \rmfamily on input line 742.
-LaTeX Info: Redefining \sffamily on input line 742.
-LaTeX Info: Redefining \ttfamily on input line 742.
-LaTeX Info: Redefining \rmfamily on input line 746.
-LaTeX Info: Redefining \sffamily on input line 746.
-LaTeX Info: Redefining \ttfamily on input line 746.
-LaTeX Info: Redefining \rmfamily on input line 756.
-LaTeX Info: Redefining \sffamily on input line 756.
-LaTeX Info: Redefining \ttfamily on input line 756.
-LaTeX Info: Redefining \rmfamily on input line 756.
-LaTeX Info: Redefining \sffamily on input line 756.
-LaTeX Info: Redefining \ttfamily on input line 756.
-LaTeX Info: Redefining \rmfamily on input line 762.
-LaTeX Info: Redefining \sffamily on input line 762.
-LaTeX Info: Redefining \ttfamily on input line 762.
-
-Underfull \hbox (badness 10000) in paragraph at lines 761--763
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 مثال  ۳.۷: []ذرہ $\OT1/zplm/m/n/10 ^^A$ \T
-U/JameelNooriNastaleeq(2)/b/n/10 تقریباً $\OT1/ppl/m/n/10 10[]$ \TU/JameelNoori
-Nastaleeq(2)/b/n/10 سیکنڈ حیات رہنے کے بعد ازخود ٹکڑے ہو جاتا ہے۔اس کی کمیت کی 
-تمام پیمائشوں کی مستطیلی ترسیم، جرس کی شکل[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 761--763
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 کی قوس دے گی، جس کا وسط $\OT1/ppl/m/n/10 1
-232 []\OT1/zplm/m/n/10 /\OT1/ppl/m/n/10 c[]$ \TU/JameelNooriNastaleeq(2)/b/n/10
- پر ہو گا اور جس کی چوڑائی تقریباً $\OT1/ppl/m/n/10 120 []\OT1/zplm/m/n/10 /\OT
-1/ppl/m/n/10 c[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 ہو گی (شکل [][]۳.۲[][][])۔
- ساکن صورت توانائی ([]
- []
+LaTeX Info: Redefining \rmfamily on input line 175.
+LaTeX Info: Redefining \sffamily on input line 175.
+LaTeX Info: Redefining \ttfamily on input line 175.
 
-LaTeX Info: Redefining \rmfamily on input line 766.
-LaTeX Info: Redefining \sffamily on input line 766.
-LaTeX Info: Redefining \ttfamily on input line 766.
-LaTeX Info: Redefining \rmfamily on input line 777.
-LaTeX Info: Redefining \sffamily on input line 777.
-LaTeX Info: Redefining \ttfamily on input line 777.
-LaTeX Info: Redefining \rmfamily on input line 777.
-LaTeX Info: Redefining \sffamily on input line 777.
-LaTeX Info: Redefining \ttfamily on input line 777.
-LaTeX Info: Redefining \rmfamily on input line 783.
-LaTeX Info: Redefining \sffamily on input line 783.
-LaTeX Info: Redefining \ttfamily on input line 783.
-LaTeX Info: Redefining \rmfamily on input line 783.
-LaTeX Info: Redefining \sffamily on input line 783.
-LaTeX Info: Redefining \ttfamily on input line 783.
-LaTeX Info: Redefining \rmfamily on input line 783.
-LaTeX Info: Redefining \sffamily on input line 783.
-LaTeX Info: Redefining \ttfamily on input line 783.
-
-Underfull \hbox (badness 10000) in paragraph at lines 783--784
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 کسی نقطے سے گزرتا ہے؛ مثال [][]۳.۷[][] []م
-یں یہ ایک غیر مستحکم ذرے کے عرصہ حیات کو ظاہر کرتا ہے۔ تاہم ، تمام صورتوں میں، 
-$\OT1/zplm/m/n/10 ^^A\OML/zplm/m/it/10 t$ \TU/JameelNooriNastaleeq(2)/b/n/10 اس
- دورانیے کو ظاہر کرتا ہے[]
- []
-
-[113]
-LaTeX Info: Redefining \rmfamily on input line 785.
-LaTeX Info: Redefining \sffamily on input line 785.
-LaTeX Info: Redefining \ttfamily on input line 785.
-
-Underfull \hbox (badness 10000) in paragraph at lines 785--786
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 عموماً کہا جاتا ہے کہ اصول عدم یقینیت کی
- وجہ سے کوانٹائی میکانیات میں توانائی صحیح معنوں میں بقائی نہیں، یعنی آپ کو اجا
-زت ہے کہ توانائی $\OT1/zplm/m/n/10 ^^A\OML/zplm/m/it/10 E$ \TU/JameelNooriNasta
-leeq(2)/b/n/10 ”ادھار“ لے[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 785--786
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 رونما ہو۔ اب توانائی و وقت کے اصول عدم یقی
-نیت کے کئی جائز مطلب لیے جا سکتے ہیں، تاہم یہ ان میں سے ایک نہیں۔ ہمیں کوانٹائی
- میکانیات کہیں بھی توانائی[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 785--786
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 کی بقا کی خلاف ورزی کی اجازت نہیں دیتی اور
- نہ ہی مساوات [][]۳.۷۴[][] []کے حصول میں کوئی ایسی اجازت شامل کی گئی۔ تاہم، حقی
-قت یہ ہے کہ اصول عدم یقینیت[]
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 785--786
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 انتہائی زیادہ مضبوط ہے: اس کے غلط استعمال 
-کے باوجود نتائج زیادہ غلط نہیں ہوتے، اور یہی وجہ ہے کہ ماہر طبیعیات عموماً اس ک
-و استعمال کرتے ہوئے زیادہ محتاط[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 789.
-LaTeX Info: Redefining \sffamily on input line 789.
-LaTeX Info: Redefining \ttfamily on input line 789.
-LaTeX Info: Redefining \rmfamily on input line 798.
-LaTeX Info: Redefining \sffamily on input line 798.
-LaTeX Info: Redefining \ttfamily on input line 798.
-LaTeX Info: Redefining \rmfamily on input line 798.
-LaTeX Info: Redefining \sffamily on input line 798.
-LaTeX Info: Redefining \ttfamily on input line 798.
-LaTeX Info: Redefining \rmfamily on input line 798.
-LaTeX Info: Redefining \sffamily on input line 798.
-LaTeX Info: Redefining \ttfamily on input line 798.
-LaTeX Info: Redefining \rmfamily on input line 798.
-LaTeX Info: Redefining \sffamily on input line 798.
-LaTeX Info: Redefining \ttfamily on input line 798.
-LaTeX Info: Redefining \rmfamily on input line 802.
-LaTeX Info: Redefining \sffamily on input line 802.
-LaTeX Info: Redefining \ttfamily on input line 802.
-
-Underfull \hbox (badness 10000) in paragraph at lines 799--803
-[] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۳.۱۸: []معیاری انحراف $\OML/zplm/m/
-it/10 ^^[[]$\TU/JameelNooriNastaleeq(2)/b/n/10 ، $\OML/zplm/m/it/10 ^^[[]$ \TU/
-JameelNooriNastaleeq(2)/b/n/10 ، اور $[]\OMS/zplm/m/n/10 h\OML/zplm/m/it/10 x\O
-MS/zplm/m/n/10 i\OT1/zplm/m/n/10 / [] \OML/zplm/m/it/10 t$ \TU/JameelNooriNasta
-leeq(2)/b/n/10 کی ٹھیک ٹھیک قیمتوں کا حساب کرتے ہوئے سوال [][]۲.۵[][] []کے تفاع
-ل موج اور قابل[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 806.
-LaTeX Info: Redefining \sffamily on input line 806.
-LaTeX Info: Redefining \ttfamily on input line 806.
-
-Underfull \hbox (badness 6510) in paragraph at lines 803--807
-[] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۳.۱۹: []معیاری انحراف $\OML/zplm/m/
-it/10 ^^[[]$\TU/JameelNooriNastaleeq(2)/b/n/10 ، $\OML/zplm/m/it/10 ^^[[]$ \TU/
-JameelNooriNastaleeq(2)/b/n/10 ، اور $[]\OMS/zplm/m/n/10 h\OML/zplm/m/it/10 x\O
-MS/zplm/m/n/10 i\OT1/zplm/m/n/10 / [] \OML/zplm/m/it/10 t$ \TU/JameelNooriNasta
-leeq(2)/b/n/10 کی ٹھیک ٹھیک قیمتوں کا حساب کرتے ہوئے سوال [][]۲.۴۳[][] []میں آز
-اد ذرے کے موجی اکٹھ[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 810.
-LaTeX Info: Redefining \sffamily on input line 810.
-LaTeX Info: Redefining \ttfamily on input line 810.
-
-Underfull \hbox (badness 10000) in paragraph at lines 807--811
-[] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۳.۲۰:  دکھائیں کہ قابل مشاہدہ $\OML
-/zplm/m/it/10 x$ \TU/JameelNooriNastaleeq(2)/b/n/10 کے لیے توانائی و وقت کا اصو
-ل عدم یقینیت، تخفیف کے بعد، سوال [][]۳.۱۴[][] []کے اصول عدم یقینیت کا روپ اختیا
-ر[]
- []
-
-[114]
-LaTeX Info: Redefining \rmfamily on input line 817.
-LaTeX Info: Redefining \sffamily on input line 817.
-LaTeX Info: Redefining \ttfamily on input line 817.
-LaTeX Info: Redefining \rmfamily on input line 817.
-LaTeX Info: Redefining \sffamily on input line 817.
-LaTeX Info: Redefining \ttfamily on input line 817.
-LaTeX Info: Redefining \rmfamily on input line 817.
-LaTeX Info: Redefining \sffamily on input line 817.
-LaTeX Info: Redefining \ttfamily on input line 817.
-
-Underfull \hbox (badness 10000) in paragraph at lines 817--818
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 دو ابعاد میں ایک سادہ سمتیہ $[]$پر غور کری
-ں (شکل[][]۳.۳[][][]-ا)۔ آپ اس سمتیہ کو کس طرح بیان کریں گے؟ سب سے آسان طریقہ یہ
- ہو گا کہ آپ $\OML/zplm/m/it/10 x$ \TU/JameelNooriNastaleeq(2)/b/n/10 اور $\OML
-/zplm/m/it/10 y$[]
+Underfull \hbox (badness 10000) in paragraph at lines 174--178
+[][]\TU/AASameerSagarNastaleeqBold(0)/b/n/10 سوال ۳:  وسطانیہ[][][][] \TU/Jamee
+lNooriNastaleeq(2)/b/n/10 عمر کیا ہے؟ \TU/AASameerSagarNastaleeqBold(0)/b/n/10 
+جواب:  \TU/JameelNooriNastaleeq(2)/b/n/10 چونکہ $\OT1/ppl/m/n/10 7$ \TU/JameelN
+ooriNastaleeq(2)/b/n/10 لوگوں کی عمر $\OT1/ppl/m/n/10 23$ \TU/JameelNooriNastal
+eeq(2)/b/n/10 سے کم اور $\OT1/ppl/m/n/10 7$ \TU/JameelNooriNastaleeq(2)/b/n/10 
+لوگوں کی عمر $\OT1/ppl/m/n/10 23$ \TU/JameelNooriNastaleeq(2)/b/n/10 سے زیادہ ہ
+ے، لہٰذا جواب $\OT1/ppl/m/n/10 23$ \TU/JameelNooriNastaleeq(2)/b/n/10 ہو گا۔[]
  []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 817--818
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 پیش کرے گی ( شکل [][]۳.۳[][][]-ج)۔ حقیقت م
-یں آپ دونوں ایک ہی سمتیہ کو دو مختلف اساس، $\OT1/zplm/m/n/10 (\OMS/zplm/m/n/10 
-f[]\OT1/ppl/m/n/10 , []\OMS/zplm/m/n/10 g\OT1/zplm/m/n/10 )$ \TU/JameelNooriNas
-taleeq(2)/b/n/10 اور $\OT1/zplm/m/n/10 ([]\OT1/ppl/m/n/10 , []\OT1/zplm/m/n/10 
-)$ \TU/JameelNooriNastaleeq(2)/b/n/10 ، کی صورت میں بیان کر رہے[]
- []
-
 
-Overfull \hbox (20.949pt too wide) in paragraph at lines 846--854
+LaTeX Info: Redefining \rmfamily on input line 180.
+LaTeX Info: Redefining \sffamily on input line 180.
+LaTeX Info: Redefining \ttfamily on input line 180.
+LaTeX Info: Redefining \rmfamily on input line 189.
+LaTeX Info: Redefining \sffamily on input line 189.
+LaTeX Info: Redefining \ttfamily on input line 189.
+
+Underfull \hbox (badness 10000) in paragraph at lines 188--190
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 دھیان رہے کہ عین ممکن ہے کہ گروہ میں کسی ک
+ی بھی عمر گروہ کی اوسط یا وسطانیہ کے برابر نہ ہو۔ مثال کے طور پر، اس مثال میں ک
+سی کی عمر بھی $\OT1/ppl/m/n/10 21$ \TU/JameelNooriNastaleeq(2)/b/n/10 یا $\OT1/
+ppl/m/n/10 23$[]
+ []
+
+[6]
+Underfull \hbox (badness 2671) in paragraph at lines 191--195
+[][]\TU/AASameerSagarNastaleeqBold(0)/b/n/10 سوال ۵:  \TU/JameelNooriNastaleeq(
+2)/b/n/10 عمروں کے مربعوں کی اوسط کیا ہو گی ؟ \TU/AASameerSagarNastaleeqBold(0)
+/b/n/10 جواب:  \TU/JameelNooriNastaleeq(2)/b/n/10 آپ $[]$ احتمال سے $\OT1/ppl/m
+/n/10 14[] \OT1/zplm/m/n/10 = \OT1/ppl/m/n/10 196$ \TU/JameelNooriNastaleeq(2)/
+b/n/10 حاصل کر سکتے ہیں، یا $[]$ احتمال سے[]
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 202.
+LaTeX Info: Redefining \sffamily on input line 202.
+LaTeX Info: Redefining \ttfamily on input line 202.
+LaTeX Info: Redefining \rmfamily on input line 202.
+LaTeX Info: Redefining \sffamily on input line 202.
+LaTeX Info: Redefining \ttfamily on input line 202.
+LaTeX Info: Redefining \rmfamily on input line 202.
+LaTeX Info: Redefining \sffamily on input line 202.
+LaTeX Info: Redefining \ttfamily on input line 202.
+
+Underfull \hbox (badness 10000) in paragraph at lines 201--203
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 (مساوات [][]۱.۶[][][]، [][]۱.۷[][] []، اور
+ [][]۱.۸[][] []اس کی خصوصی صورتیں ہیں۔) یاد رہے کہ مربع کی اوسط $\OMS/zplm/m/n/
+10 h\OML/zplm/m/it/10 j[]\OMS/zplm/m/n/10 i$ \TU/JameelNooriNastaleeq(2)/b/n/10
+ عموماً اوسط کے مربع $\OMS/zplm/m/n/10 h\OML/zplm/m/it/10 j\OMS/zplm/m/n/10 i[]
+$ \TU/JameelNooriNastaleeq(2)/b/n/10 کے برابر نہیں ہو گی۔ مثال کے[]
+ []
+
+
+Overfull \hbox (9.92244pt too wide) in paragraph at lines 209--214
  [][][][][][] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 863--864
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 یہی کچھ کوانٹائی میکانیات میں نظام کے حا
-ل کے لیے درست ہو گا۔ اس کو سمتیہ $\OMS/zplm/m/n/10 j[]\OT1/zplm/m/n/10 (\OML/zp
-lm/m/it/10 t\OT1/zplm/m/n/10 )\OMS/zplm/m/n/10 i$ \TU/JameelNooriNastaleeq(2)/b
-/n/10 سے ظاہر کیا جا سکتا ہے، جو ”باہر ہلبرٹ فضا“ میں بستا ہے، اور جسے[]
+Overfull \hbox (9.92244pt too wide) in paragraph at lines 218--223
+ [][][][][][] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 863--864
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 ہم مختلف اساس کے لحاظ سے بیان کر سکتے ہیں۔
- درحقیقت موضعی امتیازی تفاعلات کی اساس میں $\OMS/zplm/m/n/10 j[]i$ \TU/JameelNo
-oriNastaleeq(2)/b/n/10 کے توسیعی میں ضریب ، موجی تفاعل $\OT1/zplm/m/n/10 ^^I(\O
-ML/zplm/m/it/10 x\OT1/ppl/m/n/10 , \OML/zplm/m/it/10 t\OT1/zplm/m/n/10 )$[]
+Underfull \hbox (badness 10000) in paragraph at lines 226--226
+[][]\TU/JameelNooriNastaleeq(2)/b/n/10 شكل ۱.۵: |دونوں مستطیل ترسیمات میں وسطان
+یہ کی قیمت ایک جیسی ہے، اوسط کی قیمت ایک جیسی ہے، اور سب سے زیادہ احتمال کی قیم
+ت ایک جیسی ہے، تاہم[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 867.
-LaTeX Info: Redefining \sffamily on input line 867.
-LaTeX Info: Redefining \ttfamily on input line 867.
+LaTeX Info: Redefining \rmfamily on input line 230.
+LaTeX Info: Redefining \sffamily on input line 230.
+LaTeX Info: Redefining \ttfamily on input line 230.
 
-Underfull \hbox (badness 10000) in paragraph at lines 867--867
-[][][]\TU/JameelNooriNastaleeq(0)/m/n/8 میں اس کو $\OML/zplm/m/it/8 g[]$ \TU/Ja
-meelNooriNastaleeq(0)/m/n/8 (مساوات [][]۳.۳۹[][][]) نہیں کہنا چاہتا ، چونکہ وہ 
-اس کا موضعی اساس میں روپ ہے، اور یہاں پورا مقصد کسی بھی مخصوص اساس سے چھٹکارا ح
-اصل کرنا ہے۔ یقیناً ، میں نے پہلی[]
- []
-
-
-Underfull \hbox (badness 6842) in paragraph at lines 866--868
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 (جہاں $[]$ کا امتیازی تفاعل ، جس کی امتیاز
-ی قیمت $\OML/zplm/m/it/10 x$ \TU/JameelNooriNastaleeq(2)/b/n/10 ہے ، سمتیہ $\OM
-S/zplm/m/n/10 j\OML/zplm/m/it/10 x\OMS/zplm/m/n/10 i$ \TU/JameelNooriNastaleeq(
-2)/b/n/10 ظاہر کرتا ہے) [][]، جبکہ معیار حرکت امتیازی تفاعلات کی اساس میں $\OMS
-/zplm/m/n/10 j[]i$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی توسیع[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 871.
-LaTeX Info: Redefining \sffamily on input line 871.
-LaTeX Info: Redefining \ttfamily on input line 871.
-
-Underfull \hbox (badness 10000) in paragraph at lines 870--872
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 (جہاں $[]$ کا امتیازی تفاعل، جس کی امتیازی
- قیمت $\OML/zplm/m/it/10 p$ \TU/JameelNooriNastaleeq(2)/b/n/10 ہے، سمتیہ $\OMS/
-zplm/m/n/10 j\OML/zplm/m/it/10 p\OMS/zplm/m/n/10 i$ \TU/JameelNooriNastaleeq(2)
-/b/n/10 ظاہر کرتا ہے)۔[][] ہم $\OMS/zplm/m/n/10 j[]i$ \TU/JameelNooriNastaleeq(
-2)/b/n/10 کی توسیع کو توانائی امتیازی تفاعلات کی اساس میں بھی[]
- []
-
-[115]
-LaTeX Info: Redefining \rmfamily on input line 875.
-LaTeX Info: Redefining \sffamily on input line 875.
-LaTeX Info: Redefining \ttfamily on input line 875.
-LaTeX Info: Redefining \rmfamily on input line 891.
-LaTeX Info: Redefining \sffamily on input line 891.
-LaTeX Info: Redefining \ttfamily on input line 891.
-LaTeX Info: Redefining \rmfamily on input line 895.
-LaTeX Info: Redefining \sffamily on input line 895.
-LaTeX Info: Redefining \ttfamily on input line 895.
-
-Underfull \hbox (badness 10000) in paragraph at lines 909--910
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 بعد میں ہمیں ایسے نظاموں سے واسطہ ہو گا 
-جن کے خطی غیر تابع احوال کی تعداد متناہی عدد $\OT1/zplm/m/n/10 (\OML/zplm/m/it/
-10 N\OT1/zplm/m/n/10 )$ \TU/JameelNooriNastaleeq(2)/b/n/10 ہو گی۔سمتیہ $\OMS/zp
-lm/m/n/10 j[]\OT1/zplm/m/n/10 (\OML/zplm/m/it/10 t\OT1/zplm/m/n/10 )\OMS/zplm/m
-/n/10 i$ \TU/JameelNooriNastaleeq(2)/b/n/10 ایسی صورت میں $\OML/zplm/m/it/10 N$
- \TU/JameelNooriNastaleeq(2)/b/n/10 ابعادی[]
+Underfull \hbox (badness 10000) in paragraph at lines 230--231
+[][]\TU/JameelNooriNastaleeq(2)/b/n/10 شکل [][]۱.۵[][] []کی شکل و صورت میں واضح
+ فرق پایا جاتا ہے، اگرچہ ان کی اوسط کی قیمت ایک جیسی ہے، وسطانیہ کی قیمت ایک جی
+سی ہے، سب سے زیادہ احتمال کی قیمت[]
  []
 
 
-Underfull \hbox (badness 4792) in paragraph at lines 909--910
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 سمتیہ فضا میں بستا ہے؛ جس کو (کسی دیے گئے 
-اساس کے لحاظ سے)، $\OT1/zplm/m/n/10 (\OML/zplm/m/it/10 N\OT1/zplm/m/n/10 )$ \TU
-/JameelNooriNastaleeq(2)/b/n/10 عناصر کی قطار سے ظاہر کیا جا سکتا ہے، جبکہ عامل
-ین $\OT1/zplm/m/n/10 (\OML/zplm/m/it/10 N \OMS/zplm/m/n/10 ^^B \OML/zplm/m/it/1
-0 N\OT1/zplm/m/n/10 )$ \TU/JameelNooriNastaleeq(2)/b/n/10 سادہ قالب[]
+Underfull \hbox (badness 10000) in paragraph at lines 230--231
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 ایک جیسی ہے اور اجزاء کی تعداد ایک جیسی ہے
+۔ ان میں پہلی شکل اوسط کے قریب نوکیلے ابھار جیسی ہے جبکہ دوسری شکل افقی چوڑی صو
+رت رکھتی ہے۔ (مثال[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 909--910
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 کا روپ اختیار کرتے ہیں۔ یہ سادہ ترین کوانٹ
-ائی نظام ہیں؛ جن میں لامتناہی آبادی سمتیہ فضا سے وابستہ باریکیاں نہیں پائی جاتی
-۔ ان میں سب سے آسان دو حال کا[]
- []
-
-[116] [117]
-LaTeX Info: Redefining \rmfamily on input line 961.
-LaTeX Info: Redefining \sffamily on input line 961.
-LaTeX Info: Redefining \ttfamily on input line 961.
-LaTeX Info: Redefining \rmfamily on input line 961.
-LaTeX Info: Redefining \sffamily on input line 961.
-LaTeX Info: Redefining \ttfamily on input line 961.
-LaTeX Info: Redefining \rmfamily on input line 961.
-LaTeX Info: Redefining \sffamily on input line 961.
-LaTeX Info: Redefining \ttfamily on input line 961.
-
-Underfull \hbox (badness 2990) in paragraph at lines 961--962
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 یہ (دیگر چیزوں کے علاوہ )  \TU/AASameerS
-agarNastaleeqBold(0)/m/n/10 ارتعاش نیوٹرینو[][][][] \TU/JameelNooriNastaleeq(2)
-/b/n/10 کا ایک سادہ نمونہ ہے جہاں $\OMS/zplm/m/n/10 j\OT1/ppl/m/n/10 1\OMS/zplm
-/m/n/10 i$ \TU/AASameerSagarNastaleeqBold(0)/m/n/10 الیکٹران نیوٹرینو[][][][]\T
-U/JameelNooriNastaleeq(2)/b/n/10 ، اور $\OMS/zplm/m/n/10 j\OT1/ppl/m/n/10 2\OMS
-/zplm/m/n/10 i$ \TU/AASameerSagarNastaleeqBold(0)/m/n/10 میون نیوٹرینو[][][][] 
-\TU/JameelNooriNastaleeq(2)/b/n/10 کو ظاہر کرتا ہے؛ اگر[]
+Underfull \hbox (badness 10000) in paragraph at lines 230--231
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 شکل سے ظاہر ہو گی۔) ہمیں اوسط قیمت کے لحاظ
+ سے کسی بھی مقدار کی تقسیم کی ”وسعت“، عددی صورت میں درکار ہو گی۔ اس کا ایک سیدھ
+ا طریقہ یہ ہو سکتا[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 961--962
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 ہیملٹنی میں خلاف وتر جزو $\OT1/zplm/m/n/10
- (\OML/zplm/m/it/10 g\OT1/zplm/m/n/10 )$ \TU/JameelNooriNastaleeq(2)/b/n/10 غیر
- معدوم ہو تب وقت گزرنے کے ساتھ بار بار الیکٹران نیوٹرینو تبدیل ہو کر میون نیوٹر
-ینو میں اور میون نیوٹرینو واپس[]
+Underfull \hbox (badness 10000) in paragraph at lines 233--235
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 لے کر تمام $\OT1/zplm/m/n/10 ^^A\OML/zplm/
+m/it/10 j$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی اوسط تلاش کریں۔ ایسا کرنے سے ی
+ہ مسئلہ پیش آتا ہے کہ ان کا جواب صفر ہو گا، کیونکہ اوسط کی تعریف کے تحت اوسط سے
+ زیادہ اور اوسط[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 965.
-LaTeX Info: Redefining \sffamily on input line 965.
-LaTeX Info: Redefining \ttfamily on input line 965.
-LaTeX Info: Redefining \rmfamily on input line 965.
-LaTeX Info: Redefining \sffamily on input line 965.
-LaTeX Info: Redefining \ttfamily on input line 965.
-LaTeX Info: Redefining \rmfamily on input line 965.
-LaTeX Info: Redefining \sffamily on input line 965.
-LaTeX Info: Redefining \ttfamily on input line 965.
-LaTeX Info: Redefining \rmfamily on input line 965.
-LaTeX Info: Redefining \sffamily on input line 965.
-LaTeX Info: Redefining \ttfamily on input line 965.
-
-Underfull \hbox (badness 10000) in paragraph at lines 965--966
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 کوانٹائی میکانیات میں اندرونی ضرب کو \TU
-/AASameerSagarNastaleeqBold(0)/m/n/10 ڈیراک علامتیت[][][][] \TU/JameelNooriNast
-aleeq(2)/b/n/10 سے ظاہر کیا جاتا ہے جو تکونی قوسین، $\OMS/zplm/m/n/10 h$ \TU/Ja
-meelNooriNastaleeq(2)/b/n/10 اور $\OMS/zplm/m/n/10 i$\TU/JameelNooriNastaleeq(2
-)/b/n/10 ، اور افقی لکیر $\OMS/zplm/m/n/10 j$\TU/JameelNooriNastaleeq(2)/b/n/10
- ، پر مشتمل ہے۔ یوں کوانٹائی[]
+[7]
+Underfull \hbox (badness 10000) in paragraph at lines 238--240
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 (چونکہ $\OMS/zplm/m/n/10 h\OML/zplm/m/it/1
+0 j\OMS/zplm/m/n/10 i$ \TU/JameelNooriNastaleeq(2)/b/n/10 مستقل ہے ، لہٰذا اس ک
+و مجموعے کی علامت سے باہر لے جایا جا سکتا ہے۔) اس مسئلے سے چھٹکارا حاصل کرنے کے
+ لیے آپ $\OT1/zplm/m/n/10 ^^A\OML/zplm/m/it/10 j$ \TU/JameelNooriNastaleeq(2)/b
+/n/10 کی مطلق قیمتوں[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 965--966
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 میکانیات میں تکونی قوسین کو قوسین نہیں بلک
-ہ عاملین تصور کریں۔ اندرونی ضرب $\OMS/zplm/m/n/10 h\OML/zplm/m/it/10 ^^K\OMS/zp
-lm/m/n/10 j\OML/zplm/m/it/10 ^^L\OMS/zplm/m/n/10 i$ \TU/JameelNooriNastaleeq(2)
-/b/n/10 کو دو حصوں $\OMS/zplm/m/n/10 h\OML/zplm/m/it/10 ^^K\OMS/zplm/m/n/10 j$ 
-\TU/JameelNooriNastaleeq(2)/b/n/10 اور $\OMS/zplm/m/n/10 j\OML/zplm/m/it/10 ^^L
-\OMS/zplm/m/n/10 i$ \TU/JameelNooriNastaleeq(2)/b/n/10 میں تقسیم کیا جاتا ہے جن
-ہیں[]
+Underfull \hbox (badness 10000) in paragraph at lines 238--240
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 کی اوسط لے سکتے ہیں، لیکن $\OT1/zplm/m/n/1
+0 ^^A\OML/zplm/m/it/10 j$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی مطلق قیمتوں کے 
+ساتھ کام کرنا مشکلات پیدا کرتا ہے۔ اس کے بجائے، منفی علامت سے نجات حاصل کرنے کی
+ خاطر، ہم[]
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 243.
+LaTeX Info: Redefining \sffamily on input line 243.
+LaTeX Info: Redefining \ttfamily on input line 243.
+LaTeX Info: Redefining \rmfamily on input line 243.
+LaTeX Info: Redefining \sffamily on input line 243.
+LaTeX Info: Redefining \ttfamily on input line 243.
+
+Underfull \hbox (badness 10000) in paragraph at lines 242--244
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 اس قیمت کو تقسیم کی \TU/AASameerSagarNasta
+leeqBold(0)/b/n/10 تغیریت[][][][] \TU/JameelNooriNastaleeq(2)/b/n/10 کہتے ہیں ،
+ جبکہ تغیریت کے جذر $\OML/zplm/m/it/10 ^^[$ \TU/JameelNooriNastaleeq(2)/b/n/10 
+کو \TU/AASameerSagarNastaleeqBold(0)/b/n/10 معیاری انحراف[][][][] \TU/JameelNoo
+riNastaleeq(2)/b/n/10 کہتے ہیں۔ روایتی طور پر $\OML/zplm/m/it/10 ^^[$ \TU/Jamee
+lNooriNastaleeq(2)/b/n/10 کو اوسط $\OMS/zplm/m/n/10 h\OML/zplm/m/it/10 j\OMS/zp
+lm/m/n/10 i$ \TU/JameelNooriNastaleeq(2)/b/n/10 کے گرد وسعت کی[]
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 258.
+LaTeX Info: Redefining \sffamily on input line 258.
+LaTeX Info: Redefining \ttfamily on input line 258.
+LaTeX Info: Redefining \rmfamily on input line 258.
+LaTeX Info: Redefining \sffamily on input line 258.
+LaTeX Info: Redefining \ttfamily on input line 258.
+
+Underfull \hbox (badness 10000) in paragraph at lines 258--259
+[][]\TU/JameelNooriNastaleeq(2)/b/n/10 عملی استعمال میں $\OML/zplm/m/it/10 ^^[$
+ \TU/JameelNooriNastaleeq(2)/b/n/10 اس کلیے سے بہت آسانی سے حاصل ہو گا۔ آپ $\OM
+S/zplm/m/n/10 h\OML/zplm/m/it/10 j[]\OMS/zplm/m/n/10 i$ \TU/JameelNooriNastalee
+q(2)/b/n/10 اور $\OMS/zplm/m/n/10 h\OML/zplm/m/it/10 j\OMS/zplm/m/n/10 i[]$ \TU
+/JameelNooriNastaleeq(2)/b/n/10 معلوم کر کے ان کے فرق کا جذر لے لیں۔ جیسا کہ می
+ں ذکر کر چکا[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 965--966
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 بالترتیب \TU/AASameerSagarNastaleeqBold(0)
-/m/n/10 تفاعلیہ[][][][] \TU/JameelNooriNastaleeq(2)/b/n/10 اور \TU/AASameerSaga
-rNastaleeqBold(0)/m/n/10 سمتاویہ[][][][] \TU/JameelNooriNastaleeq(2)/b/n/10 کہت
-ے ہیں۔ ان میں سے موخر الذکر ایک سمتیہ ہے، مگر اول الذکر کیا ہے؟ یہ اس لحاظ سے س
-متیات کا ایک  \TU/JameelNooriNastaleeq(2)/m/n/9 خطی تفاعل \TU/JameelNooriNastal
-eeq(2)/b/n/10 ہے کہ[]
+Underfull \hbox (badness 10000) in paragraph at lines 258--259
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 ہوں ، $\OMS/zplm/m/n/10 h\OML/zplm/m/it/10
+ j[]\OMS/zplm/m/n/10 i$ \TU/JameelNooriNastaleeq(2)/b/n/10 اور $\OMS/zplm/m/n/1
+0 h\OML/zplm/m/it/10 j\OMS/zplm/m/n/10 i[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 
+عموماً ایک دوسرے کے برابر نہیں ہوں گے۔ جیسا کہ آپ مساوات [][]۱.۱۱[][] []سے دیکھ
+ سکتے ہیں، $\OML/zplm/m/it/10 ^^[[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 غیر منف
+ی ہو گا، لہٰذا مساوات [][]۱.۱۲[][][]
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 266.
+LaTeX Info: Redefining \sffamily on input line 266.
+LaTeX Info: Redefining \ttfamily on input line 266.
+
+Underfull \hbox (badness 10000) in paragraph at lines 266--267
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 اب تک ہم \TU/AASameerSagarNastaleeqBold(0)
+/b/n/10 منفصل[][][][] \TU/JameelNooriNastaleeq(2)/b/n/10 متغیرات کی بات کرتے آئ
+ے ہیں ، جن کی قیمتیں جداگانہ ہوتی ہیں (گزشتہ مثال میں ہم نے افراد کی عمروں کی ب
+ات کی ، جن کی پیمائش[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 965--966
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 اس کے دائیں جانب ایک سمتیہ چسپاں کرنے سے ا
-یک( مخلوط) عدد حاصل ہوتا ہے جو اندرونی ضرب ہو گا۔( ایک عامل کے ساتھ سمتیہ چسپاں
- کرنے سے دوسرا[]
+Underfull \hbox (badness 10000) in paragraph at lines 266--267
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 سالوں میں ہوتی ہے، لہٰذا $\OML/zplm/m/it/1
+0 j$ \TU/JameelNooriNastaleeq(2)/b/n/10 عدد صحیح تھا)۔ تاہم اس تصور کو آسانی سے
+ استمراری تقسیم تک وسعت دی جا سکتی ہے۔ اگر میں گلی میں بلا منصوبہ ایک شخص کا[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 965--966
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 سمتیہ حاصل ہوتا ہے جبکہ ایک تفاعلیہ کے سات
-ھ سمتیہ چسپاں کرنے سے ایک عدد حاصل ہوتا ہے۔) جیسا آپ دیکھیں گے کوانٹائی میکانیا
-ت میں تفاعلیہ کو ایک[]
- []
-
-[118]
-Underfull \hbox (badness 10000) in paragraph at lines 968--970
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 جہاں چوکور قوسین $\OT1/zplm/m/n/10 [[] ]$ 
-\TU/JameelNooriNastaleeq(2)/b/n/10 میں وہ تفاعل پر کیا جائے گا جو تفاعلیہ کے دا
-ئیں ہاتھ سمتاویہ میں موجود ہو گا۔ ایک متناہی ابعاد سمتیہ فضا میں، جہاں سمتیات ک
-و[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 979.
-LaTeX Info: Redefining \sffamily on input line 979.
-LaTeX Info: Redefining \ttfamily on input line 979.
-
-Underfull \hbox (badness 10000) in paragraph at lines 981--982
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 تفاعلیہ کی ایک علیحدہ وجود کا تصور ہمیں 
-طاقتور اور خوبصورت علامتیت کا موقع فراہم کرتی ہے( اگرچہ اس کتاب میں اس سے فائدہ
- نہیں اٹھایا جائے گا)۔ مثال کے[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 989.
-LaTeX Info: Redefining \sffamily on input line 989.
-LaTeX Info: Redefining \ttfamily on input line 989.
-
-Underfull \hbox (badness 10000) in paragraph at lines 996--998
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 (جو عامل مماثل ہے)۔ چونکہ کسی بھی سمتیہ $\
-OMS/zplm/m/n/10 j\OML/zplm/m/it/10 ^^K\OMS/zplm/m/n/10 i$ \TU/JameelNooriNastal
-eeq(2)/b/n/10 پر عمل کرتے ہوئے یہ عامل اساس$\OMS/zplm/m/n/10 fj\OML/zplm/m/it/1
-0 e[]\OMS/zplm/m/n/10 ig$ \TU/JameelNooriNastaleeq(2)/b/n/10 میں سمتیہ $\OMS/zp
-lm/m/n/10 j\OML/zplm/m/it/10 ^^K\OMS/zplm/m/n/10 i$ \TU/JameelNooriNastaleeq(2)
-/b/n/10 کی وسعت کو دوبارہ سے حاصل کرتا[]
- []
-
-[119]
-LaTeX Info: Redefining \rmfamily on input line 1009.
-LaTeX Info: Redefining \sffamily on input line 1009.
-LaTeX Info: Redefining \ttfamily on input line 1009.
-LaTeX Info: Redefining \rmfamily on input line 1009.
-LaTeX Info: Redefining \sffamily on input line 1009.
-LaTeX Info: Redefining \ttfamily on input line 1009.
-LaTeX Info: Redefining \rmfamily on input line 1014.
-LaTeX Info: Redefining \sffamily on input line 1014.
-LaTeX Info: Redefining \ttfamily on input line 1014.
-
-Underfull \hbox (badness 10000) in paragraph at lines 1036--1038
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 جہاں $\OMS/zplm/m/n/10 j\OT1/ppl/m/n/10 1\
-OMS/zplm/m/n/10 i\OT1/ppl/m/n/10 , \OMS/zplm/m/n/10 j\OT1/ppl/m/n/10 2\OMS/zplm
-/m/n/10 i$ \TU/JameelNooriNastaleeq(2)/b/n/10 اکائی متعامد اساس اور $\OML/zplm/
-m/it/10 E$ \TU/JameelNooriNastaleeq(2)/b/n/10 ایسا عدد ہے جس کا بُعد توانائی کا
- ہے۔ اس کے امتیازی قیمتیں اور ( $\OMS/zplm/m/n/10 j\OT1/ppl/m/n/10 1\OMS/zplm/m
-/n/10 i$ \TU/JameelNooriNastaleeq(2)/b/n/10 اور $\OMS/zplm/m/n/10 j\OT1/ppl/m/n
-/10 2\OMS/zplm/m/n/10 i$ \TU/JameelNooriNastaleeq(2)/b/n/10 کے خطی جوڑ کی صورت 
-میں[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 1045.
-LaTeX Info: Redefining \sffamily on input line 1045.
-LaTeX Info: Redefining \ttfamily on input line 1045.
-[120]
-Underfull \hbox (badness 10000) in paragraph at lines 1048--1051
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 کی صورت میں لکھا جا سکتا ہے۔ \TU/JameelNoo
-riNastaleeq(2)/m/n/9 اشارہ:  \TU/JameelNooriNastaleeq(2)/b/n/10 تمام ممکنہ سمتی
-ات پر عامل کے عمل سے عامل کو جانچا جاتا ہے لہٰذا کسی بھی سمتیہ $\OMS/zplm/m/n/1
-0 j\OML/zplm/m/it/10 ^^K\OMS/zplm/m/n/10 i$ \TU/JameelNooriNastaleeq(2)/b/n/10 
-کے لیے آپ کو درج ذیل[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 1056.
-LaTeX Info: Redefining \sffamily on input line 1056.
-LaTeX Info: Redefining \ttfamily on input line 1056.
-
-LaTeX Font Warning: Font shape `TU/JameelNooriNastaleeq(0)/b/n' undefined
-(Font)              using `TU/JameelNooriNastaleeq(0)/m/n' instead on input lin
-e 1056.
-
-LaTeX Font Info:    Font shape `TU/JameelNooriNastaleeq(0)/m/n' will be
-(Font)              scaled to size 14.4pt on input line 1056.
-LaTeX Info: Redefining \rmfamily on input line 1058.
-LaTeX Info: Redefining \sffamily on input line 1058.
-LaTeX Info: Redefining \ttfamily on input line 1058.
-LaTeX Info: Redefining \rmfamily on input line 1058.
-LaTeX Info: Redefining \sffamily on input line 1058.
-LaTeX Info: Redefining \ttfamily on input line 1058.
-
-Underfull \hbox (badness 10000) in paragraph at lines 1057--1059
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 بنائیں(صفحہ ۴۱۸[] پر سوال [][]A-۴[][] []دی
-کھیں)۔عین ممکن ہے کہ آپ نتائج کو پہچان پائیں؛ (اکائی متعامد سازی کے علاوہ)[][] 
-یہ لیژانڈر کثیر رکنیاں ہیں (جدول[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 1062.
-LaTeX Info: Redefining \sffamily on input line 1062.
-LaTeX Info: Redefining \ttfamily on input line 1062.
-LaTeX Info: Redefining \rmfamily on input line 1062.
-LaTeX Info: Redefining \sffamily on input line 1062.
-LaTeX Info: Redefining \ttfamily on input line 1062.
-LaTeX Info: Redefining \rmfamily on input line 1075.
-LaTeX Info: Redefining \sffamily on input line 1075.
-LaTeX Info: Redefining \ttfamily on input line 1075.
-
-Underfull \hbox (badness 10000) in paragraph at lines 1072--1077
-[] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۳.۲۷:  \TU/AASameerSagarNastaleeqBo
-ld(0)/m/n/10 ترتیبی پیمائشیں[][][][]\TU/JameelNooriNastaleeq(2)/b/n/10 :  قابل 
-مشاہدہ $\OML/zplm/m/it/10 A$ \TU/JameelNooriNastaleeq(2)/b/n/10 کو ظاہر کرنے وا
-لے عامل $[]$ کے دو اکائی شدہ امتیازی احوال $\OML/zplm/m/it/10  []$\TU/JameelNoo
-riNastaleeq(2)/b/n/10 اور $\OML/zplm/m/it/10  []$\TU/JameelNooriNastaleeq(2)/b/
-n/10 ، جن کے[]
+Underfull \hbox (badness 10000) in paragraph at lines 266--267
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 انتخاب کر کے اس کی عمر پوچھوں تو اس کا احت
+مال \TU/JameelNooriNastaleeq(2)/m/n/9 صفر \TU/JameelNooriNastaleeq(2)/b/n/10 ہو
+ گا کہ اس کی عمر ٹھیک $\OT1/ppl/m/n/10 16$ \TU/JameelNooriNastaleeq(2)/b/n/10 س
+ال $\OT1/ppl/m/n/10 4$ \TU/JameelNooriNastaleeq(2)/b/n/10 گھنٹے، $\OT1/ppl/m/n/
+10 27$ \TU/JameelNooriNastaleeq(2)/b/n/10 منٹ اور $\OT1/ppl/m/n/10 3.37524$ \TU
+/JameelNooriNastaleeq(2)/b/n/10 سیکنڈ ہو۔ یہاں اس کی عمر کے[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1072--1077
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 امتیازی قیمتیں بالترتیب $\OML/zplm/m/it/10
- a[]$\TU/JameelNooriNastaleeq(2)/b/n/10 اور $\OML/zplm/m/it/10 a[]$\TU/JameelNo
-oriNastaleeq(2)/b/n/10 ہیں، پائے جاتے ہیں۔ قابل مشاہدہ $\OML/zplm/m/it/10 B$ \T
-U/JameelNooriNastaleeq(2)/b/n/10 کو ظاہر کرنے والے عامل $[]$ کے دو اکائی شدہ ام
-تیازی احوال $\OML/zplm/m/it/10 ^^^[]$\TU/JameelNooriNastaleeq(2)/b/n/10 اور $\O
-ML/zplm/m/it/10 ^^^[]$[]
+Underfull \hbox (badness 10000) in paragraph at lines 266--267
+[]$\OT1/ppl/m/n/10 16$ \TU/JameelNooriNastaleeq(2)/b/n/10 اور $\OT1/ppl/m/n/10 
+17$ \TU/JameelNooriNastaleeq(2)/b/n/10 سال کے بیچ ہونے کے احتمال کی بات کرنا مع
+قول ہو گا۔بہت کم وقفے کی صورت میں احتمال \TU/JameelNooriNastaleeq(2)/m/n/9 وقفے
+ کی لمبائی کے براہ راست متناسب \TU/JameelNooriNastaleeq(2)/b/n/10 ہو گا۔ مثال ک
+ے[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1086--1087
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 قابل مشاہدہ $\OML/zplm/m/it/10 B$ \TU/Ja
-meelNooriNastaleeq(2)/b/n/10 کی پیمائش کے فوراً بعد دوبارہ $\OML/zplm/m/it/10 A
-$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی پیمائش کی جاتی ہے۔نتیجہ $\OML/zplm/m/it
-/10 a[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 حاصل کرنے کا احتمال کیا ہو گا؟ ( دھ
-یان رہے کہ اگر میں آپ کو $\OML/zplm/m/it/10 B$[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 1091.
-LaTeX Info: Redefining \sffamily on input line 1091.
-LaTeX Info: Redefining \ttfamily on input line 1091.
-
-Underfull \hbox (badness 10000) in paragraph at lines 1088--1092
-[] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۳.۲۸:  لامتناہی چوکور کنویں کے $\OM
-L/zplm/m/it/10 n$ \TU/JameelNooriNastaleeq(2)/b/n/10 ویں ساکن حال کی معیار حرکت
- و فضا تفاعل موج $\OT1/zplm/m/n/10 ^^H[](\OML/zplm/m/it/10 p\OT1/ppl/m/n/10 , \
-OML/zplm/m/it/10 t\OT1/zplm/m/n/10 )$ \TU/JameelNooriNastaleeq(2)/b/n/10 تلاش ک
-ریں۔ $\OMS/zplm/m/n/10 j\OT1/zplm/m/n/10 ^^H[](\OML/zplm/m/it/10 p\OT1/ppl/m/n/
-10 , \OML/zplm/m/it/10 t\OT1/zplm/m/n/10 )\OMS/zplm/m/n/10 j[]$\TU/JameelNooriN
-astaleeq(2)/b/n/10 اور[]
- []
-
-[121]
-Underfull \hbox (badness 10000) in paragraph at lines 1102--1104
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 لامتناہی تک ارتعاش جاری نہیں رکھتا لہٰذا ا
-س کی معیار حرکت کی قیمتیں ایک سعت پر مشتمل ہوں گی۔اس کا معیار حرکت و فضا تفاعل 
-موج $\OT1/zplm/m/n/10 ^^H(\OML/zplm/m/it/10 p\OT1/ppl/m/n/10 , 0\OT1/zplm/m/n/1
-0 )$[]
+Underfull \hbox (badness 2460) in paragraph at lines 266--267
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 طور پر ، $\OT1/ppl/m/n/10 16$ \TU/JameelNo
+oriNastaleeq(2)/b/n/10 سال اور $\OT1/ppl/m/n/10 16$ \TU/JameelNooriNastaleeq(2)
+/b/n/10 سال دو دن کے بیچ عمر کا احتمال، $\OT1/ppl/m/n/10 16$ \TU/JameelNooriNas
+taleeq(2)/b/n/10 سال اور $\OT1/ppl/m/n/10 16$ \TU/JameelNooriNastaleeq(2)/b/n/1
+0 سال ایک دن کے بیچ عمر کے احتمال کا دگنا ہو گا۔(سوائے ایسی صورت کے جب[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1102--1104
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 تلاش کریں۔ $\OMS/zplm/m/n/10 j\OT1/zplm/m/
-n/10 ^^I(\OML/zplm/m/it/10 x\OT1/ppl/m/n/10 , 0\OT1/zplm/m/n/10 )\OMS/zplm/m/n/
-10 j[]$\TU/JameelNooriNastaleeq(2)/b/n/10 اور $\OMS/zplm/m/n/10 j\OT1/zplm/m/n/
-10 ^^H(\OML/zplm/m/it/10 p\OT1/ppl/m/n/10 , 0\OT1/zplm/m/n/10 )\OMS/zplm/m/n/10
- j[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 ترسیم کر کے ( مرکزی چوٹی کے اطراف صفرو
-ں کے بیچ) چوڑائیاں $\OML/zplm/m/it/10 ![]$\TU/JameelNooriNastaleeq(2)/b/n/10 او
-ر $\OML/zplm/m/it/10 ![]$ \TU/JameelNooriNastaleeq(2)/b/n/10 تعین کریں۔[]
- []
-
-LaTeX Info: Redefining \rmfamily on input line 1127.
-LaTeX Info: Redefining \sffamily on input line 1127.
-LaTeX Info: Redefining \ttfamily on input line 1127.
-LaTeX Info: Redefining \rmfamily on input line 1135.
-LaTeX Info: Redefining \sffamily on input line 1135.
-LaTeX Info: Redefining \ttfamily on input line 1135.
-LaTeX Info: Redefining \rmfamily on input line 1135.
-LaTeX Info: Redefining \sffamily on input line 1135.
-LaTeX Info: Redefining \ttfamily on input line 1135.
-LaTeX Info: Redefining \rmfamily on input line 1135.
-LaTeX Info: Redefining \sffamily on input line 1135.
-LaTeX Info: Redefining \ttfamily on input line 1135.
-[122]
-Underfull \hbox (badness 4403) in paragraph at lines 1136--1141
-[] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۳.۳۲:  توانائی و وقت کی عدم یقینیت 
-کے اصول کا ایک دلچسپ روپ $\OT1/zplm/m/n/10 ^^A\OML/zplm/m/it/10 t \OT1/zplm/m/n
-/10 = \OML/zplm/m/it/10 ^^\\OT1/zplm/m/n/10 /\OML/zplm/m/it/10 ^^Y$ \TU/JameelN
-ooriNastaleeq(2)/b/n/10 ہے جہاں ابتدائی حال $\OT1/zplm/m/n/10 ^^I(\OML/zplm/m/i
-t/10 x\OT1/ppl/m/n/10 , 0\OT1/zplm/m/n/10 )$ \TU/JameelNooriNastaleeq(2)/b/n/10
- کے متعامد[]
+Underfull \hbox (badness 10000) in paragraph at lines 266--267
+[]$\OT1/ppl/m/n/10 16$ \TU/JameelNooriNastaleeq(2)/b/n/10 سال قبل، عین اسی دن، 
+کسی وجہ سے بہت زیادہ بچے پیدا ہوئے ہوں۔ ایسی صورت میں اس قاعدے کے اطلاق کے نقطہ
+ نظر سے ایک یا دو دن کا وقفہ بہت[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1136--1141
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 حال تک $\OT1/zplm/m/n/10 ^^I(\OML/zplm/m/i
-t/10 x\OT1/ppl/m/n/10 , \OML/zplm/m/it/10 t\OT1/zplm/m/n/10 )$ \TU/JameelNooriN
-astaleeq(2)/b/n/10 کی ارتقا کے لیے درکار وقت $\OML/zplm/m/it/10 ^^\$ \TU/Jameel
-NooriNastaleeq(2)/b/n/10 ہے۔ دو (اکائی متعامد) ساکن احوال کے برابر حصوں پر مشتم
-ل ( اختیاری) مخفیہ کا تفاعل موج[]
+Underfull \hbox (badness 10000) in paragraph at lines 266--267
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 لمبا وقفہ ہے۔ اگر زیادہ بچوں کی اس پیدائش 
+کا دورانیہ چھ گھنٹے پر مشتمل ہو تب ہم ایک سیکنڈ، یا زیادہ محفوظ رہنے کی خاطر، ا
+س سے بھی کم دورانیے کا وقفہ لیں[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1144.
-LaTeX Info: Redefining \sffamily on input line 1144.
-LaTeX Info: Redefining \ttfamily on input line 1144.
-LaTeX Info: Redefining \rmfamily on input line 1144.
-LaTeX Info: Redefining \sffamily on input line 1144.
-LaTeX Info: Redefining \ttfamily on input line 1144.
-
-Underfull \hbox (badness 10000) in paragraph at lines 1141--1147
-[] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۳.۳۳:  []ہارمونی مرتعش کے ساکن احوا
-ل کی (اکائی متعامد) اساس (مساوات [][]۲.۶۷[][][]) میں قالبی ارکان $\OMS/zplm/m/n
-/10 h\OML/zplm/m/it/10 n\OMS/zplm/m/n/10 j\OML/zplm/m/it/10 x\OMS/zplm/m/n/10 j
-\OML/zplm/m/it/10 n[]\OMS/zplm/m/n/10 i$ \TU/JameelNooriNastaleeq(2)/b/n/10 اور
- $\OMS/zplm/m/n/10 h\OML/zplm/m/it/10 n\OMS/zplm/m/n/10 j\OML/zplm/m/it/10 p\OM
-S/zplm/m/n/10 j\OML/zplm/m/it/10 n[]\OMS/zplm/m/n/10 i$ \TU/JameelNooriNastalee
-q(2)/b/n/10 تلاش[]
+[8]
+Underfull \hbox (badness 10000) in paragraph at lines 275--275
+[][][] \TU/JameelNooriNastaleeq(2)/b/n/10 بلا منصوبہ منتخب کیے گئے رکن کا $\OML
+/zplm/m/it/10 x$ \TU/JameelNooriNastaleeq(2)/b/n/10 اور[][]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1152--1154
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۳.۳۴:  ایک ہارمونی مرتعش ایسے حال می
-ں ہے کہ اس کی توانائی کی پیمائش، ایک جتنے احتمال کے ساتھ، $\OT1/zplm/m/n/10 (\O
-T1/ppl/m/n/10 1\OT1/zplm/m/n/10 /\OT1/ppl/m/n/10 2\OT1/zplm/m/n/10 )\U/msb/m/n/
-10 }\OML/zplm/m/it/10 !$ \TU/JameelNooriNastaleeq(2)/b/n/10 یا $\OT1/zplm/m/n/1
-0 (\OT1/ppl/m/n/10 3\OT1/zplm/m/n/10 /\OT1/ppl/m/n/10 2\OT1/zplm/m/n/10 )\U/msb
-/m/n/10 }\OML/zplm/m/it/10 !$ \TU/JameelNooriNastaleeq(2)/b/n/10 دے[]
+Underfull \hbox (badness 10000) in paragraph at lines 275--275
+[][][] \TU/JameelNooriNastaleeq(2)/b/n/10 بلا منصوبہ منتخب کیے گئے رکن کا $\OML
+/zplm/m/it/10 x$ \TU/JameelNooriNastaleeq(2)/b/n/10 اور[][]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1158.
-LaTeX Info: Redefining \sffamily on input line 1158.
-LaTeX Info: Redefining \ttfamily on input line 1158.
-LaTeX Info: Redefining \rmfamily on input line 1159.
-LaTeX Info: Redefining \sffamily on input line 1159.
-LaTeX Info: Redefining \ttfamily on input line 1159.
-LaTeX Info: Redefining \rmfamily on input line 1159.
-LaTeX Info: Redefining \sffamily on input line 1159.
-LaTeX Info: Redefining \ttfamily on input line 1159.
-LaTeX Info: Redefining \rmfamily on input line 1166.
-LaTeX Info: Redefining \sffamily on input line 1166.
-LaTeX Info: Redefining \ttfamily on input line 1166.
+LaTeX Info: Redefining \rmfamily on input line 276.
+LaTeX Info: Redefining \sffamily on input line 276.
+LaTeX Info: Redefining \ttfamily on input line 276.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1166--1168
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 حال $\OMS/zplm/m/n/10 j\OML/zplm/m/it/10
- ^^K\OMS/zplm/m/n/10 i$ \TU/JameelNooriNastaleeq(2)/b/n/10 میں $\OMS/zplm/m/n/1
-0 h\OML/zplm/m/it/10 x\OMS/zplm/m/n/10 i$\TU/JameelNooriNastaleeq(2)/b/n/10 ، $
-\OMS/zplm/m/n/10 h\OML/zplm/m/it/10 x[]\OMS/zplm/m/n/10 i$\TU/JameelNooriNastal
-eeq(2)/b/n/10 ، $\OMS/zplm/m/n/10 h\OML/zplm/m/it/10 p\OMS/zplm/m/n/10 i$\TU/Ja
-meelNooriNastaleeq(2)/b/n/10 ، $\OMS/zplm/m/n/10 h\OML/zplm/m/it/10 p[]\OMS/zpl
-m/m/n/10 i$ \TU/JameelNooriNastaleeq(2)/b/n/10 دریافت کریں۔ \TU/JameelNooriNast
-aleeq(2)/m/n/9 اشارہ: \TU/JameelNooriNastaleeq(2)/b/n/10 مثال [][]۲.۵[][] []کی 
-ترکیب استعمال کریں اور یاد رکھیں کہ $\OML/zplm/m/it/10 a[]$ \TU/JameelNooriNast
-aleeq(2)/b/n/10 کا ہرمشی[]
+Underfull \hbox (badness 10000) in paragraph at lines 275--277
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 اس مساوات میں تناسبی مستقل $\OML/zplm/m/it
+/10 ^^Z\OT1/zplm/m/n/10 (\OML/zplm/m/it/10 x\OT1/zplm/m/n/10 )$\TU/JameelNooriN
+astaleeq(2)/b/n/10 ، \TU/AASameerSagarNastaleeqBold(0)/b/n/10 کثافتِ احتمال[][]
+[][] \TU/JameelNooriNastaleeq(2)/b/n/10 کہلاتا ہے۔ متناہی وقفہ $\OML/zplm/m/it/
+10 a$ \TU/JameelNooriNastaleeq(2)/b/n/10 تا $\OML/zplm/m/it/10 b$ \TU/JameelNoo
+riNastaleeq(2)/b/n/10 کے درمیان $\OML/zplm/m/it/10 x$ \TU/JameelNooriNastaleeq(
+2)/b/n/10 کے پائے جانے کا احتمال، $\OML/zplm/m/it/10 ^^Z\OT1/zplm/m/n/10 (\OML/
+zplm/m/it/10 x\OT1/zplm/m/n/10 )$ \TU/JameelNooriNastaleeq(2)/b/n/10 کے درج[]
  []
 
-[123]
-LaTeX Info: Redefining \rmfamily on input line 1197.
-LaTeX Info: Redefining \sffamily on input line 1197.
-LaTeX Info: Redefining \ttfamily on input line 1197.
-LaTeX Info: Redefining \rmfamily on input line 1208.
-LaTeX Info: Redefining \sffamily on input line 1208.
-LaTeX Info: Redefining \ttfamily on input line 1208.
-LaTeX Info: Redefining \rmfamily on input line 1210.
-LaTeX Info: Redefining \sffamily on input line 1210.
-LaTeX Info: Redefining \ttfamily on input line 1210.
- [124] [125]
-LaTeX Info: Redefining \rmfamily on input line 1296.
-LaTeX Info: Redefining \sffamily on input line 1296.
-LaTeX Info: Redefining \ttfamily on input line 1296.
 
-Underfull \hbox (badness 1038) in paragraph at lines 1295--1297
-[]\TU/JameelNooriNastaleeq(2)/b/n/10 (جہاں $\OML/zplm/m/it/10 x[]$ \TU/JameelNo
-oriNastaleeq(2)/b/n/10 کوئی بھی مستقل فاصلہ ہو سکتا ہے)۔ اسی وجہ سے $[]\OT1/zpl
-m/m/n/10 /\U/msb/m/n/10 }$ \TU/JameelNooriNastaleeq(2)/b/n/10 کو \TU/AASameerSa
-garNastaleeqBold(0)/m/n/10 فضا میں انتقال کا پیداکار[][][][] \TU/JameelNooriNas
-taleeq(2)/b/n/10 کہتے ہیں۔ \TU/JameelNooriNastaleeq(2)/m/n/9 تبصرہ:  عامل \TU/J
-ameelNooriNastaleeq(2)/b/n/10 کی قوت نما کی تعریف[]
+Underfull \hbox (badness 10000) in paragraph at lines 289--291
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 مثال  ۱.۱: []ایک چٹان، جس کی اونچائی $\OML
+/zplm/m/it/10 h$ \TU/JameelNooriNastaleeq(2)/b/n/10 ہے، سے ایک پتھر کو نیچے گرن
+ے دیا جاتا ہے۔ گرتے ہوئے پتھر کی بلا واسطہ وقتی فاصلوں پر دس لاکھ تصاویر کھینچی
+[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1305.
-LaTeX Info: Redefining \sffamily on input line 1305.
-LaTeX Info: Redefining \ttfamily on input line 1305.
-LaTeX Info: Redefining \rmfamily on input line 1315.
-LaTeX Info: Redefining \sffamily on input line 1315.
-LaTeX Info: Redefining \ttfamily on input line 1315.
-LaTeX Info: Redefining \rmfamily on input line 1325.
-LaTeX Info: Redefining \sffamily on input line 1325.
-LaTeX Info: Redefining \ttfamily on input line 1325.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1325--1327
-[][]\TU/JameelNooriNastaleeq(2)/b/n/10 متحرک گاؤسی موجی اکٹھ (سوال [][]۲.۴۳[][]
-[]) کے لیے $\OT1/zplm/m/n/10 ^^H(\OML/zplm/m/it/10 p\OT1/ppl/m/n/10 , 0\OT1/zpl
-m/m/n/10 )$ \TU/JameelNooriNastaleeq(2)/b/n/10 تلاش کر کے اس صورت کے لیے $\OT1/
-zplm/m/n/10 ^^H(\OML/zplm/m/it/10 p\OT1/ppl/m/n/10 , \OML/zplm/m/it/10 t\OT1/zp
-lm/m/n/10 )$ \TU/JameelNooriNastaleeq(2)/b/n/10 مرتب کریں۔ ساتھ ہی[]
+Underfull \hbox (badness 10000) in paragraph at lines 292--295
+[][]\TU/AASameerSagarNastaleeqBold(0)/b/n/10 حل \TU/JameelNooriNastaleeq(2)/b/n
+/10 پتھر ساکن حال سے بتدریج بڑھتی ہوئی رفتار سے نیچے گرتا ہے۔ یہ چٹان کے بالائی
+ سر کے قریب زیادہ وقت گزارتا ہے لہٰذا ہم توقع کرتے ہیں کہ[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1327.
-LaTeX Info: Redefining \sffamily on input line 1327.
-LaTeX Info: Redefining \ttfamily on input line 1327.
-) [126] [438
+[9]
+LaTeX Info: Redefining \rmfamily on input line 302.
+LaTeX Info: Redefining \sffamily on input line 302.
+LaTeX Info: Redefining \ttfamily on input line 302.
+LaTeX Info: Redefining \rmfamily on input line 308.
+LaTeX Info: Redefining \sffamily on input line 308.
+LaTeX Info: Redefining \ttfamily on input line 308.
+LaTeX Info: Redefining \rmfamily on input line 312.
+LaTeX Info: Redefining \sffamily on input line 312.
+LaTeX Info: Redefining \ttfamily on input line 312.
+LaTeX Info: Redefining \rmfamily on input line 327.
+LaTeX Info: Redefining \sffamily on input line 327.
+LaTeX Info: Redefining \ttfamily on input line 327.
+LaTeX Info: Redefining \rmfamily on input line 327.
+LaTeX Info: Redefining \sffamily on input line 327.
+LaTeX Info: Redefining \ttfamily on input line 327.
+LaTeX Info: Redefining \rmfamily on input line 332.
+LaTeX Info: Redefining \sffamily on input line 332.
+LaTeX Info: Redefining \ttfamily on input line 332.
+
+Underfull \hbox (badness 10000) in paragraph at lines 332--333
+[][]\TU/JameelNooriNastaleeq(2)/b/n/10 شکل [][]۱.۶[][] []میں $\OML/zplm/m/it/10
+ ^^Z\OT1/zplm/m/n/10 (\OML/zplm/m/it/10 x\OT1/zplm/m/n/10 )$ \TU/JameelNooriNas
+taleeq(2)/b/n/10 کی ترسیم دکھائی گئی ہے۔آپ دیکھ سکتے ہیں کہ کثافتِ احتمال خود ل
+امتناہی ہو سکتی ہے جبکہ احتمال (یعنی $\OML/zplm/m/it/10 ^^Z$ \TU/JameelNooriNas
+taleeq(2)/b/n/10 کا تکمل) لازماً متناہی (بلکہ $\OT1/ppl/m/n/10 1$ \TU/JameelNoo
+riNastaleeq(2)/b/n/10 یا[]
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 337.
+LaTeX Info: Redefining \sffamily on input line 337.
+LaTeX Info: Redefining \ttfamily on input line 337.
+LaTeX Info: Redefining \rmfamily on input line 342.
+LaTeX Info: Redefining \sffamily on input line 342.
+LaTeX Info: Redefining \ttfamily on input line 342.
+LaTeX Info: Redefining \rmfamily on input line 344.
+LaTeX Info: Redefining \sffamily on input line 344.
+LaTeX Info: Redefining \ttfamily on input line 344.
+LaTeX Info: Redefining \rmfamily on input line 352.
+LaTeX Info: Redefining \sffamily on input line 352.
+LaTeX Info: Redefining \ttfamily on input line 352.
+LaTeX Info: Redefining \rmfamily on input line 360.
+LaTeX Info: Redefining \sffamily on input line 360.
+LaTeX Info: Redefining \ttfamily on input line 360.
+[10]
+LaTeX Info: Redefining \rmfamily on input line 367.
+LaTeX Info: Redefining \sffamily on input line 367.
+LaTeX Info: Redefining \ttfamily on input line 367.
+LaTeX Info: Redefining \rmfamily on input line 378.
+LaTeX Info: Redefining \sffamily on input line 378.
+LaTeX Info: Redefining \ttfamily on input line 378.
+LaTeX Info: Redefining \rmfamily on input line 378.
+LaTeX Info: Redefining \sffamily on input line 378.
+LaTeX Info: Redefining \ttfamily on input line 378.
+
+Underfull \hbox (badness 10000) in paragraph at lines 378--379
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 ہم تفاعل موج کے شماریاتی مفہوم ( مساوات []
+[]۱.۳[][][]) پر دوبارہ غور کرتے ہیں، جس کے تحت لمحہ $\OML/zplm/m/it/10 t$ \TU/J
+ameelNooriNastaleeq(2)/b/n/10 پر ایک ذرہ نقطہ $\OML/zplm/m/it/10 x$ \TU/JameelN
+ooriNastaleeq(2)/b/n/10 پر پایا جانے کی کثافتِ احتمال[]
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 384.
+LaTeX Info: Redefining \sffamily on input line 384.
+LaTeX Info: Redefining \ttfamily on input line 384.
+LaTeX Info: Redefining \rmfamily on input line 384.
+LaTeX Info: Redefining \sffamily on input line 384.
+LaTeX Info: Redefining \ttfamily on input line 384.
+LaTeX Info: Redefining \rmfamily on input line 384.
+LaTeX Info: Redefining \sffamily on input line 384.
+LaTeX Info: Redefining \ttfamily on input line 384.
+LaTeX Info: Redefining \rmfamily on input line 384.
+LaTeX Info: Redefining \sffamily on input line 384.
+LaTeX Info: Redefining \ttfamily on input line 384.
+LaTeX Info: Redefining \rmfamily on input line 384.
+LaTeX Info: Redefining \sffamily on input line 384.
+LaTeX Info: Redefining \ttfamily on input line 384.
+LaTeX Info: Redefining \rmfamily on input line 384.
+LaTeX Info: Redefining \sffamily on input line 384.
+LaTeX Info: Redefining \ttfamily on input line 384.
+
+Underfull \hbox (badness 10000) in paragraph at lines 384--385
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 جائز ہو گا جب ان دونوں میں اختلاف نہ پایا 
+جاتا ہو۔ مساوات [][]۱.۱[][] []پر نظر ڈالنے سے آپ دیکھ سکتے ہیں کہ اگر $\OT1/zpl
+m/m/n/10 ^^I(\OML/zplm/m/it/10 x\OT1/ppl/m/n/10 , \OML/zplm/m/it/10 t\OT1/zplm/
+m/n/10 )$ \TU/JameelNooriNastaleeq(2)/b/n/10 ایک حل ہو تب $\OML/zplm/m/it/10 A\
+OT1/zplm/m/n/10 ^^I(\OML/zplm/m/it/10 x\OT1/ppl/m/n/10 , \OML/zplm/m/it/10 t\OT
+1/zplm/m/n/10 )$[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 384--385
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 بھی ایک حل ہو گا، جہاں $\OML/zplm/m/it/10 
+A$ \TU/JameelNooriNastaleeq(2)/b/n/10 کوئی بھی (مخلوط) مستقل ہو سکتا ہے۔ ہم نام
+علوم ضربی مستقل کو یوں منتخب کر سکتے ہیں کہ مساوات [][]۱.۲۰[][] []مطمئن ہو جائے
+۔ اس[]
+ []
+
+[11]
+Underfull \hbox (badness 6396) in paragraph at lines 386--387
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 شدہ رہے گا؟ (آپ ایسا نہیں کر سکتے کہ لمحہ
+ در لمحہ تفاعل موج کی اکائی سازی کریں چونکہ ایسی صورت میں $\OML/zplm/m/it/10 A$
+ \TU/JameelNooriNastaleeq(2)/b/n/10 وقت $\OML/zplm/m/it/10 t$ \TU/JameelNooriNa
+staleeq(2)/b/n/10 کا تابع تفاعل ہو گا نہ کہ ایک مستقل، اور[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 386--387
+[]$\OML/zplm/m/it/10 A\OT1/zplm/m/n/10 ^^I$ \TU/JameelNooriNastaleeq(2)/b/n/10 
+مساوات شروڈنگر کا حل نہیں رہے گا۔) خوش قسمتی سے مساوات شروڈنگر کی ایک خاصیت یہ 
+ہے کہ یہ تفاعل موج کی اکائی شدہ صورت برقرار رکھتی[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 391--393
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 (دھیان رہے کہ مساوات کے بائیں ہاتھ، \TU/Ja
+meelNooriNastaleeq(2)/m/n/9 تکمل  \TU/JameelNooriNastaleeq(2)/b/n/10 صرف $\OML/
+zplm/m/it/10 t$ \TU/JameelNooriNastaleeq(2)/b/n/10 کا تفاعل ہے، لہٰذا میں نے پہ
+لے ریاضی فقرہ میں کُل تفرق $[]$ استعمال کیا ہے، جبکہ دائیں ہاتھ \TU/JameelNoori
+Nastaleeq(2)/m/n/9 متکمل[]
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 400.
+LaTeX Info: Redefining \sffamily on input line 400.
+LaTeX Info: Redefining \ttfamily on input line 400.
+LaTeX Info: Redefining \rmfamily on input line 408.
+LaTeX Info: Redefining \sffamily on input line 408.
+LaTeX Info: Redefining \ttfamily on input line 408.
+[12]
+LaTeX Info: Redefining \rmfamily on input line 412.
+LaTeX Info: Redefining \sffamily on input line 412.
+LaTeX Info: Redefining \ttfamily on input line 412.
+LaTeX Info: Redefining \rmfamily on input line 449.
+LaTeX Info: Redefining \sffamily on input line 449.
+LaTeX Info: Redefining \ttfamily on input line 449.
+LaTeX Info: Redefining \rmfamily on input line 449.
+LaTeX Info: Redefining \sffamily on input line 449.
+LaTeX Info: Redefining \ttfamily on input line 449.
+ [13]
+LaTeX Info: Redefining \rmfamily on input line 466.
+LaTeX Info: Redefining \sffamily on input line 466.
+LaTeX Info: Redefining \ttfamily on input line 466.
+
+Underfull \hbox (badness 10000) in paragraph at lines 465--467
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 اس کا مطلب کیا ہے؟ اس کا ہرگز یہ مطلب نہیں
+ کہ اگر آپ ایک ہی ذرے کا مقام جاننے کے لیے بار بار پیمائش کریں تو آپ کو نتائج ک
+ی اوسط قیمت[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 465--467
+[]$[] \OML/zplm/m/it/10 x\OMS/zplm/m/n/10 j\OT1/zplm/m/n/10 ^^I\OMS/zplm/m/n/10
+ j[] [] \OML/zplm/m/it/10 x$ \TU/JameelNooriNastaleeq(2)/b/n/10 حاصل ہو گی۔ اس 
+کے برعکس: پہلی پیمائش (جس کا نتیجہ ??? ہے) اس قیمت پر تفاعل موج کو سوزن پر منہد
+م کرے گی جو پیمائش[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 465--467
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 سے حاصل ہوئی ہو، اس کے بعد (اگر جلد) دوسری
+ پیمائش کی جائے تو دوبارہ وہی نتیجہ حاصل ہو گا۔ حقیقت میں $\OMS/zplm/m/n/10 h\O
+ML/zplm/m/it/10 x\OMS/zplm/m/n/10 i$ \TU/JameelNooriNastaleeq(2)/b/n/10 ان ذرات
+ کی پیمائشوں کا اوسط ہو گا جو[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 465--467
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 یکساں حال $\OT1/zplm/m/n/10 ^^I$ \TU/Jamee
+lNooriNastaleeq(2)/b/n/10 میں پائے جاتے ہوں۔ یوں یا تو آپ ہر پیمائش کے بعد کسی 
+طرح اس ذرے کو دوبارہ ابتدائی حال $\OT1/zplm/m/n/10 ^^I$ \TU/JameelNooriNastalee
+q(2)/b/n/10 میں لائیں گے یا آپ متعدد ذرات کے[]
+ []
+
+
+Underfull \hbox (badness 3724) in paragraph at lines 465--467
+[]\TU/AASameerSagarNastaleeqBold(0)/b/n/10 فرقہ[][][][] \TU/JameelNooriNastalee
+q(2)/b/n/10 کو ایک ہی حال $\OT1/zplm/m/n/10 ^^I$ \TU/JameelNooriNastaleeq(2)/b/
+n/10 میں لا کر تمام ذرات کے مقام کی پیمائش کریں گے۔ ان نتائج کا اوسط $\OMS/zplm
+/m/n/10 h\OML/zplm/m/it/10 x\OMS/zplm/m/n/10 i$ \TU/JameelNooriNastaleeq(2)/b/n
+/10 ہو گا۔ (میں اس کی تصوراتی شکل یوں پیش کرتا ہوں کہ[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 465--467
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 ایک الماری میں قطار میں شیشے کی بوتلیں کھڑ
+ی ہیں، اور ہر بوتل میں ایک ذرہ پایا جاتا ہے۔ تمام ذرات ایک (بوتل کے وسط کے لحاظ
+ سے) حال $\OT1/zplm/m/n/10 ^^I$ \TU/JameelNooriNastaleeq(2)/b/n/10 میں پائے[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 465--467
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 جاتے ہیں۔ ہر بوتل کے قریب ایک طالب علم کھڑ
+ا ہے جس کے ہاتھ میں ایک فیتا ہے۔ جب اشارہ دیا جائے تو تمام طلبہ اپنے اپنے ذرے ک
+ا مقام ناپتے ہیں۔ ان[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 465--467
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 نتائج کا مستطیلی ترسیم $\OMS/zplm/m/n/10 j
+\OT1/zplm/m/n/10 ^^I\OMS/zplm/m/n/10 j[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 کے
+ لگ بھگ ہو گا، جبکہ ان کی اوسط قیمت تقریباً $\OMS/zplm/m/n/10 h\OML/zplm/m/it/1
+0 x\OMS/zplm/m/n/10 i$ \TU/JameelNooriNastaleeq(2)/b/n/10 ہو گی۔ (چونکہ ہم متنا
+ہی تعداد کے ذرات پر تجربہ کر رہے ہیں لہٰذا یہ[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 465--467
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 توقع نہیں کی جا سکتی کہ جوابات عین درست حا
+صل ہوں گے، لیکن بوتلوں کی تعداد بڑھانے سے نتائج نظریاتی جوابات کے زیادہ قریب حا
+صل ہوں گے۔))[]
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 468.
+LaTeX Info: Redefining \sffamily on input line 468.
+LaTeX Info: Redefining \ttfamily on input line 468.
+LaTeX Info: Redefining \rmfamily on input line 468.
+LaTeX Info: Redefining \sffamily on input line 468.
+LaTeX Info: Redefining \ttfamily on input line 468.
+
+Underfull \hbox (badness 2245) in paragraph at lines 468--469
+[][]\TU/JameelNooriNastaleeq(2)/b/n/10 چونکہ $\OT1/zplm/m/n/10 ^^I$ \TU/JameelN
+ooriNastaleeq(2)/b/n/10 وقت اور مقام کا تابع ہے لہٰذا وقت گزرنے کے ساتھ ساتھ $\
+OMS/zplm/m/n/10 h\OML/zplm/m/it/10 x\OMS/zplm/m/n/10 i$ \TU/JameelNooriNastalee
+q(2)/b/n/10 تبدیل ہو گا۔ ہمیں اس کی سرعت جاننے میں دلچسپی ہو سکتی ہے۔ مساوات []
+[]۱.۲۵[][][]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 481--481
+[]\TU/JameelNooriNastaleeq(0)/m/n/8 یوں تکمل کی علامت کے اندر، آپ حاصل ضرب میں 
+کسی ایک جزو سے تفرق اتار کر دوسرے کے ساتھ چسپاں کر سکتے ہیں؛ اس کی قیمت آپ کو م
+نفی علامت اور اضافی سرحدی جزو کی صورت میں ادا[]
+ []
+
+[14]
+LaTeX Info: Redefining \rmfamily on input line 490.
+LaTeX Info: Redefining \sffamily on input line 490.
+LaTeX Info: Redefining \ttfamily on input line 490.
+
+Underfull \hbox (badness 10000) in paragraph at lines 490--491
+[][]\TU/JameelNooriNastaleeq(2)/b/n/10 اس نتیجے سے ہم کیا مطلب حاصل کر سکتے ہیں
+؟ یہ $\OML/zplm/m/it/10 x$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی توقعاتی قیمت ک
+ی سرعت ہے نہ کہ ذرے کی سرعت۔ ابھی تک ہم جو کچھ دیکھ چکے ہیں اس سے ذرے[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 490--491
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 کی سرعت دریافت نہیں کی جا سکتی۔ کوانٹائی م
+یکانیات میں ذرے کی سرعت کا مفہوم واضح نہیں۔ اگر پیمائش سے قبل ایک ذرے کا مقام غ
+یر مشخَّص ہو تو اس کی[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 490--491
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 باب [][]۳[][] []میں دیکھیں گے۔ موجودہ مقصد
+ کے لیے اتنا کافی ہو گا کہ ہم یہ مفروضہ قائم کرتے ہیں کہ \TU/JameelNooriNastale
+eq(2)/m/n/9 سرعت کی توقعاتی قیمت ذرے کے مقام کی توقعاتی قیمت کا وقت کے[]
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 494.
+LaTeX Info: Redefining \sffamily on input line 494.
+LaTeX Info: Redefining \ttfamily on input line 494.
+LaTeX Info: Redefining \rmfamily on input line 496.
+LaTeX Info: Redefining \sffamily on input line 496.
+LaTeX Info: Redefining \ttfamily on input line 496.
+LaTeX Info: Redefining \rmfamily on input line 505.
+LaTeX Info: Redefining \sffamily on input line 505.
+LaTeX Info: Redefining \ttfamily on input line 505.
+
+Underfull \hbox (badness 10000) in paragraph at lines 505--505
+[][][]\TU/JameelNooriNastaleeq(0)/m/n/8 ایک ”عامل“ آپ کو ہدایت دیتا ہے کہ عامل 
+کے بعد آنے والے تفاعل کے ساتھ آپ کو \TU/JameelNooriNastaleeq(2)/m/n/9 کیا کرنا 
+\TU/JameelNooriNastaleeq(0)/m/n/8 ہو گا۔ عامل[] مقام آپ سے کہتا ہے کہ آپ $\OML/
+zplm/m/it/8 x$ \TU/JameelNooriNastaleeq(0)/m/n/8 سے ضرب دیں۔ عامل حرکیہ کہتا ہے
+ کہ $\OML/zplm/m/it/8 x$[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 504--506
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 کوانٹائی میکانیات میں مقام کو \TU/AASameer
+SagarNastaleeqBold(0)/b/n/10 عامل[][][][] $\OML/zplm/m/it/10 x$ \TU/JameelNoori
+Nastaleeq(2)/b/n/10 ”بیان“ کرتا ہے اور حرکیہ کو عامل $[][]$ ”بیان“ کرتا[][] ہے۔
+ کسی بھی توقعاتی قیمت کے حصول کی خاطر ہم[]
+ []
+
+[15]
+Underfull \hbox (badness 10000) in paragraph at lines 507--508
+[][]\TU/JameelNooriNastaleeq(2)/b/n/10 یہ سب بہت اچھا ہے لیکن دیگر مقداروں کا ک
+یا ہو گا؟ حقیقت یہ ہے کہ تمام کلاسیکی متغیرات کو مقام اور حرکیہ کی صورت میں لکھ
+ا جا سکتا ہے۔ مثال کے طور پر[]
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 523.
+LaTeX Info: Redefining \sffamily on input line 523.
+LaTeX Info: Redefining \ttfamily on input line 523.
+LaTeX Info: Redefining \rmfamily on input line 524.
+LaTeX Info: Redefining \sffamily on input line 524.
+LaTeX Info: Redefining \ttfamily on input line 524.
+LaTeX Info: Redefining \rmfamily on input line 524.
+LaTeX Info: Redefining \sffamily on input line 524.
+LaTeX Info: Redefining \ttfamily on input line 524.
+LaTeX Info: Redefining \rmfamily on input line 524.
+LaTeX Info: Redefining \sffamily on input line 524.
+LaTeX Info: Redefining \ttfamily on input line 524.
+LaTeX Info: Redefining \rmfamily on input line 524.
+LaTeX Info: Redefining \sffamily on input line 524.
+LaTeX Info: Redefining \ttfamily on input line 524.
+
+Underfull \hbox (badness 10000) in paragraph at lines 522--525
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 حال $\OT1/zplm/m/n/10 ^^I$ \TU/JameelNoori
+Nastaleeq(2)/b/n/10 میں ایک ذرے کی کسی بھی حرکی مقدار کی توقعاتی قیمت مساوات []
+[]۱.۳۶[][] []سے حاصل ہو گی۔ مساوات [][]۱.۳۴[][] []اور [][]۱.۳۵[][] []اس کی دو م
+خصوص صورتیں ہیں۔[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 522--525
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 میں نے کوشش کی ہے کہ بوہر کی شماریاتی تشری
+ح کو مد نظر رکھتے ہوئے، مساوات [][]۱.۳۶[][] []قابلِ قبول نظر آئے، اگرچہ حقیقتاً
+ یہ ( کلاسیکی میکانیات کے لحاظ سے) کام[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 522--525
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 کرنے کا اتنا نیا انداز ہے کہ بہتر ہو گا آپ
+ اس کے استعمال کی مشق کریں؛ ہم (باب [][]۳[][] []میں) اس کو زیادہ مضبوط نظریاتی 
+بنیادوں پر قائم کریں گے۔ فی الحال آپ اس[]
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 528.
+LaTeX Info: Redefining \sffamily on input line 528.
+LaTeX Info: Redefining \ttfamily on input line 528.
+LaTeX Info: Redefining \rmfamily on input line 536.
+LaTeX Info: Redefining \sffamily on input line 536.
+LaTeX Info: Redefining \ttfamily on input line 536.
+LaTeX Info: Redefining \rmfamily on input line 536.
+LaTeX Info: Redefining \sffamily on input line 536.
+LaTeX Info: Redefining \ttfamily on input line 536.
+LaTeX Info: Redefining \rmfamily on input line 536.
+LaTeX Info: Redefining \sffamily on input line 536.
+LaTeX Info: Redefining \ttfamily on input line 536.
+LaTeX Info: Redefining \rmfamily on input line 536.
+LaTeX Info: Redefining \sffamily on input line 536.
+LaTeX Info: Redefining \ttfamily on input line 536.
+
+Underfull \hbox (badness 10000) in paragraph at lines 537--541
+[] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۱.۸: []فرض کریں آپ مخفیہ توانائی کے
+ ساتھ مستقل $\OML/zplm/m/it/10 V[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 جمع کرتے
+ ہیں (مستقل سے میری مراد ایسا مستقل ہے جو $\OML/zplm/m/it/10 x$ \TU/JameelNoori
+Nastaleeq(2)/b/n/10 اور $\OML/zplm/m/it/10 t$ \TU/JameelNooriNastaleeq(2)/b/n/1
+0 کا تابع نہ ہو)۔ کلاسیکی[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 537--541
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 میکانیات میں مخفیہ توانائی کے ساتھ مستقل ج
+مع کرنا کسی بھی چیز پر اثر انداز نہیں ہو گا، تاہم کوانٹائی میکانیات میں اس کے ا
+ثر پر غور کرنا باقی ہے۔یہ دکھائیں کہ[]
+ []
+
+[16]
+LaTeX Info: Redefining \rmfamily on input line 545.
+LaTeX Info: Redefining \sffamily on input line 545.
+LaTeX Info: Redefining \ttfamily on input line 545.
+LaTeX Info: Redefining \rmfamily on input line 545.
+LaTeX Info: Redefining \sffamily on input line 545.
+LaTeX Info: Redefining \ttfamily on input line 545.
+LaTeX Info: Redefining \rmfamily on input line 545.
+LaTeX Info: Redefining \sffamily on input line 545.
+LaTeX Info: Redefining \ttfamily on input line 545.
+
+Underfull \hbox (badness 10000) in paragraph at lines 545--546
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 فرض کریں آپ ایک لمبی رسّی کا بایاں سرا اوپ
+ر نیچے تواتر سے ہلا کر موج پیدا کرتے ہیں (شکل [][]۱.۷[][][])۔ اب اگر پوچھا جائے
+ کہ یہ موج ٹھیک کہاں پائی جاتی ہے،[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 545--546
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 تو آپ غالباً اس کا جواب دینے سے قاصر ہوں گ
+ے۔ موج کسی ایک مقام پر نہیں بلکہ $\OT1/ppl/m/n/10 60$ \TU/JameelNooriNastaleeq(
+2)/b/n/10 میٹر لمبائی پر پائی جا سکتی ہے۔ اس کے بجائے اگر \TU/AASameerSagarNast
+aleeqBold(0)/b/n/10 طول موج[][][][] \TU/JameelNooriNastaleeq(2)/b/n/10 پوچھا[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 545--546
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 جائے تو آپ اس کا معقول جواب دے سکتے ہیں: ا
+س کا طول موج تقریباً $\OT1/ppl/m/n/10 7$ \TU/JameelNooriNastaleeq(2)/b/n/10 میٹ
+ر ہے۔ اس کے برعکس اگر آپ رسّی کو ایک جھٹکا دیں تو ایک نوکیلی موج پیدا ہو[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 545--546
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 گی (شکل [][]۱.۸[][][])۔ یہ موج دوری نہیں ہ
+ے لہٰذا اس کے طول موج کی بات کرنا بے معنی ہو گا۔ اب آپ طول موج بتانے سے قاصر ہو
+ں گے جبکہ موج کا مقام بتانا[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 545--546
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 کر سکتے ہیں جن میں مقام موج اور طول موج خا
+صی حد تک قابل تعین ہوں۔ تاہم ان صورتوں میں طول موج بہتر سے بہتر جانتے ہوئے مقام
+ موج بتانا ممکن[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 545--546
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 نہیں ہو گا یا پھر مقام بہتر سے بہتر جانتے 
+ہوئے طول موج کم سے کم قابل تعین ہو گا۔ فوریئر تجزیہ کا ایک مسئلہ ان حقائق کو مض
+بوط بنیادوں پر کھڑا کرتا ہے۔ فی[]
+ []
+
+
+Overfull \hbox (5.76169pt too wide) in paragraph at lines 552--563
+ [][][][][][][][] 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 563--563
+[][]\TU/JameelNooriNastaleeq(2)/b/n/10 شكل ۱.۷: |ا س موج کا طول موج اچھی طرح مع
+ین جبکہ مقام بد معین[]
+ []
+
+
+Overfull \hbox (7.41087pt too wide) in paragraph at lines 569--577
+ [][][][][][][][] 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 577--577
+[][]\TU/JameelNooriNastaleeq(2)/b/n/10 شكل ۱.۸: |اس موج کا مقام اچھی طرح معین ج
+بکہ طول موج بد معین[]
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 582.
+LaTeX Info: Redefining \sffamily on input line 582.
+LaTeX Info: Redefining \ttfamily on input line 582.
+[17]
+Underfull \hbox (badness 10000) in paragraph at lines 586--586
+[][][]\TU/JameelNooriNastaleeq(0)/m/n/8 میں اس کا ثبوت جلد پیش کروں گا۔ بعض مصن
+فین کلیہ ڈی بروگ لی کو ایک مسلمہ لے کر عامل $[]\OML/zplm/m/it/8 @\OT1/zplm/m/n/
+8 /\OML/zplm/m/it/8 @x$ \TU/JameelNooriNastaleeq(0)/m/n/8 سے حرکیہ کی شراکت اخذ
+ کرتے ہیں۔ اگرچہ یہ تصور زیادہ خوش اسلوب ہے،[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 585--587
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 پیش[][] کرتا ہے۔ یوں طول موج میں پھیلاؤ کی
+ وجہ سے حرکیہ میں پھیلاؤ ہو گا اور اب ہمارا عمومی مشاہدہ یہ ہو گا کہ کسی ذرے کا
+ مقام ٹھیک ٹھیک جانتے ہوئے ہم[]
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 590.
+LaTeX Info: Redefining \sffamily on input line 590.
+LaTeX Info: Redefining \ttfamily on input line 590.
+LaTeX Info: Redefining \rmfamily on input line 590.
+LaTeX Info: Redefining \sffamily on input line 590.
+LaTeX Info: Redefining \ttfamily on input line 590.
+LaTeX Info: Redefining \rmfamily on input line 590.
+LaTeX Info: Redefining \sffamily on input line 590.
+LaTeX Info: Redefining \ttfamily on input line 590.
+
+Underfull \hbox (badness 5637) in paragraph at lines 589--591
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 جہاں $\OML/zplm/m/it/10 ^^[[]$ \TU/JameelN
+ooriNastaleeq(2)/b/n/10 اور $\OML/zplm/m/it/10 ^^[[]$ \TU/JameelNooriNastaleeq(
+2)/b/n/10 بالترتیب $\OML/zplm/m/it/10 x$ \TU/JameelNooriNastaleeq(2)/b/n/10 اور
+ $\OML/zplm/m/it/10 p$ \TU/JameelNooriNastaleeq(2)/b/n/10 کے معیاری انحراف ہیں۔
+ یہ ہیزنبرگ کا مشہور \TU/AASameerSagarNastaleeqBold(0)/b/n/10 اصول عدم یقینیت[]
+[][][][] \TU/JameelNooriNastaleeq(2)/b/n/10 ہے۔ (اس کا ثبوت باب [][]۳[][] []میں
+ پیش کیا[]
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 592.
+LaTeX Info: Redefining \sffamily on input line 592.
+LaTeX Info: Redefining \ttfamily on input line 592.
+
+Underfull \hbox (badness 10000) in paragraph at lines 592--594
+[][]\TU/JameelNooriNastaleeq(2)/b/n/10 اس بات کی تسلی کر لیں کہ آپ اصول عدم یقی
+نیت کا مطلب سمجھ گئے ہیں۔ مقام کی پیمائش کی طرح حرکیہ کی پیمائش بھی ٹھیک ٹھیک ن
+تائج دے گی۔ یہاں[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 592--594
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 ”پھیلاؤ“ سے مراد یہ ہے کہ یکساں تیار کردہ 
+نظاموں پر پیمائشیں بالکل ایک جیسے نتائج نہیں دیں گی۔ آپ چاہیں تو ($\OT1/zplm/m/
+n/10 ^^I$ \TU/JameelNooriNastaleeq(2)/b/n/10 کو سوزنی بنا کر) ایسا حال تیار کر 
+سکتے ہیں[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 592--594
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 جس پر مقام کی پیمائشوں کے نتائج قریب قریب 
+ہوں لیکن ایسی صورت میں حرکیہ کی پیمائشوں کے نتائج ایک دوسرے سے بہت مختلف ہوں گے
+۔ اس طرح[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 592--594
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 آپ چاہیں تو ($\OT1/zplm/m/n/10 ^^I$ \TU/Ja
+meelNooriNastaleeq(2)/b/n/10 کو ایک لمبی سائن نما موج بنا کر) ایسا حال تیار کر 
+سکتے ہیں جس پر حرکیہ کی پیمائشوں کے نتائج قریب قریب ہوں لیکن ایسی صورت میں ذرے[
+]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 592--594
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 کے مقام کی پیمائشوں کے نتائج ایک دوسرے سے 
+بہت مختلف ہوں گے۔ آپ ایسا حال بھی تیار کر سکتے ہیں جس میں نہ مقام اور نہ ہی حرک
+یہ ٹھیک سے معلوم ہو۔[]
+ []
+
+
+Underfull \hbox (badness 4556) in paragraph at lines 592--594
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 مساوات [][]۱.۴۰[][] []درحقیقت ایک عدم مساو
+ات ہے جس میں $\OML/zplm/m/it/10 ^^[[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 اور $
+\OML/zplm/m/it/10 ^^[[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی قیمتیں کتنی بڑی 
+ہو سکتی ہیں، اس کی حد مقرر نہیں۔ آپ $\OT1/zplm/m/n/10 ^^I$ \TU/JameelNooriNasta
+leeq(2)/b/n/10 کو لمبی ٹیڑھی میڑھی[]
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 613.
+LaTeX Info: Redefining \sffamily on input line 613.
+LaTeX Info: Redefining \ttfamily on input line 613.
+LaTeX Font Info:    Font shape `TU/JameelNooriNastaleeq(0)/b/n' will be
+(Font)              scaled to size 12.0pt on input line 613.
+[18]
+Underfull \hbox (badness 10000) in paragraph at lines 625--629
+[] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۱.۱۱: []گاڑی کے رفتار پیما کی خراب 
+سوئی آزادانہ طور پر حرکت کرتی ہے۔ ہر جھٹکے کے بعد یہ اطراف سے ٹکرا کر $\OT1/ppl
+/m/n/10 0$ \TU/JameelNooriNastaleeq(2)/b/n/10 اور $\OML/zplm/m/it/10 ^^Y$ \TU/J
+ameelNooriNastaleeq(2)/b/n/10 زاویوں کے بیچ آ کر رک[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 631--633
+[]$\OML/zplm/m/it/10 ^^Z\OT1/zplm/m/n/10 (\OML/zplm/m/it/10 ^^R\OT1/zplm/m/n/10
+ )$ \TU/JameelNooriNastaleeq(2)/b/n/10 کو وقفہ$\OMS/zplm/m/n/10 ^^@[]$ \TU/Jame
+elNooriNastaleeq(2)/b/n/10 تا $[]$ میں ترسیم کریں۔ (ظاہر ہے اس وقفے کا کچھ حصہ 
+درکار نہیں، لہٰذا $\OML/zplm/m/it/10 ^^Z$ \TU/JameelNooriNastaleeq(2)/b/n/10 یہ
+اں صفر ہو گا) تصدیق کریں کہ کُل احتمال $\OT1/ppl/m/n/10 1$[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 637--641
+[] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۱.۱۲: []ہم گزشتہ سوال کے رفتار پیما
+ کی سوئی پر دوبارہ بات کرتے ہیں ، تاہم اس مرتبہ ہم سوئی کے سر کے $\OML/zplm/m/i
+t/10 x$ \TU/JameelNooriNastaleeq(2)/b/n/10 محدد ( یعنی افقی لکیر پر سوئی کے سائ
+ے)[]
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 643.
+LaTeX Info: Redefining \sffamily on input line 643.
+LaTeX Info: Redefining \ttfamily on input line 643.
+
+Underfull \hbox (badness 10000) in paragraph at lines 643--645
+[][]$\OML/zplm/m/it/10 ^^Z\OT1/zplm/m/n/10 (\OML/zplm/m/it/10 x\OT1/zplm/m/n/10
+ )$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی کثافتِ احتمال کیا ہو گی ؟ $\OML/zplm/
+m/it/10 x$ \TU/JameelNooriNastaleeq(2)/b/n/10 کے لحاظ سے $\OML/zplm/m/it/10 ^^Z
+\OT1/zplm/m/n/10 (\OML/zplm/m/it/10 x\OT1/zplm/m/n/10 )$ \TU/JameelNooriNastale
+eq(2)/b/n/10 کو $\OMS/zplm/m/n/10 ^^@\OT1/ppl/m/n/10 2\OML/zplm/m/it/10 r$ \TU/
+JameelNooriNastaleeq(2)/b/n/10 تا $\OT1/zplm/m/n/10 +\OT1/ppl/m/n/10 2\OML/zplm
+/m/it/10 r$ \TU/JameelNooriNastaleeq(2)/b/n/10 ترسیم کریں، جہاں $\OML/zplm/m/it
+/10 r$ \TU/JameelNooriNastaleeq(2)/b/n/10 سوئی کی لمبائی ہے۔ ثابت کریں کہ کُل[]
+
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 645.
+LaTeX Info: Redefining \sffamily on input line 645.
+LaTeX Info: Redefining \ttfamily on input line 645.
+LaTeX Info: Redefining \rmfamily on input line 649.
+LaTeX Info: Redefining \sffamily on input line 649.
+LaTeX Info: Redefining \ttfamily on input line 649.
+
+Underfull \hbox (badness 10000) in paragraph at lines 647--650
+[] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۱.۱۳:  ایک کاغذ پر کچھ افقی لکیریں 
+کھینچی جاتی ہیں ، جن کے درمیان فاصلہ $\OML/zplm/m/it/10 L$ \TU/JameelNooriNasta
+leeq(2)/b/n/10 رکھا جاتا ہے۔ کچھ بلندی سے اس کاغذ پر $\OML/zplm/m/it/10 L$ \TU/
+JameelNooriNastaleeq(2)/b/n/10 لمبائی کی ایک سوئی گرائی[]
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 663.
+LaTeX Info: Redefining \sffamily on input line 663.
+LaTeX Info: Redefining \ttfamily on input line 663.
+[19]
+LaTeX Info: Redefining \rmfamily on input line 665.
+LaTeX Info: Redefining \sffamily on input line 665.
+LaTeX Info: Redefining \ttfamily on input line 665.
+LaTeX Info: Redefining \rmfamily on input line 669.
+LaTeX Info: Redefining \sffamily on input line 669.
+LaTeX Info: Redefining \ttfamily on input line 669.
+
+Underfull \hbox (badness 2744) in paragraph at lines 667--670
+[] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۱.۱۵:  ایک \TU/AASameerSagarNastale
+eqBold(0)/b/n/10 غیر مستحکم ذرہ[][][][] \TU/JameelNooriNastaleeq(2)/b/n/10 فرض 
+کریں، جس کا ازخود ٹکڑے ٹکڑے ہونے کا ”عرصہ حیات“ $\OML/zplm/m/it/10 ^^\$ \TU/Jam
+eelNooriNastaleeq(2)/b/n/10 ہے۔ ایسی صورت میں ذرے کے کہیں پائے[]
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 673.
+LaTeX Info: Redefining \sffamily on input line 673.
+LaTeX Info: Redefining \ttfamily on input line 673.
+LaTeX Info: Redefining \rmfamily on input line 673.
+LaTeX Info: Redefining \sffamily on input line 673.
+LaTeX Info: Redefining \ttfamily on input line 673.
+
+Underfull \hbox (badness 10000) in paragraph at lines 672--674
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 اس نتیجے کو (خام طریقے سے) حاصل کرتے ہیں۔ 
+مساوات [][]۱.۲۴[][] []میں ہم نے بلا کہے فرض کیا کہ (مخفیہ توانائی) $\OML/zplm/m
+/it/10 V$ \TU/JameelNooriNastaleeq(2)/b/n/10 ایک  \TU/JameelNooriNastaleeq(2)/m
+/n/9 حقیقی \TU/JameelNooriNastaleeq(2)/b/n/10 مقدار ہے۔ یہ ایک معقول بات[]
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 680.
+LaTeX Info: Redefining \sffamily on input line 680.
+LaTeX Info: Redefining \ttfamily on input line 680.
+LaTeX Info: Redefining \rmfamily on input line 705.
+LaTeX Info: Redefining \sffamily on input line 705.
+LaTeX Info: Redefining \ttfamily on input line 705.
+[20]
+Underfull \hbox (badness 10000) in paragraph at lines 721--724
+[] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۱.۱۸:  عمومی طور پر کوانٹائی میکانی
+ات اس وقت لاگو ہو گی جب ذرے کا ڈی بروگلی طول موج $\OT1/zplm/m/n/10 (\U/msb/m/n/
+10 }\OT1/zplm/m/n/10 /\OML/zplm/m/it/10 p\OT1/zplm/m/n/10 )$ \TU/JameelNooriNas
+taleeq(2)/b/n/10 نظام کی وصفی جسامت $\OT1/zplm/m/n/10 (\OML/zplm/m/it/10 d\OT1/
+zplm/m/n/10 )$ \TU/JameelNooriNastaleeq(2)/b/n/10 سے زیادہ[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 735--735
+[][][]\TU/JameelNooriNastaleeq(0)/m/n/8 ٹھوس اجسام میں اندرونی الیکٹران کسی مخص
+وص مرکزے سے جڑے ہوتے ہیں، اور ان کے لیے موزوں فاصلہ، جوہر کا رداس ہو گا۔ اس کے 
+برعکس، بیرونی ترین الیکٹران کہیں نہیں جڑے[]
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 735.
+LaTeX Info: Redefining \sffamily on input line 735.
+LaTeX Info: Redefining \ttfamily on input line 735.
+LaTeX Info: Redefining \rmfamily on input line 736.
+LaTeX Info: Redefining \sffamily on input line 736.
+LaTeX Info: Redefining \ttfamily on input line 736.
+
+Underfull \hbox (badness 2799) in paragraph at lines 734--738
+[][]\TU/AASameerSagarNastaleeqBold(0)/b/n/10 ٹھوس اجسام: \TU/JameelNooriNastale
+eq(2)/b/n/10 ٹھوس اجسام میں فاصلہ جال تقریباً $\OML/zplm/m/it/10 d \OT1/zplm/m/
+n/10 = \OT1/ppl/m/n/10 0.3 []$ \TU/JameelNooriNastaleeq(2)/b/n/10 ہوتا ہے۔ وہ د
+رجہ حرارت تلاش کریں جس پر ٹھوس جسم میں \TU/JameelNooriNastaleeq(2)/m/n/9 آزاد[]
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 734--738
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 الیکٹران[][] کوانٹائی میکانی ہوں گے۔نیز وہ
+ درجہ حرارت تلاش کریں جس سے کم درجہ حرارت پر جوہری مراکزہ کوانٹائی میکانی ہوں گ
+ے۔( \TU/AASameerSagarNastaleeqBold(0)/b/n/10 سوڈیم[][][][] \TU/JameelNooriNasta
+leeq(2)/b/n/10 کو[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 734--738
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 عموی مثال بنائیں۔) \TU/JameelNooriNastalee
+q(2)/m/n/9 سبق: \TU/JameelNooriNastaleeq(2)/b/n/10 ٹھوس اجسام میں آزاد الیکٹران
+ ہر صورت کوانٹائی میکانی ہوں گے، جبکہ جوہری مراکزہ (تقریباً) کبھی بھی کوانٹائی 
+میکانی نہیں[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 734--738
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 ہوں گے۔ یہی کچھ مائع کے لیے بھی درست ہے (ج
+ہاں جوہروں کے درمیان فاصلہ تقریباً اتنا ہی ہو گا)، ماسوائے \TU/AASameerSagarNas
+taleeqBold(0)/b/n/10 ہیلیم[][] \TU/JameelNooriNastaleeq(2)/b/n/10 کے ، جب وہ $\
+OT1/ppl/m/n/10 4 K$ \TU/JameelNooriNastaleeq(2)/b/n/10 سے کم[]
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 741.
+LaTeX Info: Redefining \sffamily on input line 741.
+LaTeX Info: Redefining \ttfamily on input line 741.
+
+Underfull \hbox (badness 10000) in paragraph at lines 738--742
+[][]\TU/AASameerSagarNastaleeqBold(0)/b/n/10 گیس:  \TU/JameelNooriNastaleeq(2)/
+b/n/10 میکانی دباؤ $\OML/zplm/m/it/10 P$ \TU/JameelNooriNastaleeq(2)/b/n/10 کے 
+زیرِ اثر مثالی گیس کے جوہر کن درجہ حرارت پر کوانٹائی میکانی ہوں گے؟  \TU/Jameel
+NooriNastaleeq(2)/m/n/9 اشارہ:  \TU/JameelNooriNastaleeq(2)/b/n/10 مثالی[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 738--742
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 گیس کا قانون $\OT1/zplm/m/n/10 (\OML/zplm/
+m/it/10 PV \OT1/zplm/m/n/10 = \OML/zplm/m/it/10 Nk[]T\OT1/zplm/m/n/10 )$ \TU/Ja
+meelNooriNastaleeq(2)/b/n/10 استعمال کر کے جوہروں کے درمیان فاصلہ دریافت کریں۔ 
+\TU/JameelNooriNastaleeq(2)/m/n/9 جواب:[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 738--742
+[]$\OML/zplm/m/it/10 T < \OT1/zplm/m/n/10 (\OT1/ppl/m/n/10 1\OT1/zplm/m/n/10 /\
+OML/zplm/m/it/10 k[]\OT1/zplm/m/n/10 )(\U/msb/m/n/10 }[]\OT1/zplm/m/n/10 /\OT1/
+ppl/m/n/10 3\OML/zplm/m/it/10 m\OT1/zplm/m/n/10 )[]\OML/zplm/m/it/10 P[]$\TU/Ja
+meelNooriNastaleeq(2)/b/n/10 ؛ ظاہر ہے ہم $\OML/zplm/m/it/10 m$ \TU/JameelNoori
+Nastaleeq(2)/b/n/10 کو چھوٹے سے چھوٹا اور $\OML/zplm/m/it/10 P$ \TU/JameelNoori
+Nastaleeq(2)/b/n/10 کو اتنا زیادہ چاہیں گے (تاکہ گیس کا رویہ[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 738--742
+[]\TU/JameelNooriNastaleeq(2)/b/n/10 کوانٹائی ہو)۔زمینی ہوائی دباؤ پر ہیلیم کے 
+اعداد استعمال کر کے نتیجہ حاصل کریں۔کیا \TU/AASameerSagarNastaleeqBold(0)/b/n/1
+0 بیرونی فضا[][][][] \TU/JameelNooriNastaleeq(2)/b/n/10 میں (جہاں درجہ حرارت $\
+OT1/ppl/m/n/10 3 K$ \TU/JameelNooriNastaleeq(2)/b/n/10 اور جوہروں کے[]
+ []
+
+) [21] [438
+
+
 
 
 
@@ -3961,10 +3382,6 @@ L3 programming layer <2024-01-22>
  ***********
 
 
-LaTeX Font Warning: Size substitutions with differences
-(Font)              up to 0.43996pt have occurred.
-
-
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
 
@@ -3972,12 +3389,12 @@ LaTeX Warning: There were multiply-defined labels.
 
  ) 
 Here is how much of TeX's memory you used:
- 65002 strings out of 474878
- 1751251 string characters out of 9512517
- 2567905 words of memory out of 7000000
- 85979 multiletter control sequences out of 15000+600000
- 591584 words of font info for 170 fonts, out of 8000000 for 9000
+ 65357 strings out of 474878
+ 1763276 string characters out of 9512517
+ 2711892 words of memory out of 7000000
+ 86335 multiletter control sequences out of 15000+600000
+ 586208 words of font info for 153 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 117i,18n,131p,2413b,1228s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 117i,17n,378p,2413b,2615s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on quantumMechanics.pdf (45 pages).
+Output written on quantumMechanics.pdf (29 pages).
