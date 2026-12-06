@@ -10,8 +10,6 @@
 \contentsline {section}{\numberline {\farsidigits {1}.\farsidigits {4}}اکائی سازی}{\farsidigits {11}}{}%
 \contentsline {section}{\numberline {\farsidigits {1}.\farsidigits {5}}حرکیہ}{\farsidigits {14}}{}%
 \contentsline {section}{\numberline {\farsidigits {1}.\farsidigits {6}}اصول عدم یقینیت}{\farsidigits {17}}{}%
-\contentsline {chapter}{ دیباچہ}{\farsidigits {1}}{}%
-\contentsline {chapter}{پہلی کتاب کا دیباچہ}{\farsidigits {1}}{}%
 \contentsline {chapter}{\numberline {\farsidigits {2}}غیر تابع وقت مساوات شروڈنگر}{\farsidigits {23}}{}%
 \contentsline {section}{\numberline {\farsidigits {2}.\farsidigits {1}}ساکن احوال}{\farsidigits {23}}{}%
 \contentsline {section}{\numberline {\farsidigits {2}.\farsidigits {2}}لامتناہی چوکور کنواں}{\farsidigits {28}}{}%
@@ -37,7 +35,7 @@
 \contentsline {subsection}{\numberline {\farsidigits {3}.\farsidigits {5}.\farsidigits {2}}اقل عدم یقینیت کا موجی اکٹھ}{\farsidigits {110}}{}%
 \contentsline {subsection}{\numberline {\farsidigits {3}.\farsidigits {5}.\farsidigits {3}}توانائی و وقت کا اصول عدم یقینیت}{\farsidigits {110}}{}%
 \contentsline {section}{\numberline {\farsidigits {3}.\farsidigits {6}}ڈیراک علامتیت}{\farsidigits {115}}{}%
-\contentsline {chapter}{\numberline {\farsidigits {4}}تین ابعادی کوانٹائی میکانیات}{\farsidigits {127}}{}%
+\contentsline {chapter}{\numberline {\farsidigits {4}}تین ابعاد میں کوانٹائی میکانیات}{\farsidigits {127}}{}%
 \contentsline {section}{\numberline {\farsidigits {4}.\farsidigits {1}}کروی محدد میں مساوات شروڈنگر}{\farsidigits {127}}{}%
 \contentsline {subsection}{\numberline {\farsidigits {4}.\farsidigits {1}.\farsidigits {1}}علیحدگی متغیرات}{\farsidigits {129}}{}%
 \contentsline {subsection}{\numberline {\farsidigits {4}.\farsidigits {1}.\farsidigits {2}}زاویائی مساوات}{\farsidigits {131}}{}%
@@ -45,12 +43,14 @@
 \contentsline {section}{\numberline {\farsidigits {4}.\farsidigits {2}}ہائیڈروجن جوہر}{\farsidigits {140}}{}%
 \contentsline {subsection}{\numberline {\farsidigits {4}.\farsidigits {2}.\farsidigits {1}}رداسی تفاعل موج}{\farsidigits {141}}{}%
 \contentsline {subsection}{\numberline {\farsidigits {4}.\farsidigits {2}.\farsidigits {2}}ہائیڈروجن کا طیف}{\farsidigits {153}}{}%
-\contentsline {section}{\numberline {\farsidigits {4}.\farsidigits {3}}زاویائی معیار حرکت}{\farsidigits {155}}{}%
+\contentsline {section}{\numberline {\farsidigits {4}.\farsidigits {3}}زاویائی حرکیہ}{\farsidigits {155}}{}%
 \contentsline {subsection}{\numberline {\farsidigits {4}.\farsidigits {3}.\farsidigits {1}}امتیازی قیمتیں}{\farsidigits {156}}{}%
 \contentsline {subsection}{\numberline {\farsidigits {4}.\farsidigits {3}.\farsidigits {2}}امتیازی تفاعلات}{\farsidigits {161}}{}%
 \contentsline {section}{\numberline {\farsidigits {4}.\farsidigits {4}}چکر}{\farsidigits {164}}{}%
 \contentsline {subsection}{\numberline {\farsidigits {4}.\farsidigits {4}.\farsidigits {1}}مقناطیسی میدان میں ایک الیکٹران }{\farsidigits {171}}{}%
-\contentsline {subsection}{\numberline {\farsidigits {4}.\farsidigits {4}.\farsidigits {2}}زاویائی معیار حرکت کا مجموعہ}{\farsidigits {176}}{}%
+\contentsline {subsection}{\numberline {\farsidigits {4}.\farsidigits {4}.\farsidigits {2}}زاویائی حرکیہ کا مجموعہ}{\farsidigits {176}}{}%
+\contentsline {chapter}{ دیباچہ}{\farsidigits {127}}{}%
+\contentsline {chapter}{پہلی کتاب کا دیباچہ}{\farsidigits {127}}{}%
 \contentsline {chapter}{\numberline {\farsidigits {5}}متماثل ذرات}{\farsidigits {193}}{}%
 \contentsline {section}{\numberline {\farsidigits {5}.\farsidigits {1}}دو ذروی نظام}{\farsidigits {193}}{}%
 \contentsline {subsection}{\numberline {\farsidigits {5}.\farsidigits {1}.\farsidigits {1}}بوسن اور فرمیان}{\farsidigits {195}}{}%
