@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999995 (TeX Live 2023/Debian) (preloaded format=xelatex 2026.6.2)  6 DEC 2026 14:35
+This is XeTeX, Version 3.141592653-2.6-0.999995 (TeX Live 2023/Debian) (preloaded format=xelatex 2026.6.2)  7 DEC 2026 10:24
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1629,9 +1629,9 @@ Package: verbatim 2023-11-06 v1.5v LaTeX2e package for verbatim enhancements
 Package: catchfile 2019/12/09 v1.8 Catch the contents of a file (HO)
 )
 \verbatim@out=\write5
-runsystem(touch w18-test-2026126875.tex)...disabled (restricted).
+runsystem(touch w18-test-2026127624.tex)...disabled (restricted).
 
-runsystem(rm -f w18-test-2026126875.tex)...disabled (restricted).
+runsystem(rm -f w18-test-2026127624.tex)...disabled (restricted).
 
 runsystem(rm -f "quantumMechanics.gnuploterrors")...disabled (restricted).
 
@@ -2361,7 +2361,17 @@ LaTeX Info: Redefining \ttfamily on input line 534.
 LaTeX Info: Redefining \rmfamily on input line 542.
 LaTeX Info: Redefining \sffamily on input line 542.
 LaTeX Info: Redefining \ttfamily on input line 542.
- [139]
+
+Underfull \hbox (badness 2443) in paragraph at lines 544--545
+[][]\TU/JameelNooriNastaleeq(2)/b/n/10 سائن اور کوسائن کی توسیع کر کے $\OML/zpl
+m/m/it/10 x \OMS/zplm/m/n/10 ^^\ \OT1/ppl/m/n/10 1$ \TU/JameelNooriNastaleeq(2)
+/b/n/10 کے لیے کارآمد $\OML/zplm/m/it/10 n[]\OT1/zplm/m/n/10 (\OML/zplm/m/it/10
+ x\OT1/zplm/m/n/10 )$ \TU/JameelNooriNastaleeq(2)/b/n/10 اور $\OML/zplm/m/it/10
+ n[]\OT1/zplm/m/n/10 (\OML/zplm/m/it/10 x\OT1/zplm/m/n/10 )$ \TU/JameelNooriNas
+taleeq(2)/b/n/10 کے تخمینی کلیات اخذ کریں۔تصدیق کریں کہ یہ مبدا پر[]
+ []
+
+[139]
 Underfull \hbox (badness 10000) in paragraph at lines 553--556
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 لامتناہی کروی کنویں کیلئے $\OML/zplm/m/i
 t/10 ` \OT1/zplm/m/n/10 = \OT1/ppl/m/n/10 1$ \TU/JameelNooriNastaleeq(2)/b/n/10
@@ -2369,11 +2379,11 @@ t/10 ` \OT1/zplm/m/n/10 = \OT1/ppl/m/n/10 1$ \TU/JameelNooriNastaleeq(2)/b/n/10
 m/it/10 n$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی بڑی قیمت کے لیے[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 569.
-LaTeX Info: Redefining \sffamily on input line 569.
-LaTeX Info: Redefining \ttfamily on input line 569.
+LaTeX Info: Redefining \rmfamily on input line 572.
+LaTeX Info: Redefining \sffamily on input line 572.
+LaTeX Info: Redefining \ttfamily on input line 572.
 
-Underfull \hbox (badness 10000) in paragraph at lines 569--570
+Underfull \hbox (badness 10000) in paragraph at lines 572--573
 []\TU/JameelNooriNastaleeq(2)/b/n/10 ہائیڈروجن جوہر بار $\OML/zplm/m/it/10 e$ \
 TU/JameelNooriNastaleeq(2)/b/n/10 کے ایک بھاری پروٹان جس کے گرد بار $\OMS/zplm/
 m/n/10 ^^@\OML/zplm/m/it/10 e$ \TU/JameelNooriNastaleeq(2)/b/n/10 کا ایک ہلکا ا
@@ -2381,23 +2391,23 @@ m/n/10 ^^@\OML/zplm/m/it/10 e$ \TU/JameelNooriNastaleeq(2)/b/n/10 کا ایک ہ
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 569--570
+Underfull \hbox (badness 10000) in paragraph at lines 572--573
 []\TU/JameelNooriNastaleeq(2)/b/n/10 (جسے ہم مبدا پر تصور کر سکتے ہیں)۔ ان دونو
 ں کے مخالف بار کے بیچ قوت کشش پائی جاتی ہے جو انہیں اکٹھے رکھتی ہے (شکل [][]۴.۳
 [][] []دیکھیں)۔ قانون کولمب کے[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 573.
-LaTeX Info: Redefining \sffamily on input line 573.
-LaTeX Info: Redefining \ttfamily on input line 573.
-LaTeX Info: Redefining \rmfamily on input line 594.
-LaTeX Info: Redefining \sffamily on input line 594.
-LaTeX Info: Redefining \ttfamily on input line 594.
-LaTeX Info: Redefining \rmfamily on input line 594.
-LaTeX Info: Redefining \sffamily on input line 594.
-LaTeX Info: Redefining \ttfamily on input line 594.
+LaTeX Info: Redefining \rmfamily on input line 576.
+LaTeX Info: Redefining \sffamily on input line 576.
+LaTeX Info: Redefining \ttfamily on input line 576.
+LaTeX Info: Redefining \rmfamily on input line 597.
+LaTeX Info: Redefining \sffamily on input line 597.
+LaTeX Info: Redefining \ttfamily on input line 597.
+LaTeX Info: Redefining \rmfamily on input line 597.
+LaTeX Info: Redefining \sffamily on input line 597.
+LaTeX Info: Redefining \ttfamily on input line 597.
 
-Underfull \hbox (badness 10000) in paragraph at lines 594--595
+Underfull \hbox (badness 10000) in paragraph at lines 597--598
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 ہم نے اس مساوات کو $\OML/zplm/m/it/10 u\
 OT1/zplm/m/n/10 (\OML/zplm/m/it/10 r\OT1/zplm/m/n/10 )$ \TU/JameelNooriNastalee
 q(2)/b/n/10 کے لیے حل کر کے اجازتی توانائیاں $\OML/zplm/m/it/10 E$ \TU/JameelNo
@@ -2406,35 +2416,35 @@ oriNastaleeq(2)/b/n/10 تعین کرنی ہیں۔ ہائیڈروجن جوہر ک
  []
 
 
-Underfull \hbox (badness 4303) in paragraph at lines 594--595
+Underfull \hbox (badness 4303) in paragraph at lines 597--598
 []\TU/JameelNooriNastaleeq(2)/b/n/10 کے تحلیلی حل کی ترکیب سے، قدم بہ قدم حل کر
  کے پیش کرتا ہوں۔ (جس قدم پر آپ کو دشواری پیش آئے، حصہ [][]۲.۳.۲[][] []سے مدد ل
 یں جہاں مکمل تفصیل پیش[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 597--598
+Underfull \hbox (badness 10000) in paragraph at lines 600--601
 []\TU/JameelNooriNastaleeq(2)/b/n/10 سب سے پہلے نئی علامتیں متعارف کرتے ہوئے مس
 اوات کی بہتر (صاف) صورت حاصل کرتے ہیں۔ درج ذیل متعارف کر کے (جہاں مقید احوال کے
  لیے $\OML/zplm/m/it/10 e$[]
  []
 
 [140]
-LaTeX Info: Redefining \rmfamily on input line 601.
-LaTeX Info: Redefining \sffamily on input line 601.
-LaTeX Info: Redefining \ttfamily on input line 601.
-LaTeX Info: Redefining \rmfamily on input line 626.
-LaTeX Info: Redefining \sffamily on input line 626.
-LaTeX Info: Redefining \ttfamily on input line 626.
-LaTeX Info: Redefining \rmfamily on input line 626.
-LaTeX Info: Redefining \sffamily on input line 626.
-LaTeX Info: Redefining \ttfamily on input line 626.
+LaTeX Info: Redefining \rmfamily on input line 604.
+LaTeX Info: Redefining \sffamily on input line 604.
+LaTeX Info: Redefining \ttfamily on input line 604.
+LaTeX Info: Redefining \rmfamily on input line 629.
+LaTeX Info: Redefining \sffamily on input line 629.
+LaTeX Info: Redefining \ttfamily on input line 629.
+LaTeX Info: Redefining \rmfamily on input line 629.
+LaTeX Info: Redefining \sffamily on input line 629.
+LaTeX Info: Redefining \ttfamily on input line 629.
  [141]
-LaTeX Info: Redefining \rmfamily on input line 651.
-LaTeX Info: Redefining \sffamily on input line 651.
-LaTeX Info: Redefining \ttfamily on input line 651.
+LaTeX Info: Redefining \rmfamily on input line 654.
+LaTeX Info: Redefining \sffamily on input line 654.
+LaTeX Info: Redefining \ttfamily on input line 654.
 
-Underfull \hbox (badness 3260) in paragraph at lines 663--665
+Underfull \hbox (badness 3260) in paragraph at lines 666--668
 []\TU/JameelNooriNastaleeq(2)/b/n/10 [میں نے دوسرے مجموعہ میں ”فرضی اشاریہ“ $\O
 ML/zplm/m/it/10 j$ \TU/JameelNooriNastaleeq(2)/b/n/10 کو $\OML/zplm/m/it/10 j \
 OT1/zplm/m/n/10 + \OT1/ppl/m/n/10 1$ \TU/JameelNooriNastaleeq(2)/b/n/10 کہا ہے۔
@@ -2443,14 +2453,14 @@ OT1/zplm/m/n/10 + \OT1/ppl/m/n/10 1$ \TU/JameelNooriNastaleeq(2)/b/n/10 کہا �
  []
 
 [142]
-LaTeX Info: Redefining \rmfamily on input line 668.
-LaTeX Info: Redefining \sffamily on input line 668.
-LaTeX Info: Redefining \ttfamily on input line 668.
-LaTeX Info: Redefining \rmfamily on input line 681.
-LaTeX Info: Redefining \sffamily on input line 681.
-LaTeX Info: Redefining \ttfamily on input line 681.
+LaTeX Info: Redefining \rmfamily on input line 671.
+LaTeX Info: Redefining \sffamily on input line 671.
+LaTeX Info: Redefining \ttfamily on input line 671.
+LaTeX Info: Redefining \rmfamily on input line 684.
+LaTeX Info: Redefining \sffamily on input line 684.
+LaTeX Info: Redefining \ttfamily on input line 684.
 
-Underfull \hbox (badness 10000) in paragraph at lines 681--681
+Underfull \hbox (badness 10000) in paragraph at lines 684--684
 [][][]\TU/JameelNooriNastaleeq(0)/m/n/8 آپ پوچھ سکتے ہیں: طاقتی تسلسل کی ترکیب 
 $\OML/zplm/m/it/8 u\OT1/zplm/m/n/8 (\OML/zplm/m/it/8 ^^Z\OT1/zplm/m/n/8 )$ \TU/
 JameelNooriNastaleeq(0)/m/n/8 پر ہی کیوں لاگو نہیں کی گئی؛ اس ترکیب کے اطلاق سے
@@ -2458,7 +2468,7 @@ JameelNooriNastaleeq(0)/m/n/8 پر ہی کیوں لاگو نہیں کی گئی؛
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 681--681
+Underfull \hbox (badness 10000) in paragraph at lines 684--684
 []\TU/JameelNooriNastaleeq(0)/m/n/8 اس کی وجہ نتائج کی خوبصورتی ہے۔جزو ضربی $\O
 ML/zplm/m/it/8 ^^Z[]$ \TU/JameelNooriNastaleeq(0)/m/n/8 باہر نہ نکالنے سے تسلسل
  کے ابتدائی اجزاء صفر ہوں گے (پہلا غیر صفر ضریب $\OML/zplm/m/it/8 c[]$ \TU/Jame
@@ -2467,7 +2477,7 @@ leeq(0)/m/n/8 باہر نکالنے سے تسلسل کا پہلا جزو $\OML/z
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 681--681
+Underfull \hbox (badness 10000) in paragraph at lines 684--684
 []\TU/JameelNooriNastaleeq(0)/m/n/8 حاصل ہو گا۔ اس کے برعکس جزو ضربی $\OML/zplm
 /m/it/8 e[]$ \TU/JameelNooriNastaleeq(0)/m/n/8 باہر نکالنا زیادہ ضروری ہے؛ اسے 
 باہر نہ نکالنے سے $\OML/zplm/m/it/8 c[]$\TU/JameelNooriNastaleeq(0)/m/n/8 ، $\O
@@ -2477,7 +2487,7 @@ $ \TU/JameelNooriNastaleeq(0)/m/n/8 پر مشتمل تین اجزائی کلیہ
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 680--682
+Underfull \hbox (badness 10000) in paragraph at lines 683--685
 []\TU/JameelNooriNastaleeq(2)/b/n/10 ہو گا۔ یہ کلیہ توالی ضریب تعین کرتے ہوئے ت
 فاعل $\OML/zplm/m/it/10 v\OT1/zplm/m/n/10 (\OML/zplm/m/it/10 ^^Z\OT1/zplm/m/n/1
 0 )$ \TU/JameelNooriNastaleeq(2)/b/n/10 تعین کرتا ہے۔ ہم $\OML/zplm/m/it/10 c[]
@@ -2486,7 +2496,7 @@ $ \TU/JameelNooriNastaleeq(2)/b/n/10 سے شروع کر کے (جو مجموعی 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 683--684
+Underfull \hbox (badness 10000) in paragraph at lines 686--687
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 آئیں $\OML/zplm/m/it/10 j$ \TU/JameelNoo
 riNastaleeq(2)/b/n/10 کی بڑی قیمت (جو $\OML/zplm/m/it/10 ^^Z$ \TU/JameelNooriNa
 staleeq(2)/b/n/10 کی بڑی قیمت کی مطابقتی ہو گی جہاں بلند طاقتیں غالب ہوں گی) کے
@@ -2494,11 +2504,11 @@ staleeq(2)/b/n/10 کی بڑی قیمت کی مطابقتی ہو گی جہاں ب
  []
 
 [143]
-LaTeX Info: Redefining \rmfamily on input line 699.
-LaTeX Info: Redefining \sffamily on input line 699.
-LaTeX Info: Redefining \ttfamily on input line 699.
+LaTeX Info: Redefining \rmfamily on input line 702.
+LaTeX Info: Redefining \sffamily on input line 702.
+LaTeX Info: Redefining \ttfamily on input line 702.
 
-Underfull \hbox (badness 10000) in paragraph at lines 698--700
+Underfull \hbox (badness 10000) in paragraph at lines 701--703
 []\TU/JameelNooriNastaleeq(2)/b/n/10 جو $\OML/zplm/m/it/10 ^^Z$ \TU/JameelNoori
 Nastaleeq(2)/b/n/10 کی بڑی قیمتوں کے لیے بے قابو بڑھتا ہے۔ مثبت قوت نما وہی غیر
  پسندیدہ متقاربی رویہ دیتا ہے جو مساوات [][]۴.۵۷[][] []میں پایا گیا۔ (در حقیقت 
@@ -2506,114 +2516,114 @@ Nastaleeq(2)/b/n/10 کی بڑی قیمتوں کے لیے بے قابو بڑھت�
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 698--700
+Underfull \hbox (badness 10000) in paragraph at lines 701--703
 []\TU/JameelNooriNastaleeq(2)/b/n/10 بھی رداسی مساوات کے جائز حل ہیں البتہ ہم ا
 ن میں دلچسپی نہیں رکھتے کیونکہ یہ غیر اکائی پذیر ہیں۔) اس المیہ سے نجات کا صرف 
 ایک ہی راستہ ہے؛ تسلسل کو[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 703.
-LaTeX Info: Redefining \sffamily on input line 703.
-LaTeX Info: Redefining \ttfamily on input line 703.
-LaTeX Info: Redefining \rmfamily on input line 707.
-LaTeX Info: Redefining \sffamily on input line 707.
-LaTeX Info: Redefining \ttfamily on input line 707.
-LaTeX Info: Redefining \rmfamily on input line 715.
-LaTeX Info: Redefining \sffamily on input line 715.
-LaTeX Info: Redefining \ttfamily on input line 715.
-LaTeX Info: Redefining \rmfamily on input line 715.
-LaTeX Info: Redefining \sffamily on input line 715.
-LaTeX Info: Redefining \ttfamily on input line 715.
-LaTeX Info: Redefining \rmfamily on input line 723.
-LaTeX Info: Redefining \sffamily on input line 723.
-LaTeX Info: Redefining \ttfamily on input line 723.
-LaTeX Info: Redefining \rmfamily on input line 725.
-LaTeX Info: Redefining \sffamily on input line 725.
-LaTeX Info: Redefining \ttfamily on input line 725.
-LaTeX Info: Redefining \rmfamily on input line 725.
-LaTeX Info: Redefining \sffamily on input line 725.
-LaTeX Info: Redefining \ttfamily on input line 725.
+LaTeX Info: Redefining \rmfamily on input line 706.
+LaTeX Info: Redefining \sffamily on input line 706.
+LaTeX Info: Redefining \ttfamily on input line 706.
+LaTeX Info: Redefining \rmfamily on input line 710.
+LaTeX Info: Redefining \sffamily on input line 710.
+LaTeX Info: Redefining \ttfamily on input line 710.
+LaTeX Info: Redefining \rmfamily on input line 718.
+LaTeX Info: Redefining \sffamily on input line 718.
+LaTeX Info: Redefining \ttfamily on input line 718.
+LaTeX Info: Redefining \rmfamily on input line 718.
+LaTeX Info: Redefining \sffamily on input line 718.
+LaTeX Info: Redefining \ttfamily on input line 718.
+LaTeX Info: Redefining \rmfamily on input line 726.
+LaTeX Info: Redefining \sffamily on input line 726.
+LaTeX Info: Redefining \ttfamily on input line 726.
+LaTeX Info: Redefining \rmfamily on input line 728.
+LaTeX Info: Redefining \sffamily on input line 728.
+LaTeX Info: Redefining \ttfamily on input line 728.
+LaTeX Info: Redefining \rmfamily on input line 728.
+LaTeX Info: Redefining \sffamily on input line 728.
+LaTeX Info: Redefining \ttfamily on input line 728.
 [144]
-LaTeX Info: Redefining \rmfamily on input line 733.
-LaTeX Info: Redefining \sffamily on input line 733.
-LaTeX Info: Redefining \ttfamily on input line 733.
-LaTeX Info: Redefining \rmfamily on input line 733.
-LaTeX Info: Redefining \sffamily on input line 733.
-LaTeX Info: Redefining \ttfamily on input line 733.
-LaTeX Info: Redefining \rmfamily on input line 741.
-LaTeX Info: Redefining \sffamily on input line 741.
-LaTeX Info: Redefining \ttfamily on input line 741.
-LaTeX Info: Redefining \rmfamily on input line 741.
-LaTeX Info: Redefining \sffamily on input line 741.
-LaTeX Info: Redefining \ttfamily on input line 741.
-LaTeX Info: Redefining \rmfamily on input line 749.
-LaTeX Info: Redefining \sffamily on input line 749.
-LaTeX Info: Redefining \ttfamily on input line 749.
-LaTeX Info: Redefining \rmfamily on input line 754.
-LaTeX Info: Redefining \sffamily on input line 754.
-LaTeX Info: Redefining \ttfamily on input line 754.
-LaTeX Info: Redefining \rmfamily on input line 754.
-LaTeX Info: Redefining \sffamily on input line 754.
-LaTeX Info: Redefining \ttfamily on input line 754.
-LaTeX Info: Redefining \rmfamily on input line 754.
-LaTeX Info: Redefining \sffamily on input line 754.
-LaTeX Info: Redefining \ttfamily on input line 754.
-LaTeX Info: Redefining \rmfamily on input line 758.
-LaTeX Info: Redefining \sffamily on input line 758.
-LaTeX Info: Redefining \ttfamily on input line 758.
+LaTeX Info: Redefining \rmfamily on input line 736.
+LaTeX Info: Redefining \sffamily on input line 736.
+LaTeX Info: Redefining \ttfamily on input line 736.
+LaTeX Info: Redefining \rmfamily on input line 736.
+LaTeX Info: Redefining \sffamily on input line 736.
+LaTeX Info: Redefining \ttfamily on input line 736.
+LaTeX Info: Redefining \rmfamily on input line 744.
+LaTeX Info: Redefining \sffamily on input line 744.
+LaTeX Info: Redefining \ttfamily on input line 744.
+LaTeX Info: Redefining \rmfamily on input line 744.
+LaTeX Info: Redefining \sffamily on input line 744.
+LaTeX Info: Redefining \ttfamily on input line 744.
+LaTeX Info: Redefining \rmfamily on input line 752.
+LaTeX Info: Redefining \sffamily on input line 752.
+LaTeX Info: Redefining \ttfamily on input line 752.
+LaTeX Info: Redefining \rmfamily on input line 757.
+LaTeX Info: Redefining \sffamily on input line 757.
+LaTeX Info: Redefining \ttfamily on input line 757.
+LaTeX Info: Redefining \rmfamily on input line 757.
+LaTeX Info: Redefining \sffamily on input line 757.
+LaTeX Info: Redefining \ttfamily on input line 757.
+LaTeX Info: Redefining \rmfamily on input line 757.
+LaTeX Info: Redefining \sffamily on input line 757.
+LaTeX Info: Redefining \ttfamily on input line 757.
+LaTeX Info: Redefining \rmfamily on input line 761.
+LaTeX Info: Redefining \sffamily on input line 761.
+LaTeX Info: Redefining \ttfamily on input line 761.
  [145]
-LaTeX Info: Redefining \rmfamily on input line 762.
-LaTeX Info: Redefining \sffamily on input line 762.
-LaTeX Info: Redefining \ttfamily on input line 762.
-LaTeX Info: Redefining \rmfamily on input line 775.
-LaTeX Info: Redefining \sffamily on input line 775.
-LaTeX Info: Redefining \ttfamily on input line 775.
-LaTeX Info: Redefining \rmfamily on input line 784.
-LaTeX Info: Redefining \sffamily on input line 784.
-LaTeX Info: Redefining \ttfamily on input line 784.
-LaTeX Info: Redefining \rmfamily on input line 786.
-LaTeX Info: Redefining \sffamily on input line 786.
-LaTeX Info: Redefining \ttfamily on input line 786.
-LaTeX Info: Redefining \rmfamily on input line 790.
-LaTeX Info: Redefining \sffamily on input line 790.
-LaTeX Info: Redefining \ttfamily on input line 790.
-LaTeX Info: Redefining \rmfamily on input line 794.
-LaTeX Info: Redefining \sffamily on input line 794.
-LaTeX Info: Redefining \ttfamily on input line 794.
+LaTeX Info: Redefining \rmfamily on input line 765.
+LaTeX Info: Redefining \sffamily on input line 765.
+LaTeX Info: Redefining \ttfamily on input line 765.
+LaTeX Info: Redefining \rmfamily on input line 778.
+LaTeX Info: Redefining \sffamily on input line 778.
+LaTeX Info: Redefining \ttfamily on input line 778.
+LaTeX Info: Redefining \rmfamily on input line 787.
+LaTeX Info: Redefining \sffamily on input line 787.
+LaTeX Info: Redefining \ttfamily on input line 787.
+LaTeX Info: Redefining \rmfamily on input line 789.
+LaTeX Info: Redefining \sffamily on input line 789.
+LaTeX Info: Redefining \ttfamily on input line 789.
+LaTeX Info: Redefining \rmfamily on input line 793.
+LaTeX Info: Redefining \sffamily on input line 793.
+LaTeX Info: Redefining \ttfamily on input line 793.
+LaTeX Info: Redefining \rmfamily on input line 797.
+LaTeX Info: Redefining \sffamily on input line 797.
+LaTeX Info: Redefining \ttfamily on input line 797.
  [146]
-LaTeX Info: Redefining \rmfamily on input line 802.
-LaTeX Info: Redefining \sffamily on input line 802.
-LaTeX Info: Redefining \ttfamily on input line 802.
-LaTeX Info: Redefining \rmfamily on input line 867.
-LaTeX Info: Redefining \sffamily on input line 867.
-LaTeX Info: Redefining \ttfamily on input line 867.
-LaTeX Info: Redefining \rmfamily on input line 884.
-LaTeX Info: Redefining \sffamily on input line 884.
-LaTeX Info: Redefining \ttfamily on input line 884.
+LaTeX Info: Redefining \rmfamily on input line 805.
+LaTeX Info: Redefining \sffamily on input line 805.
+LaTeX Info: Redefining \ttfamily on input line 805.
+LaTeX Info: Redefining \rmfamily on input line 870.
+LaTeX Info: Redefining \sffamily on input line 870.
+LaTeX Info: Redefining \ttfamily on input line 870.
+LaTeX Info: Redefining \rmfamily on input line 887.
+LaTeX Info: Redefining \sffamily on input line 887.
+LaTeX Info: Redefining \ttfamily on input line 887.
 
-\endL or \endR problem (0 missing, 1 extra) in paragraph at lines 884--885
+\endL or \endR problem (0 missing, 1 extra) in paragraph at lines 887--888
  [][][] 
  []
 
 LaTeX Font Info:    Font shape `TU/JameelNooriNastaleeq(0)/m/n' will be
-(Font)              scaled to size 6.0pt on input line 901.
-LaTeX Info: Redefining \rmfamily on input line 901.
-LaTeX Info: Redefining \sffamily on input line 901.
-LaTeX Info: Redefining \ttfamily on input line 901.
-LaTeX Info: Redefining \rmfamily on input line 901.
-LaTeX Info: Redefining \sffamily on input line 901.
-LaTeX Info: Redefining \ttfamily on input line 901.
-LaTeX Info: Redefining \rmfamily on input line 901.
-LaTeX Info: Redefining \sffamily on input line 901.
-LaTeX Info: Redefining \ttfamily on input line 901.
-LaTeX Info: Redefining \rmfamily on input line 901.
-LaTeX Info: Redefining \sffamily on input line 901.
-LaTeX Info: Redefining \ttfamily on input line 901.
-LaTeX Info: Redefining \rmfamily on input line 901.
-LaTeX Info: Redefining \sffamily on input line 901.
-LaTeX Info: Redefining \ttfamily on input line 901.
+(Font)              scaled to size 6.0pt on input line 904.
+LaTeX Info: Redefining \rmfamily on input line 904.
+LaTeX Info: Redefining \sffamily on input line 904.
+LaTeX Info: Redefining \ttfamily on input line 904.
+LaTeX Info: Redefining \rmfamily on input line 904.
+LaTeX Info: Redefining \sffamily on input line 904.
+LaTeX Info: Redefining \ttfamily on input line 904.
+LaTeX Info: Redefining \rmfamily on input line 904.
+LaTeX Info: Redefining \sffamily on input line 904.
+LaTeX Info: Redefining \ttfamily on input line 904.
+LaTeX Info: Redefining \rmfamily on input line 904.
+LaTeX Info: Redefining \sffamily on input line 904.
+LaTeX Info: Redefining \ttfamily on input line 904.
+LaTeX Info: Redefining \rmfamily on input line 904.
+LaTeX Info: Redefining \sffamily on input line 904.
+LaTeX Info: Redefining \ttfamily on input line 904.
 
-Underfull \hbox (badness 10000) in paragraph at lines 901--902
+Underfull \hbox (badness 10000) in paragraph at lines 904--905
 [][]$\OML/zplm/m/it/10 q$ \TU/JameelNooriNastaleeq(2)/b/n/10 ویں \TU/AASameerSa
 garNastaleeqBold(0)/m/n/10 لاگیغ کثیر رکنی[][][][] \TU/JameelNooriNastaleeq(2)/
 b/n/10 ہے۔[][] (جدول [][]۴.۵[][] []میں چند ابتدائی لاگیغ کثیر رکنیاں پیش کی گئی
@@ -2621,24 +2631,24 @@ b/n/10 ہے۔[][] (جدول [][]۴.۵[][] []میں چند ابتدائی لاگ�
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 901--902
+Underfull \hbox (badness 10000) in paragraph at lines 904--905
 []\TU/JameelNooriNastaleeq(2)/b/n/10 کی گئی ہیں؛ جدول [][]۴.۷[][] []میں چند ابت
 دائی رداسی تفاعلات موج پیش کیے گئے ہیں جنہیں شکل [][]۴.۴[][] []میں ترسیم کیا گی
 ا ہے۔) ہائیڈروجن کے اکائی شدہ تفاعلات موج[]
  []
 
 [147] [148] [149]
-LaTeX Info: Redefining \rmfamily on input line 905.
-LaTeX Info: Redefining \sffamily on input line 905.
-LaTeX Info: Redefining \ttfamily on input line 905.
-LaTeX Info: Redefining \rmfamily on input line 905.
-LaTeX Info: Redefining \sffamily on input line 905.
-LaTeX Info: Redefining \ttfamily on input line 905.
-LaTeX Info: Redefining \rmfamily on input line 905.
-LaTeX Info: Redefining \sffamily on input line 905.
-LaTeX Info: Redefining \ttfamily on input line 905.
+LaTeX Info: Redefining \rmfamily on input line 908.
+LaTeX Info: Redefining \sffamily on input line 908.
+LaTeX Info: Redefining \ttfamily on input line 908.
+LaTeX Info: Redefining \rmfamily on input line 908.
+LaTeX Info: Redefining \sffamily on input line 908.
+LaTeX Info: Redefining \ttfamily on input line 908.
+LaTeX Info: Redefining \rmfamily on input line 908.
+LaTeX Info: Redefining \sffamily on input line 908.
+LaTeX Info: Redefining \ttfamily on input line 908.
 
-Underfull \hbox (badness 2426) in paragraph at lines 904--906
+Underfull \hbox (badness 2426) in paragraph at lines 907--909
 []\TU/JameelNooriNastaleeq(2)/b/n/10 (جدول [][]۴.۸[][] []میں ہائیڈروجنی (ہائیڈر
 وجن جیسے) جوہروں کے چند ابتدائی تفاعلات موج دیے گئے ہیں، جہاں ہائیڈروجن کے لیے 
 $\OML/zplm/m/it/10 Z \OT1/zplm/m/n/10 = \OT1/ppl/m/n/10 1$ \TU/JameelNooriNasta
@@ -2646,34 +2656,34 @@ leeq(2)/b/n/10 ہو گا۔) یہ[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 904--906
+Underfull \hbox (badness 10000) in paragraph at lines 907--909
 []\TU/JameelNooriNastaleeq(2)/b/n/10 تفاعلات خوفناک نظر آتے ہیں لیکن شکوہ نہ کی
 جیے گا؛ یہ اُن چند حقیقی نظاموں میں سے ایک ہے جن کا بند روپ میں ٹھیک ٹھیک حل حا
 صل کرنا ممکن ہے۔ دھیان[]
  []
 
 
-Underfull \hbox (badness 4518) in paragraph at lines 904--906
+Underfull \hbox (badness 4518) in paragraph at lines 907--909
 []\TU/JameelNooriNastaleeq(2)/b/n/10 رہے، اگرچہ تفاعلات موج تینوں کوانٹائی اعدا
 د کے تابع ہیں، توانائیوں (مساوات [][]۴.۷۰[][][]) کو صرف $\OML/zplm/m/it/10 n$ \
 TU/JameelNooriNastaleeq(2)/b/n/10 تعین کرتا ہے۔ یہ کولمب توانائی کی ایک مخصوص خ
 اصیت[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 909.
-LaTeX Info: Redefining \sffamily on input line 909.
-LaTeX Info: Redefining \ttfamily on input line 909.
-LaTeX Info: Redefining \rmfamily on input line 911.
-LaTeX Info: Redefining \sffamily on input line 911.
-LaTeX Info: Redefining \ttfamily on input line 911.
-LaTeX Info: Redefining \rmfamily on input line 911.
-LaTeX Info: Redefining \sffamily on input line 911.
-LaTeX Info: Redefining \ttfamily on input line 911.
+LaTeX Info: Redefining \rmfamily on input line 912.
+LaTeX Info: Redefining \sffamily on input line 912.
+LaTeX Info: Redefining \ttfamily on input line 912.
+LaTeX Info: Redefining \rmfamily on input line 914.
+LaTeX Info: Redefining \sffamily on input line 914.
+LaTeX Info: Redefining \ttfamily on input line 914.
+LaTeX Info: Redefining \rmfamily on input line 914.
+LaTeX Info: Redefining \sffamily on input line 914.
+LaTeX Info: Redefining \ttfamily on input line 914.
 File: ./fig/figQuantumMechanicsInThreeDimensions/Hydrogen_Density_Plots.png Gra
 phic file (type bmp)
 <./fig/figQuantumMechanicsInThreeDimensions/Hydrogen_Density_Plots.png>
 
-Overfull \hbox (71.23186pt too wide) in paragraph at lines 914--915
+Overfull \hbox (71.23186pt too wide) in paragraph at lines 917--918
  [][][][][][][][] 
  []
 
@@ -2681,22 +2691,22 @@ File: ./fig/figQuantumMechanicsInThreeDimensions/HydrogenConstantPsi.png Graphi
 c file (type bmp)
 <./fig/figQuantumMechanicsInThreeDimensions/HydrogenConstantPsi.png>
 
-Overfull \hbox (27.42729pt too wide) in paragraph at lines 921--922
+Overfull \hbox (27.42729pt too wide) in paragraph at lines 924--925
  [][][][][][][][] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 911--926
+Underfull \hbox (badness 10000) in paragraph at lines 914--929
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 ہائیڈروجن تفاعلات موج کی تصویر کشی آسان 
 کام نہیں ہے۔ ماہر کیمیا ان کے ایسے کثافتی اشکال بناتے ہیں جن کی چمک $[][]$ کا ر
 است متناسب ہوتی ہے[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 928.
-LaTeX Info: Redefining \sffamily on input line 928.
-LaTeX Info: Redefining \ttfamily on input line 928.
+LaTeX Info: Redefining \rmfamily on input line 931.
+LaTeX Info: Redefining \sffamily on input line 931.
+LaTeX Info: Redefining \ttfamily on input line 931.
 
-Underfull \hbox (badness 10000) in paragraph at lines 927--929
+Underfull \hbox (badness 10000) in paragraph at lines 930--932
 []\TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۴.۱۰:  کلیه توالی( مساوات [][]۴.۷۶[]
 [][]) استعمال کرتے ہو ئے تفاعل موج $\OML/zplm/m/it/10 R[]$\TU/JameelNooriNastal
 eeq(2)/b/n/10 ، $\OML/zplm/m/it/10 R[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 اور 
@@ -2704,29 +2714,29 @@ $\OML/zplm/m/it/10 R[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 حاصل کریں۔ �
 ئی سازی کرنے کی[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 933.
-LaTeX Info: Redefining \sffamily on input line 933.
-LaTeX Info: Redefining \ttfamily on input line 933.
-LaTeX Info: Redefining \rmfamily on input line 935.
-LaTeX Info: Redefining \sffamily on input line 935.
-LaTeX Info: Redefining \ttfamily on input line 935.
-LaTeX Info: Redefining \rmfamily on input line 941.
-LaTeX Info: Redefining \sffamily on input line 941.
-LaTeX Info: Redefining \ttfamily on input line 941.
-LaTeX Info: Redefining \rmfamily on input line 943.
-LaTeX Info: Redefining \sffamily on input line 943.
-LaTeX Info: Redefining \ttfamily on input line 943.
-LaTeX Info: Redefining \rmfamily on input line 943.
-LaTeX Info: Redefining \sffamily on input line 943.
-LaTeX Info: Redefining \ttfamily on input line 943.
-LaTeX Info: Redefining \rmfamily on input line 943.
-LaTeX Info: Redefining \sffamily on input line 943.
-LaTeX Info: Redefining \ttfamily on input line 943.
-LaTeX Info: Redefining \rmfamily on input line 945.
-LaTeX Info: Redefining \sffamily on input line 945.
-LaTeX Info: Redefining \ttfamily on input line 945.
+LaTeX Info: Redefining \rmfamily on input line 936.
+LaTeX Info: Redefining \sffamily on input line 936.
+LaTeX Info: Redefining \ttfamily on input line 936.
+LaTeX Info: Redefining \rmfamily on input line 938.
+LaTeX Info: Redefining \sffamily on input line 938.
+LaTeX Info: Redefining \ttfamily on input line 938.
+LaTeX Info: Redefining \rmfamily on input line 944.
+LaTeX Info: Redefining \sffamily on input line 944.
+LaTeX Info: Redefining \ttfamily on input line 944.
+LaTeX Info: Redefining \rmfamily on input line 946.
+LaTeX Info: Redefining \sffamily on input line 946.
+LaTeX Info: Redefining \ttfamily on input line 946.
+LaTeX Info: Redefining \rmfamily on input line 946.
+LaTeX Info: Redefining \sffamily on input line 946.
+LaTeX Info: Redefining \ttfamily on input line 946.
+LaTeX Info: Redefining \rmfamily on input line 946.
+LaTeX Info: Redefining \sffamily on input line 946.
+LaTeX Info: Redefining \ttfamily on input line 946.
+LaTeX Info: Redefining \rmfamily on input line 948.
+LaTeX Info: Redefining \sffamily on input line 948.
+LaTeX Info: Redefining \ttfamily on input line 948.
 
-Underfull \hbox (badness 10000) in paragraph at lines 953--956
+Underfull \hbox (badness 10000) in paragraph at lines 956--959
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 ہائیڈروجن جوہر کے زمینی حال میں الیکٹران
  کے لیے $\OMS/zplm/m/n/10 h\OML/zplm/m/it/10 x\OMS/zplm/m/n/10 i$ \TU/JameelNoo
 riNastaleeq(2)/b/n/10 اور $\OMS/zplm/m/n/10 h\OML/zplm/m/it/10 x[]\OMS/zplm/m/n
@@ -2736,7 +2746,7 @@ riNastaleeq(2)/b/n/10 اور $\OMS/zplm/m/n/10 h\OML/zplm/m/it/10 x[]\OMS/zplm/m
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 959--962
+Underfull \hbox (badness 10000) in paragraph at lines 962--965
 [] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۴.۱۴:  ہائیڈروجن کے زمینی حال میں $
 \OML/zplm/m/it/10 r$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی کون سی قیمت زیادہ مح
 تمل ہو گی۔ ( اس کا جواب صفر نہیں ہے !) \TU/JameelNooriNastaleeq(2)/m/n/9 اشاره:
@@ -2745,14 +2755,14 @@ it/10 r$ \TU/JameelNooriNastaleeq(2)/b/n/10 اور[]
  []
 
 [150] [151] [152]
-LaTeX Info: Redefining \rmfamily on input line 977.
-LaTeX Info: Redefining \sffamily on input line 977.
-LaTeX Info: Redefining \ttfamily on input line 977.
-LaTeX Info: Redefining \rmfamily on input line 977.
-LaTeX Info: Redefining \sffamily on input line 977.
-LaTeX Info: Redefining \ttfamily on input line 977.
+LaTeX Info: Redefining \rmfamily on input line 980.
+LaTeX Info: Redefining \sffamily on input line 980.
+LaTeX Info: Redefining \ttfamily on input line 980.
+LaTeX Info: Redefining \rmfamily on input line 980.
+LaTeX Info: Redefining \sffamily on input line 980.
+LaTeX Info: Redefining \ttfamily on input line 980.
 
-Underfull \hbox (badness 7685) in paragraph at lines 977--978
+Underfull \hbox (badness 7685) in paragraph at lines 980--981
 []\TU/JameelNooriNastaleeq(2)/b/n/10 اصولی طور پر ایک ہائیڈروجن جوہر جو ساکن حا
 ل $\OML/zplm/m/it/10  []$ \TU/JameelNooriNastaleeq(2)/b/n/10 میں پایا جاتا ہو ہ
 میشہ کے لیے اسی حال میں رہے گا۔ تاہم اس کو ( دوسرے جوہر کے ساتھ ٹکرا کر یا اس[]
@@ -2760,7 +2770,7 @@ Underfull \hbox (badness 7685) in paragraph at lines 977--978
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 977--978
+Underfull \hbox (badness 10000) in paragraph at lines 980--981
 []\TU/JameelNooriNastaleeq(2)/b/n/10 پر روشنی ڈال کر) چھیڑنے سے الیکٹران کسی دو
 سرے ساکن حال میں \TU/AASameerSagarNastaleeqBold(0)/m/n/10 تحویل[][][][] \TU/Jam
 eelNooriNastaleeq(2)/b/n/10 کر سکتا ہے۔ یہ توانائی جذب کر کے زیادہ توانائی حال 
@@ -2768,48 +2778,48 @@ eelNooriNastaleeq(2)/b/n/10 کر سکتا ہے۔ یہ توانائی جذب کر
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 977--978
+Underfull \hbox (badness 10000) in paragraph at lines 980--981
 []\TU/JameelNooriNastaleeq(2)/b/n/10 برقناطیسی نوریہ کے اخراج سے) توانائی خارج 
 کر کے کم توانائی حال منتقل ہو سکتا ہے۔[][] عملاً ایسی چھیڑخانیاں ہر وقت پائی جا
 ئیں گی لہٰذا تحویل (جنہیں ”کوانٹائی[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 983.
-LaTeX Info: Redefining \sffamily on input line 983.
-LaTeX Info: Redefining \ttfamily on input line 983.
+LaTeX Info: Redefining \rmfamily on input line 986.
+LaTeX Info: Redefining \sffamily on input line 986.
+LaTeX Info: Redefining \ttfamily on input line 986.
 
-Underfull \hbox (badness 1215) in paragraph at lines 983--983
+Underfull \hbox (badness 1215) in paragraph at lines 986--986
 [][][]\TU/JameelNooriNastaleeq(0)/m/n/8 نوریہ درحقیقت برقناطیسی اخراج کا ایک کو
 انٹائی ہے۔یہ ایک اضافیتی چیز ہے جس پر غیر اضافی کوانٹائی میکانیات قابل استعمال 
 نہیں ہے۔اگرچہ ہم چند مواقع پر نوریہ کی بات کرتے ہوئے کلیہ[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 995.
-LaTeX Info: Redefining \sffamily on input line 995.
-LaTeX Info: Redefining \ttfamily on input line 995.
-LaTeX Info: Redefining \rmfamily on input line 995.
-LaTeX Info: Redefining \sffamily on input line 995.
-LaTeX Info: Redefining \ttfamily on input line 995.
-LaTeX Info: Redefining \rmfamily on input line 995.
-LaTeX Info: Redefining \sffamily on input line 995.
-LaTeX Info: Redefining \ttfamily on input line 995.
-LaTeX Info: Redefining \rmfamily on input line 995.
-LaTeX Info: Redefining \sffamily on input line 995.
-LaTeX Info: Redefining \ttfamily on input line 995.
-LaTeX Info: Redefining \rmfamily on input line 996.
-LaTeX Info: Redefining \sffamily on input line 996.
-LaTeX Info: Redefining \ttfamily on input line 996.
-LaTeX Info: Redefining \rmfamily on input line 996.
-LaTeX Info: Redefining \sffamily on input line 996.
-LaTeX Info: Redefining \ttfamily on input line 996.
-LaTeX Info: Redefining \rmfamily on input line 996.
-LaTeX Info: Redefining \sffamily on input line 996.
-LaTeX Info: Redefining \ttfamily on input line 996.
-LaTeX Info: Redefining \rmfamily on input line 996.
-LaTeX Info: Redefining \sffamily on input line 996.
-LaTeX Info: Redefining \ttfamily on input line 996.
+LaTeX Info: Redefining \rmfamily on input line 998.
+LaTeX Info: Redefining \sffamily on input line 998.
+LaTeX Info: Redefining \ttfamily on input line 998.
+LaTeX Info: Redefining \rmfamily on input line 998.
+LaTeX Info: Redefining \sffamily on input line 998.
+LaTeX Info: Redefining \ttfamily on input line 998.
+LaTeX Info: Redefining \rmfamily on input line 998.
+LaTeX Info: Redefining \sffamily on input line 998.
+LaTeX Info: Redefining \ttfamily on input line 998.
+LaTeX Info: Redefining \rmfamily on input line 998.
+LaTeX Info: Redefining \sffamily on input line 998.
+LaTeX Info: Redefining \ttfamily on input line 998.
+LaTeX Info: Redefining \rmfamily on input line 999.
+LaTeX Info: Redefining \sffamily on input line 999.
+LaTeX Info: Redefining \ttfamily on input line 999.
+LaTeX Info: Redefining \rmfamily on input line 999.
+LaTeX Info: Redefining \sffamily on input line 999.
+LaTeX Info: Redefining \ttfamily on input line 999.
+LaTeX Info: Redefining \rmfamily on input line 999.
+LaTeX Info: Redefining \sffamily on input line 999.
+LaTeX Info: Redefining \ttfamily on input line 999.
+LaTeX Info: Redefining \rmfamily on input line 999.
+LaTeX Info: Redefining \sffamily on input line 999.
+LaTeX Info: Redefining \ttfamily on input line 999.
 
-Underfull \hbox (badness 10000) in paragraph at lines 994--997
+Underfull \hbox (badness 10000) in paragraph at lines 997--1000
 []\TU/JameelNooriNastaleeq(2)/b/n/10 (شکل [][]۴.۷[][] []دیکھیں۔ اس شکل میں مساو
 ات [][]۴.۷۰[][] []سے حاصل $\OML/zplm/m/it/10 E[]$\TU/JameelNooriNastaleeq(2)/b/
 n/10 ، $\OML/zplm/m/it/10 E[]$\TU/JameelNooriNastaleeq(2)/b/n/10 ، اور $\OML/zp
@@ -2818,44 +2828,44 @@ lm/m/it/10 E[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 بھی دکھائے گئے ہ
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 994--997
+Underfull \hbox (badness 10000) in paragraph at lines 997--1000
 []\TU/JameelNooriNastaleeq(2)/b/n/10 زمینی حال میں ہونگے؛ اخراجی طیف حاصل کرنے 
 کی خاطر آپکو پہلے مختلف ہیجان احوال میں الیکٹران آباد کرنے ہوں گے؛ ایسا عموماً 
 گیس میں برقی شعلہ پیدا کر[]
  []
 
 [153]
-LaTeX Info: Redefining \rmfamily on input line 1046.
-LaTeX Info: Redefining \sffamily on input line 1046.
-LaTeX Info: Redefining \ttfamily on input line 1046.
-LaTeX Info: Redefining \rmfamily on input line 1046.
-LaTeX Info: Redefining \sffamily on input line 1046.
-LaTeX Info: Redefining \ttfamily on input line 1046.
-LaTeX Info: Redefining \rmfamily on input line 1046.
-LaTeX Info: Redefining \sffamily on input line 1046.
-LaTeX Info: Redefining \ttfamily on input line 1046.
-LaTeX Info: Redefining \rmfamily on input line 1047.
-LaTeX Info: Redefining \sffamily on input line 1047.
-LaTeX Info: Redefining \ttfamily on input line 1047.
-LaTeX Info: Redefining \rmfamily on input line 1054.
-LaTeX Info: Redefining \sffamily on input line 1054.
-LaTeX Info: Redefining \ttfamily on input line 1054.
-LaTeX Info: Redefining \rmfamily on input line 1060.
-LaTeX Info: Redefining \sffamily on input line 1060.
-LaTeX Info: Redefining \ttfamily on input line 1060.
+LaTeX Info: Redefining \rmfamily on input line 1049.
+LaTeX Info: Redefining \sffamily on input line 1049.
+LaTeX Info: Redefining \ttfamily on input line 1049.
+LaTeX Info: Redefining \rmfamily on input line 1049.
+LaTeX Info: Redefining \sffamily on input line 1049.
+LaTeX Info: Redefining \ttfamily on input line 1049.
+LaTeX Info: Redefining \rmfamily on input line 1049.
+LaTeX Info: Redefining \sffamily on input line 1049.
+LaTeX Info: Redefining \ttfamily on input line 1049.
+LaTeX Info: Redefining \rmfamily on input line 1050.
+LaTeX Info: Redefining \sffamily on input line 1050.
+LaTeX Info: Redefining \ttfamily on input line 1050.
+LaTeX Info: Redefining \rmfamily on input line 1057.
+LaTeX Info: Redefining \sffamily on input line 1057.
+LaTeX Info: Redefining \ttfamily on input line 1057.
+LaTeX Info: Redefining \rmfamily on input line 1063.
+LaTeX Info: Redefining \sffamily on input line 1063.
+LaTeX Info: Redefining \ttfamily on input line 1063.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1060--1061
+Underfull \hbox (badness 10000) in paragraph at lines 1063--1064
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 فرض کریں زمین اگلی نچلی سطح $\OT1/zplm/m
 /n/10 (\OML/zplm/m/it/10 n \OMS/zplm/m/n/10 ^^@ \OT1/ppl/m/n/10 1\OT1/zplm/m/n/
 10 )$ \TU/JameelNooriNastaleeq(2)/b/n/10 میں تحویل کرتی ہے۔ کتنی توانائی کا اخر
 اج ہو گا؟ جواب جاول میں دیں۔خارج نوریہ(یا زیادہ ممکنہ طور پر[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1065.
-LaTeX Info: Redefining \sffamily on input line 1065.
-LaTeX Info: Redefining \ttfamily on input line 1065.
+LaTeX Info: Redefining \rmfamily on input line 1068.
+LaTeX Info: Redefining \sffamily on input line 1068.
+LaTeX Info: Redefining \ttfamily on input line 1068.
 
-Underfull \hbox (badness 5147) in paragraph at lines 1065--1066
+Underfull \hbox (badness 5147) in paragraph at lines 1068--1069
 []\TU/JameelNooriNastaleeq(2)/b/n/10 ہم دیکھ چکے ہیں کہ ہائیڈروجن جو ہر کے ساکن
  احوال کو تین کوانٹائی اعداد $\OML/zplm/m/it/10 n$\TU/JameelNooriNastaleeq(2)/b
 /n/10 ، $\OML/zplm/m/it/10 `$ \TU/JameelNooriNastaleeq(2)/b/n/10 اور $\OML/zplm
@@ -2865,7 +2875,7 @@ elNooriNastaleeq(2)/b/n/10 حال کی توانائی[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1065--1066
+Underfull \hbox (badness 10000) in paragraph at lines 1068--1069
 []\TU/JameelNooriNastaleeq(2)/b/n/10 تعین کرتا ہے (مساوات [][]۴.۷۰[][][])؛ ہم د
 یکھیں گے کہ $\OML/zplm/m/it/10 `$ \TU/JameelNooriNastaleeq(2)/b/n/10 اور $\OML/
 zplm/m/it/10 m$ \TU/JameelNooriNastaleeq(2)/b/n/10 مدارچی زاویائی حرکیہ سے تعلق
@@ -2873,21 +2883,21 @@ zplm/m/it/10 m$ \TU/JameelNooriNastaleeq(2)/b/n/10 مدارچی زاویائی �
  []
 
 [154]
-LaTeX Info: Redefining \rmfamily on input line 1075.
-LaTeX Info: Redefining \sffamily on input line 1075.
-LaTeX Info: Redefining \ttfamily on input line 1075.
+LaTeX Info: Redefining \rmfamily on input line 1078.
+LaTeX Info: Redefining \sffamily on input line 1078.
+LaTeX Info: Redefining \ttfamily on input line 1078.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1074--1076
+Underfull \hbox (badness 10000) in paragraph at lines 1077--1079
 []\TU/JameelNooriNastaleeq(2)/b/n/10 حرکیہ عاملین کے امتیازی قیمتیں حاصل کیے جا
 ئیں گے۔ یہ ترکیب، عاملین کے تعویضی تعلقات پر مبنی ہے۔ اس کے بعد ہم امتیازی تفاع
 لات حاصل کریں گے جو[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1078.
-LaTeX Info: Redefining \sffamily on input line 1078.
-LaTeX Info: Redefining \ttfamily on input line 1078.
+LaTeX Info: Redefining \rmfamily on input line 1081.
+LaTeX Info: Redefining \sffamily on input line 1081.
+LaTeX Info: Redefining \ttfamily on input line 1081.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1078--1078
+Underfull \hbox (badness 10000) in paragraph at lines 1081--1081
 [][][]\TU/JameelNooriNastaleeq(0)/m/n/8 کوانٹائی میکانیات میں تمام عاملین قانون
  جزئیتی تقسیم:$\OT1/zplm/m/n/8 (\OML/zplm/m/it/8 B \OT1/zplm/m/n/8 + \OML/zplm/
 m/it/8 C\OT1/zplm/m/n/8 ) = \OML/zplm/m/it/8 AB \OT1/zplm/m/n/8 + \OML/zplm/m/i
@@ -2896,11 +2906,11 @@ t/8 AC$ \TU/JameelNooriNastaleeq(0)/m/n/8 پر پورا اترتے ہیں (صف�
  []
 
 [155]
-LaTeX Info: Redefining \rmfamily on input line 1086.
-LaTeX Info: Redefining \sffamily on input line 1086.
-LaTeX Info: Redefining \ttfamily on input line 1086.
+LaTeX Info: Redefining \rmfamily on input line 1089.
+LaTeX Info: Redefining \sffamily on input line 1089.
+LaTeX Info: Redefining \ttfamily on input line 1089.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1084--1087
+Underfull \hbox (badness 10000) in paragraph at lines 1087--1090
 []\TU/JameelNooriNastaleeq(2)/b/n/10 باضابطہ تعویضی رشتوں (مساوات [][]۴.۱۰[][][
 ]) سے ہم جانتے ہیں کہ صرف $\OML/zplm/m/it/10 x$ \TU/JameelNooriNastaleeq(2)/b/n
 /10 اور $\OML/zplm/m/it/10 p[]$\TU/JameelNooriNastaleeq(2)/b/n/10 ، $\OML/zplm/
@@ -2911,7 +2921,7 @@ meelNooriNastaleeq(2)/b/n/10 ، $\OML/zplm/m/it/10 z$ \TU/JameelNooriNastaleeq(2
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1089--1092
+Underfull \hbox (badness 10000) in paragraph at lines 1092--1095
 []\TU/JameelNooriNastaleeq(2)/b/n/10 ہم $\OT1/zplm/m/n/10 [\OML/zplm/m/it/10 L[
 ]\OT1/ppl/m/n/10 , \OML/zplm/m/it/10 L[]\OT1/zplm/m/n/10 ]$ \TU/JameelNooriNast
 aleeq(2)/b/n/10 یا $\OT1/zplm/m/n/10 [\OML/zplm/m/it/10 L[]\OT1/ppl/m/n/10 , \O
@@ -2920,53 +2930,53 @@ ML/zplm/m/it/10 L[]\OT1/zplm/m/n/10 ]$ \TU/JameelNooriNastaleeq(2)/b/n/10 بھی
 ہ کی چکری ادل بدل[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1095.
-LaTeX Info: Redefining \sffamily on input line 1095.
-LaTeX Info: Redefining \ttfamily on input line 1095.
-LaTeX Info: Redefining \rmfamily on input line 1097.
-LaTeX Info: Redefining \sffamily on input line 1097.
-LaTeX Info: Redefining \ttfamily on input line 1097.
-LaTeX Info: Redefining \rmfamily on input line 1116.
-LaTeX Info: Redefining \sffamily on input line 1116.
-LaTeX Info: Redefining \ttfamily on input line 1116.
+LaTeX Info: Redefining \rmfamily on input line 1098.
+LaTeX Info: Redefining \sffamily on input line 1098.
+LaTeX Info: Redefining \ttfamily on input line 1098.
+LaTeX Info: Redefining \rmfamily on input line 1100.
+LaTeX Info: Redefining \sffamily on input line 1100.
+LaTeX Info: Redefining \ttfamily on input line 1100.
+LaTeX Info: Redefining \rmfamily on input line 1119.
+LaTeX Info: Redefining \sffamily on input line 1119.
+LaTeX Info: Redefining \ttfamily on input line 1119.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1115--1117
+Underfull \hbox (badness 10000) in paragraph at lines 1118--1120
 []\TU/JameelNooriNastaleeq(2)/b/n/10 (تعویض گر کا سادہ روپ حاصل کرنے کے لیے میں
  نے مساوات[][]۳.۶۴[][] []استعمال کیا؛ یہ بھی یاد رہے کہ ہر عامل اپنے آپ کے ساتھ
  تعویضی ہوگا۔) اس سے[]
  []
 
 [156]
-LaTeX Info: Redefining \rmfamily on input line 1128.
-LaTeX Info: Redefining \sffamily on input line 1128.
-LaTeX Info: Redefining \ttfamily on input line 1128.
+LaTeX Info: Redefining \rmfamily on input line 1131.
+LaTeX Info: Redefining \sffamily on input line 1131.
+LaTeX Info: Redefining \ttfamily on input line 1131.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1127--1129
+Underfull \hbox (badness 10000) in paragraph at lines 1130--1132
 []\TU/JameelNooriNastaleeq(2)/b/n/10 تلاش کرنے کی امید رکھ سکتے ہیں۔ ہم نے حصہ 
 [][]۲.۳.۱[][] []میں ہارمونی مرتعش پر سیڑھی عامل کی ترکیب استعمال کی۔ اس طرح کی 
 ترکیب یہاں بھی استعمال کرتے[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1144.
-LaTeX Info: Redefining \sffamily on input line 1144.
-LaTeX Info: Redefining \ttfamily on input line 1144.
-LaTeX Info: Redefining \rmfamily on input line 1148.
-LaTeX Info: Redefining \sffamily on input line 1148.
-LaTeX Info: Redefining \ttfamily on input line 1148.
-LaTeX Info: Redefining \rmfamily on input line 1153.
-LaTeX Info: Redefining \sffamily on input line 1153.
-LaTeX Info: Redefining \ttfamily on input line 1153.
-LaTeX Info: Redefining \rmfamily on input line 1153.
-LaTeX Info: Redefining \sffamily on input line 1153.
-LaTeX Info: Redefining \ttfamily on input line 1153.
-LaTeX Info: Redefining \rmfamily on input line 1155.
-LaTeX Info: Redefining \sffamily on input line 1155.
-LaTeX Info: Redefining \ttfamily on input line 1155.
-LaTeX Info: Redefining \rmfamily on input line 1161.
-LaTeX Info: Redefining \sffamily on input line 1161.
-LaTeX Info: Redefining \ttfamily on input line 1161.
+LaTeX Info: Redefining \rmfamily on input line 1147.
+LaTeX Info: Redefining \sffamily on input line 1147.
+LaTeX Info: Redefining \ttfamily on input line 1147.
+LaTeX Info: Redefining \rmfamily on input line 1151.
+LaTeX Info: Redefining \sffamily on input line 1151.
+LaTeX Info: Redefining \ttfamily on input line 1151.
+LaTeX Info: Redefining \rmfamily on input line 1156.
+LaTeX Info: Redefining \sffamily on input line 1156.
+LaTeX Info: Redefining \ttfamily on input line 1156.
+LaTeX Info: Redefining \rmfamily on input line 1156.
+LaTeX Info: Redefining \sffamily on input line 1156.
+LaTeX Info: Redefining \ttfamily on input line 1156.
+LaTeX Info: Redefining \rmfamily on input line 1158.
+LaTeX Info: Redefining \sffamily on input line 1158.
+LaTeX Info: Redefining \ttfamily on input line 1158.
+LaTeX Info: Redefining \rmfamily on input line 1164.
+LaTeX Info: Redefining \sffamily on input line 1164.
+LaTeX Info: Redefining \ttfamily on input line 1164.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1155--1162
+Underfull \hbox (badness 10000) in paragraph at lines 1158--1165
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 یوں ہمیں $\OML/zplm/m/it/10 ^^U$ \TU/Jam
 eelNooriNastaleeq(2)/b/n/10 کی کسی ایک قیمت کے لیے، احوال کی ایک سیڑھی ملتی ہے،
  جس کا ہر پایہ قریبی پایہ سے $\OML/zplm/m/it/10 L[]$ \TU/JameelNooriNastaleeq(2
@@ -2975,14 +2985,14 @@ eelNooriNastaleeq(2)/b/n/10 کی کسی ایک قیمت کے لیے، احوال
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1155--1162
+Underfull \hbox (badness 10000) in paragraph at lines 1158--1165
 []\TU/JameelNooriNastaleeq(2)/b/n/10 فاصلہ پر ہوگا (شکل [][]۴.۸[][][])۔ سیڑھی چ
 ڑھنے کی خاطر ہم عامل رفت کا اطلاق کرتے ہیں جبکہ سیڑھی اترنے کی خاطر ہم عامل تقل
 یل لاگو کرتے ہیں۔ تاہم یہ عمل[]
  []
 
 
-Underfull \hbox (badness 3954) in paragraph at lines 1155--1162
+Underfull \hbox (badness 3954) in paragraph at lines 1158--1165
 []\TU/JameelNooriNastaleeq(2)/b/n/10 ہمیشہ کے لیے برقرار نہیں رہ سکتا ہے۔ ہم آخ
 رکار ایک ایسے حال تک پہنچے گے جس کا $\OML/zplm/m/it/10 z$ \TU/JameelNooriNastal
 eeq(2)/b/n/10 جزو \TU/JameelNooriNastaleeq(2)/m/n/9 کُل \TU/JameelNooriNastalee
@@ -2993,26 +3003,26 @@ q(2)/b/n/10 سے زیادہ ہوگا جو ایک ناممکن صورت[][] ہے�
 Missing character: There is no ” ("201D) in font pplr7t!
 Missing character: There is no “ ("201C) in font pplr7t!
 [158]
-LaTeX Info: Redefining \rmfamily on input line 1222.
-LaTeX Info: Redefining \sffamily on input line 1222.
-LaTeX Info: Redefining \ttfamily on input line 1222.
-LaTeX Info: Redefining \rmfamily on input line 1230.
-LaTeX Info: Redefining \sffamily on input line 1230.
-LaTeX Info: Redefining \ttfamily on input line 1230.
-LaTeX Info: Redefining \rmfamily on input line 1230.
-LaTeX Info: Redefining \sffamily on input line 1230.
-LaTeX Info: Redefining \ttfamily on input line 1230.
-LaTeX Info: Redefining \rmfamily on input line 1287.
-LaTeX Info: Redefining \sffamily on input line 1287.
-LaTeX Info: Redefining \ttfamily on input line 1287.
-LaTeX Info: Redefining \rmfamily on input line 1289.
-LaTeX Info: Redefining \sffamily on input line 1289.
-LaTeX Info: Redefining \ttfamily on input line 1289.
-LaTeX Info: Redefining \rmfamily on input line 1289.
-LaTeX Info: Redefining \sffamily on input line 1289.
-LaTeX Info: Redefining \ttfamily on input line 1289.
+LaTeX Info: Redefining \rmfamily on input line 1225.
+LaTeX Info: Redefining \sffamily on input line 1225.
+LaTeX Info: Redefining \ttfamily on input line 1225.
+LaTeX Info: Redefining \rmfamily on input line 1233.
+LaTeX Info: Redefining \sffamily on input line 1233.
+LaTeX Info: Redefining \ttfamily on input line 1233.
+LaTeX Info: Redefining \rmfamily on input line 1233.
+LaTeX Info: Redefining \sffamily on input line 1233.
+LaTeX Info: Redefining \ttfamily on input line 1233.
+LaTeX Info: Redefining \rmfamily on input line 1290.
+LaTeX Info: Redefining \sffamily on input line 1290.
+LaTeX Info: Redefining \ttfamily on input line 1290.
+LaTeX Info: Redefining \rmfamily on input line 1292.
+LaTeX Info: Redefining \sffamily on input line 1292.
+LaTeX Info: Redefining \ttfamily on input line 1292.
+LaTeX Info: Redefining \rmfamily on input line 1292.
+LaTeX Info: Redefining \sffamily on input line 1292.
+LaTeX Info: Redefining \ttfamily on input line 1292.
 
-Underfull \hbox (badness 1975) in paragraph at lines 1287--1290
+Underfull \hbox (badness 1975) in paragraph at lines 1290--1293
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 بعض اوقات اس نتیجہ کو شکل [][]۴.۹[][] []
 کی طرز پر ظاہر کیا جاتا ہے ( جو $\OML/zplm/m/it/10 ` \OT1/zplm/m/n/10 = \OT1/pp
 l/m/n/10 2$ \TU/JameelNooriNastaleeq(2)/b/n/10 کے لیے دکھایا گیا ہے)۔ یہاں تیر 
@@ -3020,7 +3030,7 @@ l/m/n/10 2$ \TU/JameelNooriNastaleeq(2)/b/n/10 کے لیے دکھایا گیا �
  []
 
 
-Underfull \hbox (badness 1122) in paragraph at lines 1287--1290
+Underfull \hbox (badness 1122) in paragraph at lines 1290--1293
 []\TU/JameelNooriNastaleeq(2)/b/n/10 ہیں؛ ان تمام کی لمبائیاں $\U/msb/m/n/10 }$
  \TU/JameelNooriNastaleeq(2)/b/n/10 کی اکائیوں میں $[]$ ہوگی جو (یہاں $[] \OT1/
 zplm/m/n/10 = \OT1/ppl/m/n/10 2.45$ \TU/JameelNooriNastaleeq(2)/b/n/10 ہے) جبکہ
@@ -3029,7 +3039,7 @@ m/m/it/10 m$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی اجازتی قیمتیں[]
  []
 
 
-Underfull \hbox (badness 1067) in paragraph at lines 1287--1290
+Underfull \hbox (badness 1067) in paragraph at lines 1290--1293
 []\TU/JameelNooriNastaleeq(2)/b/n/10 کی”حقیر“ صورت میں، عموماً $[] \OML/zplm/m/
 it/10 > `$ \TU/JameelNooriNastaleeq(2)/b/n/10 ہوگا۔ ) آپ دیکھ سکتے ہیں کہ آپ زا
 ویائی حرکیہ کو سیدھا $\OML/zplm/m/it/10 z$ \TU/JameelNooriNastaleeq(2)/b/n/10 ر
@@ -3037,7 +3047,7 @@ it/10 > `$ \TU/JameelNooriNastaleeq(2)/b/n/10 ہوگا۔ ) آپ دیکھ سکت�
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1287--1290
+Underfull \hbox (badness 10000) in paragraph at lines 1290--1293
 []\TU/JameelNooriNastaleeq(2)/b/n/10 میں یہ ایک نامعقول بات نظر آتی ہے۔ ”کیا می
 ں $\OML/zplm/m/it/10 z$ \TU/JameelNooriNastaleeq(2)/b/n/10 محدد کو زاویائی حرکی
 ہ سمتیہ کے رخ منتخب نہیں کر سکتا ہوں ؟“اب ایسا کرنے کی خاطر آپ کو تینوں اجزاء[]
@@ -3045,21 +3055,21 @@ Underfull \hbox (badness 10000) in paragraph at lines 1287--1290
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1287--1290
+Underfull \hbox (badness 10000) in paragraph at lines 1290--1293
 []\TU/JameelNooriNastaleeq(2)/b/n/10 بیک وقت معلوم ہونے چاہیے ہیں جبکہ اصول عدم
  یقینیت (مساوات [][]۴.۱۰۰[][][]) کہتی ہے کہ یہ ناممکن ہے۔ چلو مان لیا لیکن کیا 
 یہ بھی ممکن نہیں ہے کہ میں اتفاقاً[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1287--1290
+Underfull \hbox (badness 10000) in paragraph at lines 1290--1293
 []$\OML/zplm/m/it/10 z$ \TU/JameelNooriNastaleeq(2)/b/n/10 محدد کو $[]$ کے رخ م
 نتخب کر لوں؟ بالکل نہیں! آپ بنیادی نکتہ نہیں سمجھ پائے ہیں۔ ایسا نہیں ہے کے محض
  آپ $[]$ کے تینوں اجزاء نہیں جانتے ہیں بلکہ[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1287--1290
+Underfull \hbox (badness 10000) in paragraph at lines 1290--1293
 []\TU/JameelNooriNastaleeq(2)/b/n/10 ایک ذرے کا مشخَّص زاویائی حرکیہ سمتیہ ہو ہ
 ی نہیں سکتا؛ جیسا کہ اس کا مقام اور حرکیہ بیک وقت مشخَّص نہیں ہو سکتے ہیں۔ اگر 
 $\OML/zplm/m/it/10 L[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی قیمت ہمیں ٹھیک ٹھ
@@ -3067,7 +3077,7 @@ $\OML/zplm/m/it/10 L[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی قیمت ہمی�
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1287--1290
+Underfull \hbox (badness 10000) in paragraph at lines 1290--1293
 []\TU/JameelNooriNastaleeq(2)/b/n/10 معلوم ہو تب $\OML/zplm/m/it/10 L[]$ \TU/Ja
 meelNooriNastaleeq(2)/b/n/10 اور $\OML/zplm/m/it/10 L[]$ \TU/JameelNooriNastale
 eq(2)/b/n/10 ہم نہیں جان سکتے ہیں شکل [][]۴.۹[][] []میں سمتیات گمراہ کن ہیں؛ بہ
@@ -3075,27 +3085,27 @@ eq(2)/b/n/10 ہم نہیں جان سکتے ہیں شکل [][]۴.۹[][] []میں 
  []
 
 [159]
-LaTeX Info: Redefining \rmfamily on input line 1291.
-LaTeX Info: Redefining \sffamily on input line 1291.
-LaTeX Info: Redefining \ttfamily on input line 1291.
-LaTeX Info: Redefining \rmfamily on input line 1293.
-LaTeX Info: Redefining \sffamily on input line 1293.
-LaTeX Info: Redefining \ttfamily on input line 1293.
-LaTeX Info: Redefining \rmfamily on input line 1293.
-LaTeX Info: Redefining \sffamily on input line 1293.
-LaTeX Info: Redefining \ttfamily on input line 1293.
-LaTeX Info: Redefining \rmfamily on input line 1293.
-LaTeX Info: Redefining \sffamily on input line 1293.
-LaTeX Info: Redefining \ttfamily on input line 1293.
+LaTeX Info: Redefining \rmfamily on input line 1294.
+LaTeX Info: Redefining \sffamily on input line 1294.
+LaTeX Info: Redefining \ttfamily on input line 1294.
+LaTeX Info: Redefining \rmfamily on input line 1296.
+LaTeX Info: Redefining \sffamily on input line 1296.
+LaTeX Info: Redefining \ttfamily on input line 1296.
+LaTeX Info: Redefining \rmfamily on input line 1296.
+LaTeX Info: Redefining \sffamily on input line 1296.
+LaTeX Info: Redefining \ttfamily on input line 1296.
+LaTeX Info: Redefining \rmfamily on input line 1296.
+LaTeX Info: Redefining \sffamily on input line 1296.
+LaTeX Info: Redefining \ttfamily on input line 1296.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1291--1294
+Underfull \hbox (badness 10000) in paragraph at lines 1294--1297
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 میں امید کرتا ہوں کہ میں آپ کو متاثر کرن
 ے میں کامیاب ہوا ہوں گا۔ زاویائی حرکیہ کے بنیادی تعویضی رشتوں (مساوات [][]۴.۹۹[
 ][][]) سے آغاز کرتے ہوئے ہم[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1291--1294
+Underfull \hbox (badness 10000) in paragraph at lines 1294--1297
 []\TU/JameelNooriNastaleeq(2)/b/n/10 نے، صرف الجبرائی تراکیب استعمال کرکے، امتی
 ازی تفاعلات دیکھے بغیر، $\OML/zplm/m/it/10 L[]$ \TU/JameelNooriNastaleeq(2)/b/n
 /10 اور $\OML/zplm/m/it/10 L[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی امتیازی ق
@@ -3103,7 +3113,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 1291--1294
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1291--1294
+Underfull \hbox (badness 10000) in paragraph at lines 1294--1297
 []\TU/JameelNooriNastaleeq(2)/b/n/10 ہیں جنہیں ایک دوسری راہ پر چلتے ہوئے ہم نے
  حصہ [][]۴.۱.۲[][] []میں حاصل کیا ( یہی وجہ ہے کہ میں نے حرف $\OML/zplm/m/it/10
  `$ \TU/JameelNooriNastaleeq(2)/b/n/10 اور $\OML/zplm/m/it/10 m$ \TU/JameelNoor
@@ -3111,18 +3121,18 @@ iNastaleeq(2)/b/n/10 استعمال کیے)۔ اب میں آپ کو بتا سک�
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1291--1294
+Underfull \hbox (badness 10000) in paragraph at lines 1294--1297
 []\TU/JameelNooriNastaleeq(2)/b/n/10 ہوں کہ کروی ہارمونیات کیوں متعامد ہیں۔ یہ 
 الگ تھلگ امتیازی قیمتوں کے ہرمشی عاملین ( $\OML/zplm/m/it/10 L[]$ \TU/JameelNoo
 riNastaleeq(2)/b/n/10 اور $\OML/zplm/m/it/10 L[]$\TU/JameelNooriNastaleeq(2)/b/
 n/10 ) کے امتیازی تفاعلات ہیں (حصہ [][]۳.۳.۱[][] []میں[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1300.
-LaTeX Info: Redefining \sffamily on input line 1300.
-LaTeX Info: Redefining \ttfamily on input line 1300.
+LaTeX Info: Redefining \rmfamily on input line 1303.
+LaTeX Info: Redefining \sffamily on input line 1303.
+LaTeX Info: Redefining \ttfamily on input line 1303.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1299--1301
+Underfull \hbox (badness 10000) in paragraph at lines 1302--1304
 []\TU/JameelNooriNastaleeq(2)/b/n/10 جہاں $\OML/zplm/m/it/10 A[]$ \TU/JameelNoo
 riNastaleeq(2)/b/n/10 کوئی مستقل ہے۔ \TU/JameelNooriNastaleeq(2)/m/n/9 سوال: \T
 U/JameelNooriNastaleeq(2)/b/n/10 امتیازی تفاعلات کی اکائی سازی کرنے کی خاطر $\O
@@ -3133,53 +3143,53 @@ oriNastaleeq(2)/m/n/9 اشارہ: \TU/JameelNooriNastaleeq(2)/b/n/10 پہلے د
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1299--1301
+Underfull \hbox (badness 10000) in paragraph at lines 1302--1304
 []\TU/JameelNooriNastaleeq(2)/b/n/10 کے ہرمشی جوڑی دار ہیں ( چونکہ $\OML/zplm/m
 /it/10 L[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 اور $\OML/zplm/m/it/10 L[]$ \TU/
 JameelNooriNastaleeq(2)/b/n/10 قابل مشاہدہ ہیں، آپ فرض کر سکتے ہیں یہ ہرمشی ہوں
  گے لیکن آپ چاہیں تو اس کی ثابت کر سکتے ہیں)؛ اور[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1309.
-LaTeX Info: Redefining \sffamily on input line 1309.
-LaTeX Info: Redefining \ttfamily on input line 1309.
+LaTeX Info: Redefining \rmfamily on input line 1312.
+LaTeX Info: Redefining \sffamily on input line 1312.
+LaTeX Info: Redefining \ttfamily on input line 1312.
 [160]
-LaTeX Info: Redefining \rmfamily on input line 1317.
-LaTeX Info: Redefining \sffamily on input line 1317.
-LaTeX Info: Redefining \ttfamily on input line 1317.
+LaTeX Info: Redefining \rmfamily on input line 1320.
+LaTeX Info: Redefining \sffamily on input line 1320.
+LaTeX Info: Redefining \ttfamily on input line 1320.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1327--1328
+Underfull \hbox (badness 10000) in paragraph at lines 1330--1331
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 دکھائیں کہ مخفیہ $\OML/zplm/m/it/10 V\OT
 1/zplm/m/n/10 (\OML/cmm/b/it/10 r\OT1/zplm/m/n/10 )$ \TU/JameelNooriNastaleeq(2
 )/b/n/10 میں ایک ذرے کی مدارچی زاویائی حرکیہ $[]$ کی توقعاتی قیمت کی شرح تبدیلی
  اس کے قوت مروڑ کی توقعاتی قیمت کے برابر[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1339.
-LaTeX Info: Redefining \sffamily on input line 1339.
-LaTeX Info: Redefining \ttfamily on input line 1339.
-LaTeX Info: Redefining \rmfamily on input line 1356.
-LaTeX Info: Redefining \sffamily on input line 1356.
-LaTeX Info: Redefining \ttfamily on input line 1356.
+LaTeX Info: Redefining \rmfamily on input line 1342.
+LaTeX Info: Redefining \sffamily on input line 1342.
+LaTeX Info: Redefining \ttfamily on input line 1342.
+LaTeX Info: Redefining \rmfamily on input line 1359.
+LaTeX Info: Redefining \sffamily on input line 1359.
+LaTeX Info: Redefining \ttfamily on input line 1359.
 [161]
-LaTeX Info: Redefining \rmfamily on input line 1386.
-LaTeX Info: Redefining \sffamily on input line 1386.
-LaTeX Info: Redefining \ttfamily on input line 1386.
-LaTeX Info: Redefining \rmfamily on input line 1390.
-LaTeX Info: Redefining \sffamily on input line 1390.
-LaTeX Info: Redefining \ttfamily on input line 1390.
+LaTeX Info: Redefining \rmfamily on input line 1389.
+LaTeX Info: Redefining \sffamily on input line 1389.
+LaTeX Info: Redefining \ttfamily on input line 1389.
+LaTeX Info: Redefining \rmfamily on input line 1393.
+LaTeX Info: Redefining \sffamily on input line 1393.
+LaTeX Info: Redefining \ttfamily on input line 1393.
  [162]
-LaTeX Info: Redefining \rmfamily on input line 1399.
-LaTeX Info: Redefining \sffamily on input line 1399.
-LaTeX Info: Redefining \ttfamily on input line 1399.
-LaTeX Info: Redefining \rmfamily on input line 1403.
-LaTeX Info: Redefining \sffamily on input line 1403.
-LaTeX Info: Redefining \ttfamily on input line 1403.
-LaTeX Info: Redefining \rmfamily on input line 1403.
-LaTeX Info: Redefining \sffamily on input line 1403.
-LaTeX Info: Redefining \ttfamily on input line 1403.
+LaTeX Info: Redefining \rmfamily on input line 1402.
+LaTeX Info: Redefining \sffamily on input line 1402.
+LaTeX Info: Redefining \ttfamily on input line 1402.
+LaTeX Info: Redefining \rmfamily on input line 1406.
+LaTeX Info: Redefining \sffamily on input line 1406.
+LaTeX Info: Redefining \ttfamily on input line 1406.
+LaTeX Info: Redefining \rmfamily on input line 1406.
+LaTeX Info: Redefining \sffamily on input line 1406.
+LaTeX Info: Redefining \ttfamily on input line 1406.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1402--1404
+Underfull \hbox (badness 10000) in paragraph at lines 1405--1407
 []\TU/JameelNooriNastaleeq(2)/b/n/10 جو اثّمتی مساوات (مساوات [][]۴.۲۱[][][]) ک
 ا معادل ہے۔ ہم ان مساوات کا نظام حل کر چکے ہیں۔ ان کا اکائی شدہ نتیجہ کروی ہارم
 ونیات $\OML/zplm/m/it/10 Y[]\OT1/zplm/m/n/10 (\OML/zplm/m/it/10 ^^R\OT1/ppl/m/n
@@ -3188,134 +3198,134 @@ Underfull \hbox (badness 10000) in paragraph at lines 1402--1404
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1402--1404
+Underfull \hbox (badness 10000) in paragraph at lines 1405--1407
 []\TU/JameelNooriNastaleeq(2)/b/n/10 اس سے ہم یہ نتیجہ اخذ کرتے ہیں کے $\OML/zp
 lm/m/it/10 L[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 اور $\OML/zplm/m/it/10 L[]$ 
 \TU/JameelNooriNastaleeq(2)/b/n/10 کے امتیازی تفاعلات کروی ہارمونیات ہونگے. حصہ
  [][]۴.۱[][] []میں علیحدگی متغیرات کی ترکیب سے مساوات[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1407.
-LaTeX Info: Redefining \sffamily on input line 1407.
-LaTeX Info: Redefining \ttfamily on input line 1407.
-LaTeX Info: Redefining \rmfamily on input line 1407.
-LaTeX Info: Redefining \sffamily on input line 1407.
-LaTeX Info: Redefining \ttfamily on input line 1407.
-LaTeX Info: Redefining \rmfamily on input line 1411.
-LaTeX Info: Redefining \sffamily on input line 1411.
-LaTeX Info: Redefining \ttfamily on input line 1411.
-LaTeX Info: Redefining \rmfamily on input line 1411.
-LaTeX Info: Redefining \sffamily on input line 1411.
-LaTeX Info: Redefining \ttfamily on input line 1411.
+LaTeX Info: Redefining \rmfamily on input line 1410.
+LaTeX Info: Redefining \sffamily on input line 1410.
+LaTeX Info: Redefining \ttfamily on input line 1410.
+LaTeX Info: Redefining \rmfamily on input line 1410.
+LaTeX Info: Redefining \sffamily on input line 1410.
+LaTeX Info: Redefining \ttfamily on input line 1410.
+LaTeX Info: Redefining \rmfamily on input line 1414.
+LaTeX Info: Redefining \sffamily on input line 1414.
+LaTeX Info: Redefining \ttfamily on input line 1414.
+LaTeX Info: Redefining \rmfamily on input line 1414.
+LaTeX Info: Redefining \sffamily on input line 1414.
+LaTeX Info: Redefining \ttfamily on input line 1414.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1410--1412
+Underfull \hbox (badness 10000) in paragraph at lines 1413--1415
 []\TU/JameelNooriNastaleeq(2)/b/n/10 یہاں ایک دلچسپ صورتحال پیدا ہوتا ہے۔ علیحد
 گی متغیرات کی ترکیب سے امتیازی تفاعلات کی صرف عدد صحیح $\OML/zplm/m/it/10 `$ \T
 U/JameelNooriNastaleeq(2)/b/n/10 قیمتیں (مساوات [][]۴.۲۹[][][]) حاصل ہوئیں جبکہ
 []
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1416.
-LaTeX Info: Redefining \sffamily on input line 1416.
-LaTeX Info: Redefining \ttfamily on input line 1416.
-LaTeX Info: Redefining \rmfamily on input line 1416.
-LaTeX Info: Redefining \sffamily on input line 1416.
-LaTeX Info: Redefining \ttfamily on input line 1416.
-LaTeX Info: Redefining \rmfamily on input line 1418.
-LaTeX Info: Redefining \sffamily on input line 1418.
-LaTeX Info: Redefining \ttfamily on input line 1418.
-LaTeX Info: Redefining \rmfamily on input line 1418.
-LaTeX Info: Redefining \sffamily on input line 1418.
-LaTeX Info: Redefining \ttfamily on input line 1418.
-LaTeX Info: Redefining \rmfamily on input line 1418.
-LaTeX Info: Redefining \sffamily on input line 1418.
-LaTeX Info: Redefining \ttfamily on input line 1418.
-LaTeX Info: Redefining \rmfamily on input line 1418.
-LaTeX Info: Redefining \sffamily on input line 1418.
-LaTeX Info: Redefining \ttfamily on input line 1418.
-LaTeX Info: Redefining \rmfamily on input line 1426.
-LaTeX Info: Redefining \sffamily on input line 1426.
-LaTeX Info: Redefining \ttfamily on input line 1426.
-LaTeX Info: Redefining \rmfamily on input line 1428.
-LaTeX Info: Redefining \sffamily on input line 1428.
-LaTeX Info: Redefining \ttfamily on input line 1428.
-LaTeX Info: Redefining \rmfamily on input line 1432.
-LaTeX Info: Redefining \sffamily on input line 1432.
-LaTeX Info: Redefining \ttfamily on input line 1432.
-LaTeX Info: Redefining \rmfamily on input line 1436.
-LaTeX Info: Redefining \sffamily on input line 1436.
-LaTeX Info: Redefining \ttfamily on input line 1436.
+LaTeX Info: Redefining \rmfamily on input line 1419.
+LaTeX Info: Redefining \sffamily on input line 1419.
+LaTeX Info: Redefining \ttfamily on input line 1419.
+LaTeX Info: Redefining \rmfamily on input line 1419.
+LaTeX Info: Redefining \sffamily on input line 1419.
+LaTeX Info: Redefining \ttfamily on input line 1419.
+LaTeX Info: Redefining \rmfamily on input line 1421.
+LaTeX Info: Redefining \sffamily on input line 1421.
+LaTeX Info: Redefining \ttfamily on input line 1421.
+LaTeX Info: Redefining \rmfamily on input line 1421.
+LaTeX Info: Redefining \sffamily on input line 1421.
+LaTeX Info: Redefining \ttfamily on input line 1421.
+LaTeX Info: Redefining \rmfamily on input line 1421.
+LaTeX Info: Redefining \sffamily on input line 1421.
+LaTeX Info: Redefining \ttfamily on input line 1421.
+LaTeX Info: Redefining \rmfamily on input line 1421.
+LaTeX Info: Redefining \sffamily on input line 1421.
+LaTeX Info: Redefining \ttfamily on input line 1421.
+LaTeX Info: Redefining \rmfamily on input line 1429.
+LaTeX Info: Redefining \sffamily on input line 1429.
+LaTeX Info: Redefining \ttfamily on input line 1429.
+LaTeX Info: Redefining \rmfamily on input line 1431.
+LaTeX Info: Redefining \sffamily on input line 1431.
+LaTeX Info: Redefining \ttfamily on input line 1431.
+LaTeX Info: Redefining \rmfamily on input line 1435.
+LaTeX Info: Redefining \sffamily on input line 1435.
+LaTeX Info: Redefining \ttfamily on input line 1435.
+LaTeX Info: Redefining \rmfamily on input line 1439.
+LaTeX Info: Redefining \sffamily on input line 1439.
+LaTeX Info: Redefining \ttfamily on input line 1439.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1437--1440
+Underfull \hbox (badness 10000) in paragraph at lines 1440--1443
 [] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۴.۲۴:  بغیر کمیت کا ایک ڈنڈا جس کی 
 لمبائی $\OML/zplm/m/it/10 a$ \TU/JameelNooriNastaleeq(2)/b/n/10 ہے،کے دونوں سرو
 ں پر کمیت $\OML/zplm/m/it/10 m$ \TU/JameelNooriNastaleeq(2)/b/n/10 کے ذرات باند
 ھے ہوئے ہیں۔ یہ نظام اپنے وسط کے گرد آزادی[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1442.
-LaTeX Info: Redefining \sffamily on input line 1442.
-LaTeX Info: Redefining \ttfamily on input line 1442.
+LaTeX Info: Redefining \rmfamily on input line 1445.
+LaTeX Info: Redefining \sffamily on input line 1445.
+LaTeX Info: Redefining \ttfamily on input line 1445.
 [163]
-LaTeX Info: Redefining \rmfamily on input line 1455.
-LaTeX Info: Redefining \sffamily on input line 1455.
-LaTeX Info: Redefining \ttfamily on input line 1455.
-LaTeX Info: Redefining \rmfamily on input line 1455.
-LaTeX Info: Redefining \sffamily on input line 1455.
-LaTeX Info: Redefining \ttfamily on input line 1455.
-LaTeX Info: Redefining \rmfamily on input line 1456.
-LaTeX Info: Redefining \sffamily on input line 1456.
-LaTeX Info: Redefining \ttfamily on input line 1456.
-LaTeX Info: Redefining \rmfamily on input line 1456.
-LaTeX Info: Redefining \sffamily on input line 1456.
-LaTeX Info: Redefining \ttfamily on input line 1456.
-LaTeX Info: Redefining \rmfamily on input line 1456.
-LaTeX Info: Redefining \sffamily on input line 1456.
-LaTeX Info: Redefining \ttfamily on input line 1456.
+LaTeX Info: Redefining \rmfamily on input line 1458.
+LaTeX Info: Redefining \sffamily on input line 1458.
+LaTeX Info: Redefining \ttfamily on input line 1458.
+LaTeX Info: Redefining \rmfamily on input line 1458.
+LaTeX Info: Redefining \sffamily on input line 1458.
+LaTeX Info: Redefining \ttfamily on input line 1458.
+LaTeX Info: Redefining \rmfamily on input line 1459.
+LaTeX Info: Redefining \sffamily on input line 1459.
+LaTeX Info: Redefining \ttfamily on input line 1459.
+LaTeX Info: Redefining \rmfamily on input line 1459.
+LaTeX Info: Redefining \sffamily on input line 1459.
+LaTeX Info: Redefining \ttfamily on input line 1459.
+LaTeX Info: Redefining \rmfamily on input line 1459.
+LaTeX Info: Redefining \sffamily on input line 1459.
+LaTeX Info: Redefining \ttfamily on input line 1459.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1455--1457
+Underfull \hbox (badness 10000) in paragraph at lines 1458--1460
 []\TU/JameelNooriNastaleeq(2)/b/n/10 کلاسیکی میکانیات میں استوار جسم کے زاویائی
  حرکیہ کے دو اقسام پائے جاتے ہیں: پہلی قسم، کمیت کے مرکز کی حرکت کے ساتھ وابستہ
  ہے جسے \TU/AASameerSagarNastaleeqBold(0)/m/n/10 مداری[][][][][]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1455--1457
+Underfull \hbox (badness 10000) in paragraph at lines 1458--1460
 []\TU/JameelNooriNastaleeq(2)/b/n/10 کے گرد سالانہ مدار کی وجہ سے زمین کا مدارچ
 ی زاویائی حرکیہ ہوگا، جبکہ شمال و جنوب محور کے گرد، روزانہ چکر کی وجہ سے اس کا 
 چکری زاویائی حرکیہ ہوگا۔ کلاسیکی[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1455--1457
+Underfull \hbox (badness 10000) in paragraph at lines 1458--1460
 []\TU/JameelNooriNastaleeq(2)/b/n/10 نقطہ نظر کے لحاظ سے یہ فرق محض ہماری آسانی
  کے لیے ہے، چونکہ حقیقتاً، ہر پتھر ہر پہاڑ، ہر سمندر، وغیرہ، جن پر زمین مشتمل ہ
 ے، کا زمین کے محور کے گرد[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1455--1457
+Underfull \hbox (badness 10000) in paragraph at lines 1458--1460
 []\TU/JameelNooriNastaleeq(2)/b/n/10 انفرادی ”مداری“ زاویائی حرکیہ کا مجموعہ $[
 ]$ کے برابر ہوگا۔ کوانٹائی میکانیات میں اس کا معادل پایا جاتا ہے، تاہم یہاں ایک
  حتمی طور پر بنیادی فرق پایا جاتا ہے۔[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1455--1457
+Underfull \hbox (badness 10000) in paragraph at lines 1458--1460
 []\TU/JameelNooriNastaleeq(2)/b/n/10 مرکزہ کے گرد (ہائیڈروجن کی صورت میں ) الیک
 ٹران کے طواف کی وجہ سے مدارچی زاویائی حرکیہ (جسے کروی ہارمونیات بیان کرتے ہیں) 
 کے ساتھ ساتھ،[]
  []
 
 
-Underfull \hbox (badness 1540) in paragraph at lines 1455--1457
+Underfull \hbox (badness 1540) in paragraph at lines 1458--1460
 []\TU/JameelNooriNastaleeq(2)/b/n/10 الیکٹران زاویائی حرکیہ کی ایک دوسری روپ بھ
 ی رکھتا ہے، جس کا فضا میں حرکت کے ساتھ کوئی تعلق نہیں پایا جاتا ہے (اور یوں اس 
 کو مقام کے متغیرات $\OML/zplm/m/it/10 r$ $^^R$[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1455--1457
+Underfull \hbox (badness 10000) in paragraph at lines 1458--1460
 []\TU/JameelNooriNastaleeq(2)/b/n/10 اور $\OML/zplm/m/it/10 ^^^$ \TU/JameelNoor
 iNastaleeq(2)/b/n/10 سے بیان نہیں کیا جا سکتا ہے) تاہم یہ کلاسیکی چکر کی مانند 
 ہے (لہٰذا اسے ہم اسی لفظ سے پکارتے ہیں)۔ یہ مماثلت یہی پر ختم ہو جاتی ہے: الیکٹ
@@ -3323,14 +3333,14 @@ iNastaleeq(2)/b/n/10 سے بیان نہیں کیا جا سکتا ہے) تاہم 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1455--1457
+Underfull \hbox (badness 10000) in paragraph at lines 1458--1460
 []\TU/JameelNooriNastaleeq(2)/b/n/10 تک ہم جانتے ہیں) ایک بے ساخت (یعنی بغیر ٹک
 ڑوں کے) نقطی ذرہ ہے، لہٰذا اس کی چکری زاویائی حرکیہ کو الیکٹران کے ٹکڑوں کے مدا
 رچی زاویائی حرکیہ میں[]
  []
 
 
-Underfull \hbox (badness 7851) in paragraph at lines 1455--1457
+Underfull \hbox (badness 7851) in paragraph at lines 1458--1460
 []\TU/JameelNooriNastaleeq(2)/b/n/10 تقسیم نہیں کیا جا سکتا ہے ( سوال [][]۴.۲۵[
 ][] []دیکھیں)۔ یہاں اتنا کہنا کافی ہوگا کہ بنیادی ذرات \TU/AASameerSagarNastale
 eqBold(0)/m/n/10 غیر خلقی[][][][] \TU/JameelNooriNastaleeq(2)/b/n/10 زاویائی حر
@@ -3338,14 +3348,14 @@ eqBold(0)/m/n/10 غیر خلقی[][][][] \TU/JameelNooriNastaleeq(2)/b/n/10 زا
 /JameelNooriNastaleeq(2)/b/n/10 زاویائی حرکیہ[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1458.
-LaTeX Info: Redefining \sffamily on input line 1458.
-LaTeX Info: Redefining \ttfamily on input line 1458.
-LaTeX Info: Redefining \rmfamily on input line 1458.
-LaTeX Info: Redefining \sffamily on input line 1458.
-LaTeX Info: Redefining \ttfamily on input line 1458.
+LaTeX Info: Redefining \rmfamily on input line 1461.
+LaTeX Info: Redefining \sffamily on input line 1461.
+LaTeX Info: Redefining \ttfamily on input line 1461.
+LaTeX Info: Redefining \rmfamily on input line 1461.
+LaTeX Info: Redefining \sffamily on input line 1461.
+LaTeX Info: Redefining \ttfamily on input line 1461.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1458--1458
+Underfull \hbox (badness 10000) in paragraph at lines 1461--1461
 [][][]\TU/JameelNooriNastaleeq(0)/m/n/8 ہم انہیں نظریہ چکر کے \TU/JameelNooriNa
 staleeq(2)/m/n/9 اصول موضوعہ \TU/JameelNooriNastaleeq(0)/m/n/8 لیتے ہیں؛ مداری 
 زاویائی حرکیہ کے مماثل کلیات (مساوات [][]۴.۹۹[][][]) کو عاملین کے معلوم روپ (مس
@@ -3353,17 +3363,17 @@ staleeq(2)/m/n/9 اصول موضوعہ \TU/JameelNooriNastaleeq(0)/m/n/8 لیت�
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1458--1458
+Underfull \hbox (badness 10000) in paragraph at lines 1461--1461
 []\TU/JameelNooriNastaleeq(0)/m/n/8 میں ان دونوں کو تین ابعاد میں گھماو کے عدم 
 تغیریت سے حاصل کیا جا سکتا ہے۔ یقیناً، یہ تین بنیادی تعویضی رشتے ہر قسم کے زاوی
 ائی حرکیہ کے لیے درست ہوں گے، چاہے وہ چکری، مداری، یا مرکب[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1462.
-LaTeX Info: Redefining \sffamily on input line 1462.
-LaTeX Info: Redefining \ttfamily on input line 1462.
+LaTeX Info: Redefining \rmfamily on input line 1465.
+LaTeX Info: Redefining \sffamily on input line 1465.
+LaTeX Info: Redefining \ttfamily on input line 1465.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1462--1462
+Underfull \hbox (badness 10000) in paragraph at lines 1465--1465
 []\TU/JameelNooriNastaleeq(0)/m/n/8 و سباق کے نقطہ نظر سے وہاں تفاعلی روپ زیادہ
  بہتر تھی۔ ) مجھے حروف کی کمی کا سامنا ہے لہٰذا میں $\OML/zplm/m/it/8 S[]$ \TU/
 JameelNooriNastaleeq(0)/m/n/8 کے امتیازی قیمت کے لیے $\OML/zplm/m/it/8 m$ \TU/J
@@ -3372,11 +3382,11 @@ $ \TU/JameelNooriNastaleeq(0)/m/n/8 کے لیے بھی کیا (بعض[]
  []
 
 [164]
-LaTeX Info: Redefining \rmfamily on input line 1475.
-LaTeX Info: Redefining \sffamily on input line 1475.
-LaTeX Info: Redefining \ttfamily on input line 1475.
+LaTeX Info: Redefining \rmfamily on input line 1478.
+LaTeX Info: Redefining \sffamily on input line 1478.
+LaTeX Info: Redefining \ttfamily on input line 1478.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1475--1475
+Underfull \hbox (badness 10000) in paragraph at lines 1478--1478
 [][][]\TU/JameelNooriNastaleeq(0)/m/n/8 یقیناً، ریاضیات کے نقطہ نظر سے $\OT1/pp
 l/m/n/8 1\OT1/zplm/m/n/8 /\OT1/ppl/m/n/8 2$ \TU/JameelNooriNastaleeq(0)/m/n/8 چ
 کر، غیر حقیر سادہ ترین ممکنہ کوانٹائی نظام ہو سکتا ہے، چونکہ یہ صرف دو اساس احو
@@ -3384,7 +3394,7 @@ l/m/n/8 1\OT1/zplm/m/n/8 /\OT1/ppl/m/n/8 2$ \TU/JameelNooriNastaleeq(0)/m/n/8 چ
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1475--1475
+Underfull \hbox (badness 10000) in paragraph at lines 1478--1478
 []\TU/JameelNooriNastaleeq(0)/m/n/8 ہلبرٹ فضا کے بجائے، ہم سادہ دو بُعدی سمتیہ 
 فضا میں کام کرتے ہیں؛ غیر مانوس تفرقی مساوات اور ترنگ تفاعلات کے بجائے، ہمارا و
 اسطہ $\OT1/ppl/m/n/8 2 \OMS/zplm/m/n/8 ^^B \OT1/ppl/m/n/8 2$ \TU/JameelNooriNas
@@ -3393,7 +3403,7 @@ taleeq(0)/m/n/8 قالب اور $\OT1/ppl/m/n/8 2$ \TU/JameelNooriNastaleeq(0)/m
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1475--1476
+Underfull \hbox (badness 10000) in paragraph at lines 1478--1479
 []\TU/JameelNooriNastaleeq(2)/b/n/10 الیکٹران کا چکر $\OT1/ppl/m/n/10 1\OT1/zpl
 m/m/n/10 /\OT1/ppl/m/n/10 2$\TU/JameelNooriNastaleeq(2)/b/n/10 ؛ پروٹان کا چکر 
 $\OT1/ppl/m/n/10 1$\TU/JameelNooriNastaleeq(2)/b/n/10 ؛ ڈیلٹا کا چکر $\OT1/ppl/
@@ -3403,18 +3413,18 @@ m/n/10 3\OT1/zplm/m/n/10 /\OT1/ppl/m/n/10 2$\TU/JameelNooriNastaleeq(2)/b/n/10
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1475--1476
+Underfull \hbox (badness 10000) in paragraph at lines 1478--1479
 []\TU/JameelNooriNastaleeq(2)/b/n/10 کا) مدارچی زاویائی حرکیہ کوانٹائی عدد $\OM
 L/zplm/m/it/10 `$ \TU/JameelNooriNastaleeq(2)/b/n/10 کوئی بھی عدد صحیح قیمت کا 
 حامل ہو سکتا ہے، جو نظام چھیڑنے سے تبدیل ہو کر کسی ایک عدد صحیح سے کوئی دوسرا ع
 دد صحیح[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1482.
-LaTeX Info: Redefining \sffamily on input line 1482.
-LaTeX Info: Redefining \ttfamily on input line 1482.
+LaTeX Info: Redefining \rmfamily on input line 1485.
+LaTeX Info: Redefining \sffamily on input line 1485.
+LaTeX Info: Redefining \ttfamily on input line 1485.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1481--1484
+Underfull \hbox (badness 10000) in paragraph at lines 1484--1487
 []\TU/JameelNooriNastaleeq(2)/b/n/10 کیا جاتا ہے۔) اور زاویائی حرکیہ $\OT1/zplm
 /m/n/10 (\OT1/ppl/m/n/10 1\OT1/zplm/m/n/10 /\OT1/ppl/m/n/10 2\OT1/zplm/m/n/10 )
 \U/msb/m/n/10 }$ \TU/JameelNooriNastaleeq(2)/b/n/10 ہوتا، تب ”خط استوا“ پر کسی 
@@ -3422,23 +3432,23 @@ Underfull \hbox (badness 10000) in paragraph at lines 1481--1484
  تلاش کریں۔ کیا حاصل جواب معنی خیز ہے؟ ( در[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1489.
-LaTeX Info: Redefining \sffamily on input line 1489.
-LaTeX Info: Redefining \ttfamily on input line 1489.
-LaTeX Info: Redefining \rmfamily on input line 1489.
-LaTeX Info: Redefining \sffamily on input line 1489.
-LaTeX Info: Redefining \ttfamily on input line 1489.
-LaTeX Info: Redefining \rmfamily on input line 1489.
-LaTeX Info: Redefining \sffamily on input line 1489.
-LaTeX Info: Redefining \ttfamily on input line 1489.
-LaTeX Info: Redefining \rmfamily on input line 1489.
-LaTeX Info: Redefining \sffamily on input line 1489.
-LaTeX Info: Redefining \ttfamily on input line 1489.
-LaTeX Info: Redefining \rmfamily on input line 1489.
-LaTeX Info: Redefining \sffamily on input line 1489.
-LaTeX Info: Redefining \ttfamily on input line 1489.
+LaTeX Info: Redefining \rmfamily on input line 1492.
+LaTeX Info: Redefining \sffamily on input line 1492.
+LaTeX Info: Redefining \ttfamily on input line 1492.
+LaTeX Info: Redefining \rmfamily on input line 1492.
+LaTeX Info: Redefining \sffamily on input line 1492.
+LaTeX Info: Redefining \ttfamily on input line 1492.
+LaTeX Info: Redefining \rmfamily on input line 1492.
+LaTeX Info: Redefining \sffamily on input line 1492.
+LaTeX Info: Redefining \ttfamily on input line 1492.
+LaTeX Info: Redefining \rmfamily on input line 1492.
+LaTeX Info: Redefining \sffamily on input line 1492.
+LaTeX Info: Redefining \ttfamily on input line 1492.
+LaTeX Info: Redefining \rmfamily on input line 1492.
+LaTeX Info: Redefining \sffamily on input line 1492.
+LaTeX Info: Redefining \ttfamily on input line 1492.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1489--1490
+Underfull \hbox (badness 10000) in paragraph at lines 1492--1493
 []\TU/JameelNooriNastaleeq(2)/b/n/10 سمجھنے کے بعد، زیادہ چکر کے ضوابط دریافت ک
 رنا نسبتاً آسان کام ہے۔ صرف ”دو“ امتیازی تفاعلات پائے جاتے ہیں: پہلا $\OMS/zpl
 m/m/n/10 j[][]i$ \TU/JameelNooriNastaleeq(2)/b/n/10 ( یا غیر رسمی طور پر $\OMS/
@@ -3446,7 +3456,7 @@ zplm/m/n/10 "$\TU/JameelNooriNastaleeq(2)/b/n/10 )[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1489--1490
+Underfull \hbox (badness 10000) in paragraph at lines 1492--1493
 []\TU/JameelNooriNastaleeq(2)/b/n/10 ہے جو \TU/AASameerSagarNastaleeqBold(0)/m/
 n/10 ہم میدان چکر[][][][]\TU/JameelNooriNastaleeq(2)/b/n/10 پکارا جاتا ہے اور د
 وسرا $\OMS/zplm/m/n/10 j[]\OT1/zplm/m/n/10 (\OMS/zplm/m/n/10 ^^@[]\OT1/zplm/m/n
@@ -3457,11 +3467,11 @@ agarNastaleeqBold(0)/m/n/10 مخالف میدان چکر[][][][] \TU/JameelNoori
  []
 
 [165]
-LaTeX Info: Redefining \rmfamily on input line 1503.
-LaTeX Info: Redefining \sffamily on input line 1503.
-LaTeX Info: Redefining \ttfamily on input line 1503.
+LaTeX Info: Redefining \rmfamily on input line 1506.
+LaTeX Info: Redefining \sffamily on input line 1506.
+LaTeX Info: Redefining \ttfamily on input line 1506.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1503--1504
+Underfull \hbox (badness 10000) in paragraph at lines 1506--1507
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 ساتھ ہی، عاملین چکر $\OT1/ppl/m/n/10 2 \
 OMS/zplm/m/n/10 ^^B \OT1/ppl/m/n/10 2$ \TU/JameelNooriNastaleeq(2)/b/n/10 قالب 
 ہوں گے، جنہیں حاصل کرنے کی خاطر ہم ان کا اثر $\OML/zplm/m/it/10 ^^_[]$ \TU/Jame
@@ -3469,21 +3479,21 @@ elNooriNastaleeq(2)/b/n/10 اور $\OML/zplm/m/it/10 ^^_[]$ \TU/JameelNooriNasta
 eq(2)/b/n/10 پر دیکھتے ہیں۔ مساوات [][]۴.۱۳۵[][] []درج ذیل کہتی[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1511.
-LaTeX Info: Redefining \sffamily on input line 1511.
-LaTeX Info: Redefining \ttfamily on input line 1511.
-LaTeX Info: Redefining \rmfamily on input line 1516.
-LaTeX Info: Redefining \sffamily on input line 1516.
-LaTeX Info: Redefining \ttfamily on input line 1516.
+LaTeX Info: Redefining \rmfamily on input line 1514.
+LaTeX Info: Redefining \sffamily on input line 1514.
+LaTeX Info: Redefining \ttfamily on input line 1514.
+LaTeX Info: Redefining \rmfamily on input line 1519.
+LaTeX Info: Redefining \sffamily on input line 1519.
+LaTeX Info: Redefining \ttfamily on input line 1519.
 [166]
-LaTeX Info: Redefining \rmfamily on input line 1535.
-LaTeX Info: Redefining \sffamily on input line 1535.
-LaTeX Info: Redefining \ttfamily on input line 1535.
-LaTeX Info: Redefining \rmfamily on input line 1551.
-LaTeX Info: Redefining \sffamily on input line 1551.
-LaTeX Info: Redefining \ttfamily on input line 1551.
+LaTeX Info: Redefining \rmfamily on input line 1538.
+LaTeX Info: Redefining \sffamily on input line 1538.
+LaTeX Info: Redefining \ttfamily on input line 1538.
+LaTeX Info: Redefining \rmfamily on input line 1554.
+LaTeX Info: Redefining \sffamily on input line 1554.
+LaTeX Info: Redefining \ttfamily on input line 1554.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1550--1552
+Underfull \hbox (badness 10000) in paragraph at lines 1553--1555
 []\TU/JameelNooriNastaleeq(2)/b/n/10 یہ \TU/AASameerSagarNastaleeqBold(0)/m/n/1
 0 پالی قالب چکر[][][][] \TU/JameelNooriNastaleeq(2)/b/n/10 ہیں۔ دھیان رکھیں کہ 
 $[][]$, $[][]$ , $[][]$ اور $[][]$ تمام ہرمشی ہیں (جیسا کہ انہیں ہونا بھی چاہیے
@@ -3491,14 +3501,14 @@ $[][]$, $[][]$ , $[][]$ اور $[][]$ تمام ہرمشی ہیں (جیسا کہ 
  []
 
 [167]
-LaTeX Info: Redefining \rmfamily on input line 1557.
-LaTeX Info: Redefining \sffamily on input line 1557.
-LaTeX Info: Redefining \ttfamily on input line 1557.
-LaTeX Info: Redefining \rmfamily on input line 1558.
-LaTeX Info: Redefining \sffamily on input line 1558.
-LaTeX Info: Redefining \ttfamily on input line 1558.
+LaTeX Info: Redefining \rmfamily on input line 1560.
+LaTeX Info: Redefining \sffamily on input line 1560.
+LaTeX Info: Redefining \ttfamily on input line 1560.
+LaTeX Info: Redefining \rmfamily on input line 1561.
+LaTeX Info: Redefining \sffamily on input line 1561.
+LaTeX Info: Redefining \ttfamily on input line 1561.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1558--1558
+Underfull \hbox (badness 10000) in paragraph at lines 1561--1561
 [][][]\TU/JameelNooriNastaleeq(0)/m/n/8 لوگ عموماً کہتے ہیں کہ ہم میدان ذرہ ہون
 ے کا احتمال $[][]$ ہے۔ایسا کہنا درست نہیں۔ درحقیقت انہیں کہنا چاہتے ہیں کہ اگر 
 $\OML/zplm/m/it/8 S[]$ \TU/JameelNooriNastaleeq(0)/m/n/8 کی پیمائش کی جائے تب $
@@ -3506,7 +3516,7 @@ $\OML/zplm/m/it/8 S[]$ \TU/JameelNooriNastaleeq(0)/m/n/8 کی پیمائش کی 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1556--1559
+Underfull \hbox (badness 10000) in paragraph at lines 1559--1562
 []\TU/JameelNooriNastaleeq(2)/b/n/10 عمومی حال $\OML/zplm/m/it/10 ^^_$ \TU/Jame
 elNooriNastaleeq(2)/b/n/10 ( مساوات [][]۴.۱۳۹[][][])میں ایک ذرہ کی $\OML/zplm/m
 /it/10 S[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی پیمائش، $[][]$ احتمال کے ساتھ
@@ -3517,18 +3527,18 @@ b/m/n/10 }\OT1/zplm/m/n/10 /\OT1/ppl/m/n/10 2$ \TU/JameelNooriNastaleeq(2)/b/n/
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1565--1566
+Underfull \hbox (badness 10000) in paragraph at lines 1568--1569
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 تاہم اس کے بجائے آپ $\OML/zplm/m/it/10 
 S[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی پیمائش کر سکتے ہیں۔ اس کے کیا نتائج 
 اور ان کے انفرادی احتمالات کیا ہونگے؟ عمومی شماریاتی مفہوم کے تحت ہمیں $[][]$ ک
 ے[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1578.
-LaTeX Info: Redefining \sffamily on input line 1578.
-LaTeX Info: Redefining \ttfamily on input line 1578.
+LaTeX Info: Redefining \rmfamily on input line 1581.
+LaTeX Info: Redefining \sffamily on input line 1581.
+LaTeX Info: Redefining \ttfamily on input line 1581.
 [168]
-Underfull \hbox (badness 10000) in paragraph at lines 1602--1606
+Underfull \hbox (badness 10000) in paragraph at lines 1605--1609
 []\TU/JameelNooriNastaleeq(2)/b/n/10 ہو گا۔اسی طرح $\OML/zplm/m/it/10 S[]$ \TU/
 JameelNooriNastaleeq(2)/b/n/10 کیلۓ $\OT1/zplm/m/n/10 +[]$ \TU/JameelNooriNast
 aleeq(2)/b/n/10 کے حصول کا احتمال $\OT1/zplm/m/n/10 (\OT1/ppl/m/n/10 1\OT1/zplm
@@ -3537,14 +3547,14 @@ m/n/10 /\OT1/ppl/m/n/10 6$ \TU/JameelNooriNastaleeq(2)/b/n/10 جبکہ $\OMS/zpl
 /n/10 ^^@[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 کے حصول کا احتمال[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1619.
-LaTeX Info: Redefining \sffamily on input line 1619.
-LaTeX Info: Redefining \ttfamily on input line 1619.
-LaTeX Info: Redefining \rmfamily on input line 1621.
-LaTeX Info: Redefining \sffamily on input line 1621.
-LaTeX Info: Redefining \ttfamily on input line 1621.
+LaTeX Info: Redefining \rmfamily on input line 1622.
+LaTeX Info: Redefining \sffamily on input line 1622.
+LaTeX Info: Redefining \ttfamily on input line 1622.
+LaTeX Info: Redefining \rmfamily on input line 1624.
+LaTeX Info: Redefining \sffamily on input line 1624.
+LaTeX Info: Redefining \ttfamily on input line 1624.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1619--1622
+Underfull \hbox (badness 10000) in paragraph at lines 1622--1625
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 میں آپ کو $\OT1/ppl/m/n/10 1\OT1/zplm/m
 /n/10 /\OT1/ppl/m/n/10 2$ \TU/JameelNooriNastaleeq(2)/b/n/10 چکر سے متعلق ایک ف
 رضی پیمائشی تجربہ سے گزارتا ہوں جو ان تصورات کی وضاحت کرتا ہے جن پر باب [][]۱[]
@@ -3552,7 +3562,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 1619--1622
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1619--1622
+Underfull \hbox (badness 10000) in paragraph at lines 1622--1625
 []\TU/JameelNooriNastaleeq(2)/b/n/10 ایک ذرہ سے آغاز کرتے ہیں جو حال $\OML/zplm
 /m/it/10  []$\TU/JameelNooriNastaleeq(2)/b/n/10 میں پایا جاتا ہے۔ اب اگر کوئی س
 وال پوچھے، ”اس ذرے کے زاویائی چکری حرکیہ کا $\OML/zplm/m/it/10 z$ \TU/JameelNoo
@@ -3560,7 +3570,7 @@ riNastaleeq(2)/b/n/10 جزو کیا ہے؟“، ہم پورے[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1619--1622
+Underfull \hbox (badness 10000) in paragraph at lines 1622--1625
 []\TU/JameelNooriNastaleeq(2)/b/n/10 یقین کے ساتھ جواب دے سکتے ہیں کہ اس کا جوا
 ب $\OT1/zplm/m/n/10 +\U/msb/m/n/10 }\OT1/zplm/m/n/10 /\OT1/ppl/m/n/10 2$ \TU/Ja
 meelNooriNastaleeq(2)/b/n/10 ہے؛ چونکہ $\OML/zplm/m/it/10 S[]$ \TU/JameelNooriN
@@ -3569,7 +3579,7 @@ astaleeq(2)/b/n/10 کی پیمائش لازماً یہی قیمت دے گی۔ا�
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1619--1622
+Underfull \hbox (badness 10000) in paragraph at lines 1622--1625
 []\TU/JameelNooriNastaleeq(2)/b/n/10 کرے، ”اس ذرے کے چکر زاویائی حرکیہ کا $\OML
 /zplm/m/it/10 x$ \TU/JameelNooriNastaleeq(2)/b/n/10 جزو کیا ہوگا؟“، تب ہم کہنے 
 پر مجبور ہونگے کہ $\OML/zplm/m/it/10 S[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی
@@ -3580,7 +3590,7 @@ T1/zplm/m/n/10 /\OT1/ppl/m/n/10 2$ \TU/JameelNooriNastaleeq(2)/b/n/10 کے حص�
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1619--1622
+Underfull \hbox (badness 10000) in paragraph at lines 1622--1625
 []\TU/JameelNooriNastaleeq(2)/b/n/10 ”تب ایسا کیوں ہے کہ آپ مجھے اس کے چکر کا 
 $\OML/zplm/m/it/10 x$ \TU/JameelNooriNastaleeq(2)/b/n/10 جزو نہیں بتا سکتے ہیں؟
 “ اس لیے کہ اس کے چکر کا کوئی مخصوص $\OML/zplm/m/it/10 x$ \TU/JameelNooriNastal
@@ -3589,7 +3599,7 @@ eeq(2)/b/n/10 پایا جاتا ہے۔ یقیناً، ایسا ہی ہونا[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1623--1626
+Underfull \hbox (badness 10000) in paragraph at lines 1626--1629
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 یہ سنتے ہی سوال کرنے والا ذرے کے چکر کا 
 $\OML/zplm/m/it/10 x$ \TU/JameelNooriNastaleeq(2)/b/n/10 جزو خود پیمائش کرتا ہے
 ؛ فرض کریں وہ $\OT1/zplm/m/n/10 +\U/msb/m/n/10 }\OT1/zplm/m/n/10 /\OT1/ppl/m/n/
@@ -3598,7 +3608,7 @@ $\OML/zplm/m/it/10 x$ \TU/JameelNooriNastaleeq(2)/b/n/10 جزو خود پیما�
  []
 
 
-Underfull \hbox (badness 1701) in paragraph at lines 1623--1626
+Underfull \hbox (badness 1701) in paragraph at lines 1626--1629
 []\TU/JameelNooriNastaleeq(2)/b/n/10 ذرے کی $\OML/zplm/m/it/10 S[]$ \TU/JameelN
 ooriNastaleeq(2)/b/n/10 قیمت ٹھیک $\OT1/zplm/m/n/10 +\U/msb/m/n/10 }\OT1/zplm/m
 /n/10 /\OT1/ppl/m/n/10 2$ \TU/JameelNooriNastaleeq(2)/b/n/10 ہے۔“ جی آپ درست ف
@@ -3608,7 +3618,7 @@ lNooriNastaleeq(2)/m/n/9 قبل[]
  []
 
 
-Underfull \hbox (badness 3579) in paragraph at lines 1623--1626
+Underfull \hbox (badness 3579) in paragraph at lines 1626--1629
 []\TU/JameelNooriNastaleeq(2)/b/n/10 جی نہیں آپ انہیں نہیں جانتے ہیں: آپ نے پ
 یمائش کے دوران ذرے کا حال تبدیل کر دیا ہے۔ اب وہ $\OML/zplm/m/it/10 ^^_[]$ \TU/
 JameelNooriNastaleeq(2)/b/n/10 میں ہے اور آپ اس کے $\OML/zplm/m/it/10 S[]$ \TU
@@ -3616,7 +3626,7 @@ JameelNooriNastaleeq(2)/b/n/10 میں ہے اور آپ اس کے $\OML/zplm/m/
  []
 
 [169]
-Underfull \hbox (badness 10000) in paragraph at lines 1627--1628
+Underfull \hbox (badness 10000) in paragraph at lines 1630--1631
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 ایک عام آدمی، فلسفی یا کلاسیکی ماہر طبی
 عیات کے لیے ایسا فقرہ: ”اس ذرے کا ٹھیک ٹھیک مقام ( یا حرکیہ یا چکر زاویائی حرکی
 ہ کا $\OML/zplm/m/it/10 x$ \TU/JameelNooriNastaleeq(2)/b/n/10 جزو، وغیرہ) نہیں 
@@ -3624,57 +3634,57 @@ Underfull \hbox (badness 10000) in paragraph at lines 1627--1628
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1627--1628
+Underfull \hbox (badness 10000) in paragraph at lines 1630--1631
 []\TU/JameelNooriNastaleeq(2)/b/n/10 ایک گول مول جواب ہے جو آپ کی نااہلی کے سو
 ا کچھ نظر نہیں آتا۔ حقیقت میں ایسا بالکل نہیں ہے۔ تاہم، اس کے اصل معنی، کسی ای
 سے شخص کو سمجھانا جس نے[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1627--1628
+Underfull \hbox (badness 10000) in paragraph at lines 1630--1631
 []\TU/JameelNooriNastaleeq(2)/b/n/10 کوانٹائی میکانیات کا گہرا مطالعہ نہ کیا ہو
 ، تقریباً ناممکن ہے۔ اگر آپ کی عقل دنگ رہ گئی ہو ( اگر آپ کی عقل دنگ نہیں رہی
  تب اس کا مطلب ہوگا کہ آپ کو[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1634.
-LaTeX Info: Redefining \sffamily on input line 1634.
-LaTeX Info: Redefining \ttfamily on input line 1634.
-LaTeX Info: Redefining \rmfamily on input line 1634.
-LaTeX Info: Redefining \sffamily on input line 1634.
-LaTeX Info: Redefining \ttfamily on input line 1634.
-LaTeX Info: Redefining \rmfamily on input line 1634.
-LaTeX Info: Redefining \sffamily on input line 1634.
-LaTeX Info: Redefining \ttfamily on input line 1634.
+LaTeX Info: Redefining \rmfamily on input line 1637.
+LaTeX Info: Redefining \sffamily on input line 1637.
+LaTeX Info: Redefining \ttfamily on input line 1637.
+LaTeX Info: Redefining \rmfamily on input line 1637.
+LaTeX Info: Redefining \sffamily on input line 1637.
+LaTeX Info: Redefining \ttfamily on input line 1637.
+LaTeX Info: Redefining \rmfamily on input line 1637.
+LaTeX Info: Redefining \sffamily on input line 1637.
+LaTeX Info: Redefining \ttfamily on input line 1637.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1634--1636
+Underfull \hbox (badness 10000) in paragraph at lines 1637--1639
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 تصدیق کیجیے گا کہ چکری قالب ( مساوات [][
 ]۴.۱۴۵[][] []اور مساوات [][]۴.۱۴۷[][][]) زاویائی حرکیہ کے بنیادی تعویضی رشتوں (
 مساوات [][]۴.۱۳۴[][][]) کو مطمئن کرتے[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1636.
-LaTeX Info: Redefining \sffamily on input line 1636.
-LaTeX Info: Redefining \ttfamily on input line 1636.
-LaTeX Info: Redefining \rmfamily on input line 1640.
-LaTeX Info: Redefining \sffamily on input line 1640.
-LaTeX Info: Redefining \ttfamily on input line 1640.
-LaTeX Info: Redefining \rmfamily on input line 1658.
-LaTeX Info: Redefining \sffamily on input line 1658.
-LaTeX Info: Redefining \ttfamily on input line 1658.
+LaTeX Info: Redefining \rmfamily on input line 1639.
+LaTeX Info: Redefining \sffamily on input line 1639.
+LaTeX Info: Redefining \ttfamily on input line 1639.
+LaTeX Info: Redefining \rmfamily on input line 1643.
+LaTeX Info: Redefining \sffamily on input line 1643.
+LaTeX Info: Redefining \ttfamily on input line 1643.
+LaTeX Info: Redefining \rmfamily on input line 1661.
+LaTeX Info: Redefining \sffamily on input line 1661.
+LaTeX Info: Redefining \ttfamily on input line 1661.
 
-Underfull \hbox (badness 2635) in paragraph at lines 1658--1659
+Underfull \hbox (badness 2635) in paragraph at lines 1661--1662
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 تصدیق کیجیے گا کہ آپ کے نتائج تینوں اصو
 ل عدم یقینیت (مساوات [][]۴.۱۰۰[][] []اور اس کے چکردار ترتیبی مرتب اجتماعات جہاں
  $\OML/zplm/m/it/10 L$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی جگہ $\OML/zplm/m/i
 t/10 S$ \TU/JameelNooriNastaleeq(2)/b/n/10 ہو گا) کے عین[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1662.
-LaTeX Info: Redefining \sffamily on input line 1662.
-LaTeX Info: Redefining \ttfamily on input line 1662.
+LaTeX Info: Redefining \rmfamily on input line 1665.
+LaTeX Info: Redefining \sffamily on input line 1665.
+LaTeX Info: Redefining \ttfamily on input line 1665.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1660--1664
+Underfull \hbox (badness 10000) in paragraph at lines 1663--1667
 [] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۴.۲۸:  سب سے زیادہ عمومی اکائی شدہ 
 چکرکار $\OML/zplm/m/it/10 ^^_$ \TU/JameelNooriNastaleeq(2)/b/n/10 (مساوات [][]۴
 .۱۳۹[][][]) کے لیے $\OMS/zplm/m/n/10 h\OML/zplm/m/it/10 S[]\OMS/zplm/m/n/10 i$\
@@ -3687,11 +3697,11 @@ oriNastaleeq(2)/b/n/10 ، اور[]
  []
 
 [170]
-LaTeX Info: Redefining \rmfamily on input line 1670.
-LaTeX Info: Redefining \sffamily on input line 1670.
-LaTeX Info: Redefining \ttfamily on input line 1670.
+LaTeX Info: Redefining \rmfamily on input line 1673.
+LaTeX Info: Redefining \sffamily on input line 1673.
+LaTeX Info: Redefining \ttfamily on input line 1673.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1670--1672
+Underfull \hbox (badness 10000) in paragraph at lines 1673--1675
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 عمومی حال $\OML/zplm/m/it/10 ^^_$\TU/Jam
 eelNooriNastaleeq(2)/b/n/10 ( مساوات [][]۴.۱۳۹[][][]) میں پائے جانے والے ذرے کے
  $\OML/zplm/m/it/10 S[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی پیمائش سے کیا قی
@@ -3699,7 +3709,7 @@ eelNooriNastaleeq(2)/b/n/10 ( مساوات [][]۴.۱۳۹[][][]) میں پائے 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1688--1692
+Underfull \hbox (badness 10000) in paragraph at lines 1691--1695
 [] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۴.۳۱: []ایک ذرہ جس کا چکر ایک $\OT1
 /zplm/m/n/10 (\OT1/ppl/m/n/10 1\OT1/zplm/m/n/10 )$ \TU/JameelNooriNastaleeq(2)/
 b/n/10 ہے کے لیے چکری قالب ( $[][]$، $[][]$ اور $[][]$) تیار کریں۔ \TU/JameelNo
@@ -3707,22 +3717,22 @@ oriNastaleeq(2)/m/n/9 اشارہ: $\OML/zplm/m/it/10 S[]$ \TU/JameelNooriNastale
 )/b/n/10 کے کتنے امتیازی احوال[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1695.
-LaTeX Info: Redefining \sffamily on input line 1695.
-LaTeX Info: Redefining \ttfamily on input line 1695.
+LaTeX Info: Redefining \rmfamily on input line 1698.
+LaTeX Info: Redefining \sffamily on input line 1698.
+LaTeX Info: Redefining \ttfamily on input line 1698.
 
-Underfull \hbox (badness 6125) in paragraph at lines 1695--1696
+Underfull \hbox (badness 6125) in paragraph at lines 1698--1699
 []\TU/JameelNooriNastaleeq(2)/b/n/10 چکر کاٹتا ہوا بار دار ذرہ، مقناطیسی جفت قط
 ب قائم کرتا ہے۔ اس کا \TU/AASameerSagarNastaleeqBold(0)/m/n/10 مقناطیسی جفت قطب
 ی معیار اثر[][][][] $\OML/cmm/b/it/10 ^^V$\TU/JameelNooriNastaleeq(2)/b/n/10 ، 
 ذرے کی چکری زاویائی حرکیہ $[]$ کا راست[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1699.
-LaTeX Info: Redefining \sffamily on input line 1699.
-LaTeX Info: Redefining \ttfamily on input line 1699.
+LaTeX Info: Redefining \rmfamily on input line 1702.
+LaTeX Info: Redefining \sffamily on input line 1702.
+LaTeX Info: Redefining \ttfamily on input line 1702.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1699--1699
+Underfull \hbox (badness 10000) in paragraph at lines 1702--1702
 [][][]\TU/JameelNooriNastaleeq(0)/m/n/8 کلاسیکی طور پر ایک جسم، جس میں بار $\OM
 L/zplm/m/it/8 q$ \TU/JameelNooriNastaleeq(0)/m/n/8 اور کمیت $\OML/zplm/m/it/8 m
 $ \TU/JameelNooriNastaleeq(0)/m/n/8 کی تقسیم یکساں ہو، کی مسکن مقناطیسی نسبت $\
@@ -3732,17 +3742,17 @@ lNooriNastaleeq(0)/m/n/8 ہو گی۔چند وجوہات کی بنا، جن کی 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1698--1701
+Underfull \hbox (badness 10000) in paragraph at lines 1701--1704
 []\TU/JameelNooriNastaleeq(2)/b/n/10 عمل کرتی ہے جو (مقناطیسی قطب نما کی سوئی ط
 رح ) اس کو میدان کے متوازی لانے کی کوشش کرتی ہے۔ اس قوت مروڑ کے ساتھ وابستہ توا
 نائی درج ذیل[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1705.
-LaTeX Info: Redefining \sffamily on input line 1705.
-LaTeX Info: Redefining \ttfamily on input line 1705.
+LaTeX Info: Redefining \rmfamily on input line 1708.
+LaTeX Info: Redefining \sffamily on input line 1708.
+LaTeX Info: Redefining \ttfamily on input line 1708.
 
-Underfull \hbox (badness 6575) in paragraph at lines 1705--1705
+Underfull \hbox (badness 6575) in paragraph at lines 1708--1708
 [][][]\TU/JameelNooriNastaleeq(0)/m/n/8 اگر ذرہ کو حرکت کی اجازت ہو، تب حرکی تو
 انائی پر بھی نظر رکھنی ہو گی، اور مزید اس کو قوت لورنز $\OT1/zplm/m/n/8 (\OML/z
 plm/m/it/8 q\OML/cmm/b/it/8 v \OMS/zplm/m/n/8 ^^B \OML/cmm/b/it/8 B\OT1/zplm/m/
@@ -3751,7 +3761,7 @@ n/8 )$ \TU/JameelNooriNastaleeq(0)/m/n/8 کا بھی سامنا ہو گا، جس
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1705--1705
+Underfull \hbox (badness 10000) in paragraph at lines 1708--1708
 []\TU/JameelNooriNastaleeq(0)/m/n/8 ہے، لہٰذا اس کو (اب تک متعارف) مساوات شروڈن
 گر میں نہیں ڈالا جا سکتا ہے۔ اس صورت کو نمٹنے کا طریقہ میں جلد پیش کروں گا (سوا
 ل [][]۴.۵۹[][][])، تاہم ابھی تصور کریں کہ ذرہ \TU/JameelNooriNastaleeq(2)/m/n/9
@@ -3759,50 +3769,50 @@ Underfull \hbox (badness 10000) in paragraph at lines 1705--1705
  []
 
 [171]
-LaTeX Info: Redefining \rmfamily on input line 1714.
-LaTeX Info: Redefining \sffamily on input line 1714.
-LaTeX Info: Redefining \ttfamily on input line 1714.
-LaTeX Info: Redefining \rmfamily on input line 1719.
-LaTeX Info: Redefining \sffamily on input line 1719.
-LaTeX Info: Redefining \ttfamily on input line 1719.
+LaTeX Info: Redefining \rmfamily on input line 1717.
+LaTeX Info: Redefining \sffamily on input line 1717.
+LaTeX Info: Redefining \ttfamily on input line 1717.
+LaTeX Info: Redefining \rmfamily on input line 1722.
+LaTeX Info: Redefining \sffamily on input line 1722.
+LaTeX Info: Redefining \ttfamily on input line 1722.
  [172]
 LaTeX Font Info:    Font shape `TU/JameelNooriNastaleeq(2)/m/n' will be
-(Font)              scaled to size 7.0pt on input line 1807.
-LaTeX Info: Redefining \rmfamily on input line 1818.
-LaTeX Info: Redefining \sffamily on input line 1818.
-LaTeX Info: Redefining \ttfamily on input line 1818.
-LaTeX Info: Redefining \rmfamily on input line 1818.
-LaTeX Info: Redefining \sffamily on input line 1818.
-LaTeX Info: Redefining \ttfamily on input line 1818.
-LaTeX Info: Redefining \rmfamily on input line 1822.
-LaTeX Info: Redefining \sffamily on input line 1822.
-LaTeX Info: Redefining \ttfamily on input line 1822.
- [173]
+(Font)              scaled to size 7.0pt on input line 1810.
+LaTeX Info: Redefining \rmfamily on input line 1821.
+LaTeX Info: Redefining \sffamily on input line 1821.
+LaTeX Info: Redefining \ttfamily on input line 1821.
+LaTeX Info: Redefining \rmfamily on input line 1821.
+LaTeX Info: Redefining \sffamily on input line 1821.
+LaTeX Info: Redefining \ttfamily on input line 1821.
 LaTeX Info: Redefining \rmfamily on input line 1825.
 LaTeX Info: Redefining \sffamily on input line 1825.
 LaTeX Info: Redefining \ttfamily on input line 1825.
-LaTeX Info: Redefining \rmfamily on input line 1826.
-LaTeX Info: Redefining \sffamily on input line 1826.
-LaTeX Info: Redefining \ttfamily on input line 1826.
+ [173]
+LaTeX Info: Redefining \rmfamily on input line 1828.
+LaTeX Info: Redefining \sffamily on input line 1828.
+LaTeX Info: Redefining \ttfamily on input line 1828.
+LaTeX Info: Redefining \rmfamily on input line 1829.
+LaTeX Info: Redefining \sffamily on input line 1829.
+LaTeX Info: Redefining \ttfamily on input line 1829.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1852--1852
+Underfull \hbox (badness 10000) in paragraph at lines 1855--1855
 [][][]\TU/JameelNooriNastaleeq(0)/m/n/8 ہم تعدیلی جوہر کا انتخاب کر کے قوت لورن
 ز کی وجہ سے شعاع کےجھکنے سے چھٹکارا حاصل کرتے ہیں، اور بھاری جوہر اس لیے لیتے ہ
 یں تاکہ ہم مقامی موجی اکٹھ مرتب کر کے حرکت کو کلاسیکی[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1829--1853
+Underfull \hbox (badness 10000) in paragraph at lines 1832--1856
 []\TU/JameelNooriNastaleeq(2)/b/n/10 بھی پایا جاتا ہے۔ اس قوت کو استعمال کرتے ہ
 وئے کسی مخصوص سمت بند چکر کے ذرہ کو درج ذیل طریقہ سے علیحدہ کیا جا سکتا ہے۔ فرض
  کریں نسبتاً بھاری[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1856.
-LaTeX Info: Redefining \sffamily on input line 1856.
-LaTeX Info: Redefining \ttfamily on input line 1856.
+LaTeX Info: Redefining \rmfamily on input line 1859.
+LaTeX Info: Redefining \sffamily on input line 1859.
+LaTeX Info: Redefining \ttfamily on input line 1859.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1855--1857
+Underfull \hbox (badness 10000) in paragraph at lines 1858--1860
 []\TU/JameelNooriNastaleeq(2)/b/n/10 کے خطہ سے گزرتی ہے( شکل [][]۴.۱۱[][] [])، 
 جہاں $\OML/zplm/m/it/10 B[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 ایک طاقتور یکسا
 ں میدان ہے جبکہ مستقل $\OML/zplm/m/it/10 ^^K$ \TU/JameelNooriNastaleeq(2)/b/n/1
@@ -3810,7 +3820,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 1855--1857
  []
 
 
-Underfull \hbox (badness 7168) in paragraph at lines 1864--1866
+Underfull \hbox (badness 7168) in paragraph at lines 1867--1869
 []\TU/JameelNooriNastaleeq(2)/b/n/10 کہ محور $\OML/zplm/m/it/10 z$ \TU/JameelNo
 oriNastaleeq(2)/b/n/10 پر شعاع کی لپائی پائی جاتی جبکہ حقیقتاً شعاع $\OT1/ppl/m
 /n/10 2\OML/zplm/m/it/10 s \OT1/zplm/m/n/10 + \OT1/ppl/m/n/10 1$ \TU/JameelNoor
@@ -3819,14 +3829,14 @@ iNastaleeq(2)/b/n/10 علیحدہ علیحدہ شعاعوں میں تقسیم ہ
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1864--1866
+Underfull \hbox (badness 10000) in paragraph at lines 1867--1869
 []\TU/JameelNooriNastaleeq(2)/b/n/10 ہے۔ (چاندی کو مثال بناتے ہوئے، چونکہ چاندی
  کے جوہر میں اندر جانب تمام الیکٹران جوڑیوں کی صورت میں یوں پائے جاتے ہیں کہ ان
  کے چکر اور مدارچی[]
  []
 
 [174]
-Underfull \hbox (badness 10000) in paragraph at lines 1867--1868
+Underfull \hbox (badness 10000) in paragraph at lines 1870--1871
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 اب بالکل آخری قدم تک یہ دلیل خالصتاً \TU
 /JameelNooriNastaleeq(2)/m/n/9 کلاسیکی \TU/JameelNooriNastaleeq(2)/b/n/10 تھا ج
 بکہ کوانٹائی میکانیات میں ”قوت“ کی کوئی جگہ نہیں پائی جاتی ہے، لہٰذا اسی مسئلے 
@@ -3834,7 +3844,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 1867--1868
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1875--1877
+Underfull \hbox (badness 10000) in paragraph at lines 1878--1880
 []\TU/JameelNooriNastaleeq(2)/b/n/10 (جیسے ہم بتا چکے ہیں اس مسئلہ میں $\OML/cm
 m/b/it/10 B$ \TU/JameelNooriNastaleeq(2)/b/n/10 کے $\OML/zplm/m/it/10 x$ \TU/Ja
 meelNooriNastaleeq(2)/b/n/10 جزو کا کوئی کردار نہیں ہے لہٰذا میں اس تکلیف دہ جز
@@ -3842,20 +3852,20 @@ meelNooriNastaleeq(2)/b/n/10 جزو کا کوئی کردار نہیں ہے لہ�
 10 /\OT1/ppl/m/n/10 2$[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1884.
-LaTeX Info: Redefining \sffamily on input line 1884.
-LaTeX Info: Redefining \ttfamily on input line 1884.
-LaTeX Info: Redefining \rmfamily on input line 1892.
-LaTeX Info: Redefining \sffamily on input line 1892.
-LaTeX Info: Redefining \ttfamily on input line 1892.
-LaTeX Info: Redefining \rmfamily on input line 1897.
-LaTeX Info: Redefining \sffamily on input line 1897.
-LaTeX Info: Redefining \ttfamily on input line 1897.
-LaTeX Info: Redefining \rmfamily on input line 1897.
-LaTeX Info: Redefining \sffamily on input line 1897.
-LaTeX Info: Redefining \ttfamily on input line 1897.
+LaTeX Info: Redefining \rmfamily on input line 1887.
+LaTeX Info: Redefining \sffamily on input line 1887.
+LaTeX Info: Redefining \ttfamily on input line 1887.
+LaTeX Info: Redefining \rmfamily on input line 1895.
+LaTeX Info: Redefining \sffamily on input line 1895.
+LaTeX Info: Redefining \ttfamily on input line 1895.
+LaTeX Info: Redefining \rmfamily on input line 1900.
+LaTeX Info: Redefining \sffamily on input line 1900.
+LaTeX Info: Redefining \ttfamily on input line 1900.
+LaTeX Info: Redefining \rmfamily on input line 1900.
+LaTeX Info: Redefining \sffamily on input line 1900.
+LaTeX Info: Redefining \ttfamily on input line 1900.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1895--1898
+Underfull \hbox (badness 10000) in paragraph at lines 1898--1901
 []\TU/JameelNooriNastaleeq(2)/b/n/10 اور یہ مثبت $\OML/zplm/m/it/10 z$ \TU/Jame
 elNooriNastaleeq(2)/b/n/10 رخ حرکت کرے گا؛ مخالف میدان جزو کا حرکیہ الٹ ہے اور 
 یہ منفی $\OML/zplm/m/it/10 z$ \TU/JameelNooriNastaleeq(2)/b/n/10 رخ حرکت کرے گا
@@ -3863,14 +3873,14 @@ elNooriNastaleeq(2)/b/n/10 رخ حرکت کرے گا؛ مخالف میدان ج�
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1899--1900
+Underfull \hbox (badness 10000) in paragraph at lines 1902--1903
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 کوانٹائی میکانیات کے فلسفہ میں شٹرن و گر
 لاخ تجربہ نے کلیدی کردار ادا کیا ہے۔ اس کے ذریعے کوانٹائی احوال تیار کیے جاتے ہ
 یں اور یہ ایک مخصوص قسم کی[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1899--1900
+Underfull \hbox (badness 10000) in paragraph at lines 1902--1903
 []\TU/JameelNooriNastaleeq(2)/b/n/10 کوانٹائی پیمائشوں پر روشنی ڈالنے کا ایک بہ
 ترین نمونہ ہے۔ ہم بیٹھے بیٹھے یہ فرض کر لیتے ہیں کہ ہم نظام کا \TU/JameelNooriN
 astaleeq(2)/m/n/9 ابتدائی \TU/JameelNooriNastaleeq(2)/b/n/10 حال جانتے ہیں (جس 
@@ -3878,42 +3888,42 @@ astaleeq(2)/m/n/9 ابتدائی \TU/JameelNooriNastaleeq(2)/b/n/10 حال جا�
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1899--1900
+Underfull \hbox (badness 10000) in paragraph at lines 1902--1903
 []\TU/JameelNooriNastaleeq(2)/b/n/10 ذریعے مستقبل کا حال جانا جا سکتا ہے)؛ تاہم
 ، یہاں سوال پیدا ہوتا ہے کہ ہم ایک نظام کو کسی مخصوص حال میں ابتدائی طور پر کس 
 طرح لاتے ہیں۔ آپ کسی[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1899--1900
+Underfull \hbox (badness 10000) in paragraph at lines 1902--1903
 []\TU/JameelNooriNastaleeq(2)/b/n/10 مخصوص چکر کے جوہروں کی شعاع تیار کرنے کی خ
 اطر غیر تقطیب شدہ شعاع کو شٹرن و گرلاخ مقناطیس سے گزار کر اخراجی شعاعوں میں سے 
 وہ شعاع منتخب[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1899--1900
+Underfull \hbox (badness 10000) in paragraph at lines 1902--1903
 []\TU/JameelNooriNastaleeq(2)/b/n/10 کرتے ہیں جو آپ کے مطلب کی ہو۔ اسی طرح اگر 
 اسی طرح اگر آپ جوہر کے چکر کا $\OML/zplm/m/it/10 z$ \TU/JameelNooriNastaleeq(2)
 /b/n/10 جزو جاننا چاہیں تب آپ انہیں شٹرن و گرلاخ آلہ سے گزار کر دیکھتے[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1899--1900
+Underfull \hbox (badness 10000) in paragraph at lines 1902--1903
 []\TU/JameelNooriNastaleeq(2)/b/n/10 ہیں کہ یہ بطور ہم میدان یا مخالف میدان شعا
 ع خارج ہوتے ہیں۔ میں یہ دعویٰ نہیں کرتا کہ اس مقصد کے حصول کا یہ عمل سب سے بہتر
  طریقہ ہے، لیکن اتنا[]
  []
 
 [175]
-LaTeX Info: Redefining \rmfamily on input line 1902.
-LaTeX Info: Redefining \sffamily on input line 1902.
-LaTeX Info: Redefining \ttfamily on input line 1902.
-LaTeX Info: Redefining \rmfamily on input line 1922.
-LaTeX Info: Redefining \sffamily on input line 1922.
-LaTeX Info: Redefining \ttfamily on input line 1922.
+LaTeX Info: Redefining \rmfamily on input line 1905.
+LaTeX Info: Redefining \sffamily on input line 1905.
+LaTeX Info: Redefining \ttfamily on input line 1905.
+LaTeX Info: Redefining \rmfamily on input line 1925.
+LaTeX Info: Redefining \sffamily on input line 1925.
+LaTeX Info: Redefining \ttfamily on input line 1925.
 
-Underfull \hbox (badness 4072) in paragraph at lines 1922--1924
+Underfull \hbox (badness 4072) in paragraph at lines 1925--1927
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 محور $\OML/zplm/m/it/10 x$ \TU/JameelNoo
 riNastaleeq(2)/b/n/10 کے لحاظ سے وقت $\OML/zplm/m/it/10 t \OT1/zplm/m/n/10 = \O
 T1/ppl/m/n/10 0$ \TU/JameelNooriNastaleeq(2)/b/n/10 پر یہ الیکٹران ہم میدان حال
@@ -3923,24 +3933,24 @@ T1/ppl/m/n/10 0$ \TU/JameelNooriNastaleeq(2)/b/n/10 پر یہ الیکٹران �
  []
 
 [176]
-Underfull \hbox (badness 10000) in paragraph at lines 1947--1949
+Underfull \hbox (badness 10000) in paragraph at lines 1950--1952
 []\TU/JameelNooriNastaleeq(2)/b/n/10 دیتے ہیں۔ یاد رہے $[][]$ صرف $\OML/zplm/m/
 it/10 ^^_[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 پر عمل کرتا ہے اور $[][]$ صرف $
 \OML/zplm/m/it/10 ^^_\OT1/ppl/m/n/10 2$ \TU/JameelNooriNastaleeq(2)/b/n/10 پر ع
 مل کرتا ہے۔ یہ علامتیت زیادہ خوبصورت نہیں ہے لیکن اپنا کام کر پاتی[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1956.
-LaTeX Info: Redefining \sffamily on input line 1956.
-LaTeX Info: Redefining \ttfamily on input line 1956.
-LaTeX Info: Redefining \rmfamily on input line 1971.
-LaTeX Info: Redefining \sffamily on input line 1971.
-LaTeX Info: Redefining \ttfamily on input line 1971.
-LaTeX Info: Redefining \rmfamily on input line 1971.
-LaTeX Info: Redefining \sffamily on input line 1971.
-LaTeX Info: Redefining \ttfamily on input line 1971.
+LaTeX Info: Redefining \rmfamily on input line 1959.
+LaTeX Info: Redefining \sffamily on input line 1959.
+LaTeX Info: Redefining \ttfamily on input line 1959.
+LaTeX Info: Redefining \rmfamily on input line 1974.
+LaTeX Info: Redefining \sffamily on input line 1974.
+LaTeX Info: Redefining \ttfamily on input line 1974.
+LaTeX Info: Redefining \rmfamily on input line 1974.
+LaTeX Info: Redefining \sffamily on input line 1974.
+LaTeX Info: Redefining \ttfamily on input line 1974.
 
-Underfull \hbox (badness 10000) in paragraph at lines 1970--1972
+Underfull \hbox (badness 10000) in paragraph at lines 1973--1975
 []\TU/JameelNooriNastaleeq(2)/b/n/10 (تصدیق کی خاطر $\OMS/zplm/m/n/10 j\OT1/ppl
 /m/n/10 10\OMS/zplm/m/n/10 i$ \TU/JameelNooriNastaleeq(2)/b/n/10 پر عامل تقلیل 
 کا اطلاق کر کے دیکھیں؛ آپ کو کیا حاصل \TU/JameelNooriNastaleeq(2)/m/n/9 ہونا \T
@@ -3949,11 +3959,11 @@ U/JameelNooriNastaleeq(2)/b/n/10 چاہیے ؟ سوال [][]۴.۳۴[][][]-ا د�
 astaleeq(2)/b/n/10 ملاپ[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1975.
-LaTeX Info: Redefining \sffamily on input line 1975.
-LaTeX Info: Redefining \ttfamily on input line 1975.
+LaTeX Info: Redefining \rmfamily on input line 1978.
+LaTeX Info: Redefining \sffamily on input line 1978.
+LaTeX Info: Redefining \ttfamily on input line 1978.
 [177]
-Underfull \hbox (badness 10000) in paragraph at lines 1977--1978
+Underfull \hbox (badness 10000) in paragraph at lines 1980--1981
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 یوں میں دعویٰ کرتا ہوں کہ $\OT1/ppl/m/n/
 10 1\OT1/zplm/m/n/10 /\OT1/ppl/m/n/10 2$ \TU/JameelNooriNastaleeq(2)/b/n/10 چکر
  کے دو ذرات کا کُل چکر ایک $\OT1/zplm/m/n/10 (\OT1/ppl/m/n/10 1\OT1/zplm/m/n/10
@@ -3963,7 +3973,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 1977--1978
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1977--1978
+Underfull \hbox (badness 10000) in paragraph at lines 1980--1981
 []\TU/JameelNooriNastaleeq(2)/b/n/10 ہیں۔ اس کی تصدیق کی خاطر مجھے ثابت کرنا ہو
 گا کہ سہ تا احوال، $\OML/zplm/m/it/10 S[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 ک
 ے امتیازی سمتیات ہیں جن کا امتیازی قیمت $\OT1/ppl/m/n/10 2\U/msb/m/n/10 }[]$ \T
@@ -3971,23 +3981,23 @@ U/JameelNooriNastaleeq(2)/b/n/10 ہے، اور یک تا احوال، $\OML/zplm
 TU/JameelNooriNastaleeq(2)/b/n/10 کا وہ[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 1981.
-LaTeX Info: Redefining \sffamily on input line 1981.
-LaTeX Info: Redefining \ttfamily on input line 1981.
-LaTeX Info: Redefining \rmfamily on input line 1981.
-LaTeX Info: Redefining \sffamily on input line 1981.
-LaTeX Info: Redefining \ttfamily on input line 1981.
-LaTeX Info: Redefining \rmfamily on input line 2001.
-LaTeX Info: Redefining \sffamily on input line 2001.
-LaTeX Info: Redefining \ttfamily on input line 2001.
-LaTeX Info: Redefining \rmfamily on input line 2001.
-LaTeX Info: Redefining \sffamily on input line 2001.
-LaTeX Info: Redefining \ttfamily on input line 2001.
-LaTeX Info: Redefining \rmfamily on input line 2009.
-LaTeX Info: Redefining \sffamily on input line 2009.
-LaTeX Info: Redefining \ttfamily on input line 2009.
+LaTeX Info: Redefining \rmfamily on input line 1984.
+LaTeX Info: Redefining \sffamily on input line 1984.
+LaTeX Info: Redefining \ttfamily on input line 1984.
+LaTeX Info: Redefining \rmfamily on input line 1984.
+LaTeX Info: Redefining \sffamily on input line 1984.
+LaTeX Info: Redefining \ttfamily on input line 1984.
+LaTeX Info: Redefining \rmfamily on input line 2004.
+LaTeX Info: Redefining \sffamily on input line 2004.
+LaTeX Info: Redefining \ttfamily on input line 2004.
+LaTeX Info: Redefining \rmfamily on input line 2004.
+LaTeX Info: Redefining \sffamily on input line 2004.
+LaTeX Info: Redefining \ttfamily on input line 2004.
+LaTeX Info: Redefining \rmfamily on input line 2012.
+LaTeX Info: Redefining \sffamily on input line 2012.
+LaTeX Info: Redefining \ttfamily on input line 2012.
 
-Underfull \hbox (badness 10000) in paragraph at lines 2008--2010
+Underfull \hbox (badness 10000) in paragraph at lines 2011--2013
 []\TU/JameelNooriNastaleeq(2)/b/n/10 ہے لہٰذا $\OMS/zplm/m/n/10 j\OT1/ppl/m/n/1
 0 00\OMS/zplm/m/n/10 i$ \TU/JameelNooriNastaleeq(2)/b/n/10 یقیناً $\OML/zplm/m/
 it/10 S[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 کا امتیازی حال ہوگا جس کا امتیازی
@@ -3996,7 +4006,7 @@ it/10 S[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 کا امتیازی حال ہوگ�
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2011--2012
+Underfull \hbox (badness 10000) in paragraph at lines 2014--2015
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 ہم نے $\OT1/ppl/m/n/10 1\OT1/zplm/m/n/10
  /\OT1/ppl/m/n/10 2$ \TU/JameelNooriNastaleeq(2)/b/n/10 چکر اور $\OT1/ppl/m/n/1
 0 1\OT1/zplm/m/n/10 /\OT1/ppl/m/n/10 2$ \TU/JameelNooriNastaleeq(2)/b/n/10 چکر 
@@ -4008,7 +4018,7 @@ ppl/m/n/10 0$ \TU/JameelNooriNastaleeq(2)/b/n/10 چکر حاصل کیا، جو �
  []
 
 
-Underfull \hbox (badness 3396) in paragraph at lines 2011--2012
+Underfull \hbox (badness 3396) in paragraph at lines 2014--2015
 []\TU/JameelNooriNastaleeq(2)/b/n/10 ملائیں تب کُل چکریں $\OML/zplm/m/it/10 s$ 
 \TU/JameelNooriNastaleeq(2)/b/n/10 کیا حاصل ہونگے؟ [][] اس کا جواب[][] ہے کہ عد
 د صحیح قدم لیتے ہوئے $\OT1/zplm/m/n/10 (\OML/zplm/m/it/10 s[] \OT1/zplm/m/n/10 
@@ -4018,7 +4028,7 @@ Underfull \hbox (badness 3396) in paragraph at lines 2011--2012
  []
 
 [178]
-Underfull \hbox (badness 10000) in paragraph at lines 2014--2017
+Underfull \hbox (badness 10000) in paragraph at lines 2017--2020
 []\TU/JameelNooriNastaleeq(2)/b/n/10 صورت ہوگا جب یہ ایک دوسرے کے مخالف رخ صف ب
 ند ہوں۔) مثال کے طور پر، اگر آپ $\OT1/ppl/m/n/10 3\OT1/zplm/m/n/10 /\OT1/ppl/m/
 n/10 2$ \TU/JameelNooriNastaleeq(2)/b/n/10 چکر کے ایک ذرہ کے ساتھ $\OT1/ppl/m/n
@@ -4026,7 +4036,7 @@ n/10 2$ \TU/JameelNooriNastaleeq(2)/b/n/10 چکر کے ایک ذرہ کے سات
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2014--2017
+Underfull \hbox (badness 10000) in paragraph at lines 2017--2020
 []\TU/JameelNooriNastaleeq(2)/b/n/10 تب آپ کو $\OT1/ppl/m/n/10 7\OT1/zplm/m/n/1
 0 /\OT1/ppl/m/n/10 2$\TU/JameelNooriNastaleeq(2)/b/n/10 ، $\OT1/ppl/m/n/10 5\OT
 1/zplm/m/n/10 /\OT1/ppl/m/n/10 2$\TU/JameelNooriNastaleeq(2)/b/n/10 ، $\OT1/ppl
@@ -4038,7 +4048,7 @@ taleeq(2)/b/n/10 کُل چکر حاصل ہو سکتا ہے جو تشکیل پر 
  []
 
 
-Underfull \hbox (badness 1490) in paragraph at lines 2014--2017
+Underfull \hbox (badness 1490) in paragraph at lines 2017--2020
 []\TU/JameelNooriNastaleeq(2)/b/n/10 تب جوہر کا کُل زاویائی حرکیہ کوانٹائی عدد 
 $\OML/zplm/m/it/10 ` \OT1/zplm/m/n/10 + \OT1/ppl/m/n/10 1$\TU/JameelNooriNastal
 eeq(2)/b/n/10 ، $\OML/zplm/m/it/10 `$ \TU/JameelNooriNastaleeq(2)/b/n/10 یا $\O
@@ -4048,7 +4058,7 @@ eeq(2)/b/n/10 ہوگا ( جہاں $\OML/zplm/m/it/10 `$ \TU/JameelNooriNastaleeq
  []
 
 
-Underfull \hbox (badness 1460) in paragraph at lines 2018--2019
+Underfull \hbox (badness 1460) in paragraph at lines 2021--2022
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 ( چونکہ $\OML/zplm/m/it/10 z$ \TU/Jameel
 NooriNastaleeq(2)/b/n/10 اجزاء آپس میں جمع ہوتے ہیں، لہٰذا صرف وہ مرکب احوال جن
  کے لیے $\OML/zplm/m/it/10 m[] \OT1/zplm/m/n/10 + \OML/zplm/m/it/10 m[] \OT1/zp
@@ -4056,20 +4066,20 @@ lm/m/n/10 = \OML/zplm/m/it/10 m$ \TU/JameelNooriNastaleeq(2)/b/n/10 ہو حصہ 
 سکتے ہیں، لہٰذا) مجموعی حال[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 2022.
-LaTeX Info: Redefining \sffamily on input line 2022.
-LaTeX Info: Redefining \ttfamily on input line 2022.
-LaTeX Info: Redefining \rmfamily on input line 2022.
-LaTeX Info: Redefining \sffamily on input line 2022.
-LaTeX Info: Redefining \ttfamily on input line 2022.
-LaTeX Info: Redefining \rmfamily on input line 2024.
-LaTeX Info: Redefining \sffamily on input line 2024.
-LaTeX Info: Redefining \ttfamily on input line 2024.
-LaTeX Info: Redefining \rmfamily on input line 2024.
-LaTeX Info: Redefining \sffamily on input line 2024.
-LaTeX Info: Redefining \ttfamily on input line 2024.
+LaTeX Info: Redefining \rmfamily on input line 2025.
+LaTeX Info: Redefining \sffamily on input line 2025.
+LaTeX Info: Redefining \ttfamily on input line 2025.
+LaTeX Info: Redefining \rmfamily on input line 2025.
+LaTeX Info: Redefining \sffamily on input line 2025.
+LaTeX Info: Redefining \ttfamily on input line 2025.
+LaTeX Info: Redefining \rmfamily on input line 2027.
+LaTeX Info: Redefining \sffamily on input line 2027.
+LaTeX Info: Redefining \ttfamily on input line 2027.
+LaTeX Info: Redefining \rmfamily on input line 2027.
+LaTeX Info: Redefining \sffamily on input line 2027.
+LaTeX Info: Redefining \ttfamily on input line 2027.
 
-Underfull \hbox (badness 10000) in paragraph at lines 2027--2029
+Underfull \hbox (badness 10000) in paragraph at lines 2030--2032
 []\TU/JameelNooriNastaleeq(2)/b/n/10 بالخصوص، اگر ایک ڈبہ میں ($\OT1/ppl/m/n/10
  2$ \TU/JameelNooriNastaleeq(2)/b/n/10 چکر اور $\OT1/ppl/m/n/10 1$ \TU/JameelNo
 oriNastaleeq(2)/b/n/10 چکر کے) ساکن ذرات پائیں جاتے ہوں جن کا \TU/JameelNooriNa
@@ -4081,7 +4091,7 @@ astaleeq(2)/b/n/10 جزو $\OT1/ppl/m/n/10 0$ \TU/JameelNooriNastaleeq(2)/b/n/10
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2027--2029
+Underfull \hbox (badness 10000) in paragraph at lines 2030--2032
 []\TU/JameelNooriNastaleeq(2)/b/n/10 احتمال کے ساتھ) $\U/msb/m/n/10 }$ \TU/Jame
 elNooriNastaleeq(2)/b/n/10 یا ($\OT1/ppl/m/n/10 3\OT1/zplm/m/n/10 /\OT1/ppl/m/n
 /10 5$ \TU/JameelNooriNastaleeq(2)/b/n/10 احتمال کے ساتھ) $\OT1/ppl/m/n/10 0$ \
@@ -4092,7 +4102,7 @@ n/10 ^^@\U/msb/m/n/10 }$ \TU/JameelNooriNastaleeq(2)/b/n/10 قیمت دے سکت
  []
 
 
-Underfull \hbox (badness 6978) in paragraph at lines 2037--2039
+Underfull \hbox (badness 6978) in paragraph at lines 2040--2042
 []\TU/JameelNooriNastaleeq(2)/b/n/10 اگر آپ ایک ڈبے میں $\OT1/ppl/m/n/10 3\OT1/
 zplm/m/n/10 /\OT1/ppl/m/n/10 2$ \TU/JameelNooriNastaleeq(2)/b/n/10 چکر اور $\OT
 1/ppl/m/n/10 1$ \TU/JameelNooriNastaleeq(2)/b/n/10 چکر کے دو ذرات رکھیں اور آپ 
@@ -4102,7 +4112,7 @@ zplm/m/n/10 /\OT1/ppl/m/n/10 2$ \TU/JameelNooriNastaleeq(2)/b/n/10 چکر اور
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2037--2039
+Underfull \hbox (badness 10000) in paragraph at lines 2040--2042
 []\TU/JameelNooriNastaleeq(2)/b/n/10 ساتھ) $\OT1/ppl/m/n/10 3\OT1/zplm/m/n/10 /
 \OT1/ppl/m/n/10 2$ \TU/JameelNooriNastaleeq(2)/b/n/10 یا ( $\OT1/ppl/m/n/10 1\O
 T1/zplm/m/n/10 /\OT1/ppl/m/n/10 3$ \TU/JameelNooriNastaleeq(2)/b/n/10 احتمال کے
@@ -4113,62 +4123,62 @@ staleeq(2)/b/n/10 حاصل کر سکتے ہیں۔ اب بھی احتمالات �
  []
 
 [179]
-LaTeX Info: Redefining \rmfamily on input line 2040.
-LaTeX Info: Redefining \sffamily on input line 2040.
-LaTeX Info: Redefining \ttfamily on input line 2040.
+LaTeX Info: Redefining \rmfamily on input line 2043.
+LaTeX Info: Redefining \sffamily on input line 2043.
+LaTeX Info: Redefining \ttfamily on input line 2043.
 
-Underfull \hbox (badness 10000) in paragraph at lines 2045--2045
+Underfull \hbox (badness 10000) in paragraph at lines 2048--2048
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 جدول ۴.۹: |کلیبش و گورڈن ضریب ۔ درحقیقت 
 ہر ضریب در، جذر کی علامت کے اندر ہو گا اور منفی ضریب کی صورت میں منفی کی علامت 
 جذر کے باہر ہو گی۔[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 2049.
-LaTeX Info: Redefining \sffamily on input line 2049.
-LaTeX Info: Redefining \ttfamily on input line 2049.
+LaTeX Info: Redefining \rmfamily on input line 2052.
+LaTeX Info: Redefining \sffamily on input line 2052.
+LaTeX Info: Redefining \ttfamily on input line 2052.
 LaTeX Font Info:    Font shape `TU/JameelNooriNastaleeq(0)/m/n' will be
-(Font)              scaled to size 7.0pt on input line 2052.
-LaTeX Info: Redefining \rmfamily on input line 2729.
-LaTeX Info: Redefining \sffamily on input line 2729.
-LaTeX Info: Redefining \ttfamily on input line 2729.
+(Font)              scaled to size 7.0pt on input line 2055.
+LaTeX Info: Redefining \rmfamily on input line 2732.
+LaTeX Info: Redefining \sffamily on input line 2732.
+LaTeX Info: Redefining \ttfamily on input line 2732.
 
-\endL or \endR problem (0 missing, 1 extra) in paragraph at lines 2729--2730
+\endL or \endR problem (0 missing, 1 extra) in paragraph at lines 2732--2733
  [][][] 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2040--2732
+Underfull \hbox (badness 10000) in paragraph at lines 2043--2735
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 یہاں آپ کا کوئی قصور نہیں ہوگا اگر آپ کو
  یہ سب کچھ صوفیانہ اعداد و شمار نظر آنے لگا ہو۔ ہم اس کتاب میں کلیبش و گورڈن ضر
 یب کو زیادہ استعمال نہیں کریں[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 2737.
-LaTeX Info: Redefining \sffamily on input line 2737.
-LaTeX Info: Redefining \ttfamily on input line 2737.
 LaTeX Info: Redefining \rmfamily on input line 2740.
 LaTeX Info: Redefining \sffamily on input line 2740.
 LaTeX Info: Redefining \ttfamily on input line 2740.
-LaTeX Info: Redefining \rmfamily on input line 2742.
-LaTeX Info: Redefining \sffamily on input line 2742.
-LaTeX Info: Redefining \ttfamily on input line 2742.
-LaTeX Info: Redefining \rmfamily on input line 2746.
-LaTeX Info: Redefining \sffamily on input line 2746.
-LaTeX Info: Redefining \ttfamily on input line 2746.
-LaTeX Info: Redefining \rmfamily on input line 2746.
-LaTeX Info: Redefining \sffamily on input line 2746.
-LaTeX Info: Redefining \ttfamily on input line 2746.
-LaTeX Info: Redefining \rmfamily on input line 2746.
-LaTeX Info: Redefining \sffamily on input line 2746.
-LaTeX Info: Redefining \ttfamily on input line 2746.
-LaTeX Info: Redefining \rmfamily on input line 2746.
-LaTeX Info: Redefining \sffamily on input line 2746.
-LaTeX Info: Redefining \ttfamily on input line 2746.
-LaTeX Info: Redefining \rmfamily on input line 2746.
-LaTeX Info: Redefining \sffamily on input line 2746.
-LaTeX Info: Redefining \ttfamily on input line 2746.
+LaTeX Info: Redefining \rmfamily on input line 2743.
+LaTeX Info: Redefining \sffamily on input line 2743.
+LaTeX Info: Redefining \ttfamily on input line 2743.
+LaTeX Info: Redefining \rmfamily on input line 2745.
+LaTeX Info: Redefining \sffamily on input line 2745.
+LaTeX Info: Redefining \ttfamily on input line 2745.
+LaTeX Info: Redefining \rmfamily on input line 2749.
+LaTeX Info: Redefining \sffamily on input line 2749.
+LaTeX Info: Redefining \ttfamily on input line 2749.
+LaTeX Info: Redefining \rmfamily on input line 2749.
+LaTeX Info: Redefining \sffamily on input line 2749.
+LaTeX Info: Redefining \ttfamily on input line 2749.
+LaTeX Info: Redefining \rmfamily on input line 2749.
+LaTeX Info: Redefining \sffamily on input line 2749.
+LaTeX Info: Redefining \ttfamily on input line 2749.
+LaTeX Info: Redefining \rmfamily on input line 2749.
+LaTeX Info: Redefining \sffamily on input line 2749.
+LaTeX Info: Redefining \ttfamily on input line 2749.
+LaTeX Info: Redefining \rmfamily on input line 2749.
+LaTeX Info: Redefining \sffamily on input line 2749.
+LaTeX Info: Redefining \ttfamily on input line 2749.
 
-Underfull \hbox (badness 10000) in paragraph at lines 2744--2747
+Underfull \hbox (badness 10000) in paragraph at lines 2747--2750
 [] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۴.۳۵:  \TU/AASameerSagarNastaleeqBo
 ld(0)/m/n/10 کوارک[][][][] \TU/JameelNooriNastaleeq(2)/b/n/10 کا چکر $\OT1/ppl/
 m/n/10 1\OT1/zplm/m/n/10 /\OT1/ppl/m/n/10 2$ \TU/JameelNooriNastaleeq(2)/b/n/10
@@ -4178,7 +4188,7 @@ m/n/10 1\OT1/zplm/m/n/10 /\OT1/ppl/m/n/10 2$ \TU/JameelNooriNastaleeq(2)/b/n/10
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2744--2747
+Underfull \hbox (badness 10000) in paragraph at lines 2747--2750
 []\TU/JameelNooriNastaleeq(2)/b/n/10 درست ہوگا کہ ایک کوارک اور ایک ضد کوارک) م
 ل کر ایک  \TU/AASameerSagarNastaleeqBold(0)/m/n/10 میذان[][][][] \TU/JameelNoor
 iNastaleeq(2)/b/n/10 مرتب کرتے ہیں (مثلاً  \TU/AASameerSagarNastaleeqBold(0)/m/
@@ -4188,7 +4198,7 @@ leeqBold(0)/m/n/10 کایان[][][][]\TU/JameelNooriNastaleeq(2)/b/n/10 )۔ فر
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2757--2759
+Underfull \hbox (badness 10000) in paragraph at lines 2760--2762
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 چکر $\OT1/ppl/m/n/10 1$ \TU/JameelNooriN
 astaleeq(2)/b/n/10 کا ایک ساکن ذرہ اور چکر $\OT1/ppl/m/n/10 2$ \TU/JameelNooriN
 astaleeq(2)/b/n/10 کا ایک ساکن ذرہ اس تشکیل میں پائے جاتے ہیں کہ ان کا کُل چکر 
@@ -4199,23 +4209,23 @@ aleeq(2)/b/n/10 ہے۔ چکر $\OT1/ppl/m/n/10 2$ \TU/JameelNooriNastaleeq(2)/b/
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2759--2760
+Underfull \hbox (badness 10000) in paragraph at lines 2762--2763
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 ہائیڈروجن جوہر کے حال $\OML/zplm/m/it/10
   []$ \TU/JameelNooriNastaleeq(2)/b/n/10 میں ایک مخالف میدان الیکٹران پایا جاتا
  ہے۔ اگر آپ( پروٹان کے چکر کو شامل کیے بغیر) صرف الیکٹران کے کُل[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 2767.
-LaTeX Info: Redefining \sffamily on input line 2767.
-LaTeX Info: Redefining \ttfamily on input line 2767.
-LaTeX Info: Redefining \rmfamily on input line 2767.
-LaTeX Info: Redefining \sffamily on input line 2767.
-LaTeX Info: Redefining \ttfamily on input line 2767.
-LaTeX Info: Redefining \rmfamily on input line 2768.
-LaTeX Info: Redefining \sffamily on input line 2768.
-LaTeX Info: Redefining \ttfamily on input line 2768.
+LaTeX Info: Redefining \rmfamily on input line 2770.
+LaTeX Info: Redefining \sffamily on input line 2770.
+LaTeX Info: Redefining \ttfamily on input line 2770.
+LaTeX Info: Redefining \rmfamily on input line 2770.
+LaTeX Info: Redefining \sffamily on input line 2770.
+LaTeX Info: Redefining \ttfamily on input line 2770.
+LaTeX Info: Redefining \rmfamily on input line 2771.
+LaTeX Info: Redefining \sffamily on input line 2771.
+LaTeX Info: Redefining \ttfamily on input line 2771.
 
-Underfull \hbox (badness 6675) in paragraph at lines 2766--2769
+Underfull \hbox (badness 6675) in paragraph at lines 2769--2772
 []\TU/JameelNooriNastaleeq(2)/m/n/9 تبصرہ: \TU/JameelNooriNastaleeq(2)/b/n/10 م
 یں یہاں بتانا چاہوں گا کہ چونکہ $\OML/zplm/m/it/10 S[]$ \TU/JameelNooriNastalee
 q(2)/b/n/10 اور $\OML/zplm/m/it/10 S[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 آپس 
@@ -4224,7 +4234,7 @@ q(2)/b/n/10 اور $\OML/zplm/m/it/10 S[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 آ
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2766--2769
+Underfull \hbox (badness 10000) in paragraph at lines 2769--2772
 []\TU/JameelNooriNastaleeq(2)/b/n/10 امتیازی سمتیات ہوں۔ ہمیں $\OML/zplm/m/it/1
 0 S[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 کے امتیازی احوال تیار کرنے کی خاطر $\
 OML/zplm/m/it/10 S[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 کے امتیازی احوال کے خط
@@ -4232,7 +4242,7 @@ OML/zplm/m/it/10 S[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 کے امتیازی ا�
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2766--2769
+Underfull \hbox (badness 10000) in paragraph at lines 2769--2772
 []\TU/JameelNooriNastaleeq(2)/b/n/10 کلیبش و گورڈن ضریب یہی کچھ کرتے ہیں۔ ساتھ 
 ہی مساوات [][]۴.۱۸۷[][] []سے ہم کہہ سکتے ہیں کہ $\OML/zplm/m/it/10 S[]$ \TU/Jam
 eelNooriNastaleeq(2)/b/n/10 کے ساتھ مجموعہ $[][] \OT1/zplm/m/n/10 + [][]$ \TU/J
@@ -4240,121 +4250,121 @@ ameelNooriNastaleeq(2)/b/n/10 تعویضی ہوگا، جو[]
  []
 
 [180] [181]
-LaTeX Info: Redefining \rmfamily on input line 2771.
-LaTeX Info: Redefining \sffamily on input line 2771.
-LaTeX Info: Redefining \ttfamily on input line 2771.
-
-
-LaTeX Font Warning: Font shape `TU/JameelNooriNastaleeq(0)/b/n' undefined
-(Font)              using `TU/JameelNooriNastaleeq(0)/m/n' instead on input lin
-e 2771.
-
-LaTeX Font Info:    Font shape `TU/JameelNooriNastaleeq(0)/m/n' will be
-(Font)              scaled to size 12.0pt on input line 2771.
 LaTeX Info: Redefining \rmfamily on input line 2774.
 LaTeX Info: Redefining \sffamily on input line 2774.
 LaTeX Info: Redefining \ttfamily on input line 2774.
 
-Underfull \hbox (badness 10000) in paragraph at lines 2780--2781
+
+LaTeX Font Warning: Font shape `TU/JameelNooriNastaleeq(0)/b/n' undefined
+(Font)              using `TU/JameelNooriNastaleeq(0)/m/n' instead on input lin
+e 2774.
+
+LaTeX Font Info:    Font shape `TU/JameelNooriNastaleeq(0)/m/n' will be
+(Font)              scaled to size 12.0pt on input line 2774.
+LaTeX Info: Redefining \rmfamily on input line 2777.
+LaTeX Info: Redefining \sffamily on input line 2777.
+LaTeX Info: Redefining \ttfamily on input line 2777.
+
+Underfull \hbox (badness 10000) in paragraph at lines 2783--2784
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 کارتیسی محدد میں علیحدگی متغیرات استعمال
  کرتے ہوئے اس کو تین یک بُعدی مرتعش میں تبدیل کر کے، موخر الذکر کے بارے میں اپن
 ی معلومات استعمال[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 2789.
-LaTeX Info: Redefining \sffamily on input line 2789.
-LaTeX Info: Redefining \ttfamily on input line 2789.
-LaTeX Info: Redefining \rmfamily on input line 2789.
-LaTeX Info: Redefining \sffamily on input line 2789.
-LaTeX Info: Redefining \ttfamily on input line 2789.
+LaTeX Info: Redefining \rmfamily on input line 2792.
+LaTeX Info: Redefining \sffamily on input line 2792.
+LaTeX Info: Redefining \ttfamily on input line 2792.
+LaTeX Info: Redefining \rmfamily on input line 2792.
+LaTeX Info: Redefining \sffamily on input line 2792.
+LaTeX Info: Redefining \ttfamily on input line 2792.
 
-Underfull \hbox (badness 3148) in paragraph at lines 2787--2790
+Underfull \hbox (badness 3148) in paragraph at lines 2790--2793
 [] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۴.۳۹:  چونکہ (مساوات [][]۴.۱۸۸[][] 
 []میں دیا گیا) تین ابعادی ہارمونی مرتعش مخفیہ کروی تشاکلی ہے لہٰذا اس کی مساوات
  شروڈنگر کو کارتیسی محدد کے علاوہ[]
  []
 
 
-Underfull \hbox (badness 2318) in paragraph at lines 2787--2790
+Underfull \hbox (badness 2318) in paragraph at lines 2790--2793
 []\TU/JameelNooriNastaleeq(2)/m/n/9 کروی \TU/JameelNooriNastaleeq(2)/b/n/10 محد
 د میں بھی علیحدگی متغیرات سے حل کیا جا سکتا ہے۔ طاقتی تسلسل کی ترکیب استعمال کر
 تے ہوئے رداسی مساوات حل کریں۔ ضرائب کا کلیہ توالی حاصل[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 2794.
-LaTeX Info: Redefining \sffamily on input line 2794.
-LaTeX Info: Redefining \ttfamily on input line 2794.
-LaTeX Info: Redefining \rmfamily on input line 2798.
-LaTeX Info: Redefining \sffamily on input line 2798.
-LaTeX Info: Redefining \ttfamily on input line 2798.
-LaTeX Info: Redefining \rmfamily on input line 2805.
-LaTeX Info: Redefining \sffamily on input line 2805.
-LaTeX Info: Redefining \ttfamily on input line 2805.
-LaTeX Info: Redefining \rmfamily on input line 2812.
-LaTeX Info: Redefining \sffamily on input line 2812.
-LaTeX Info: Redefining \ttfamily on input line 2812.
-LaTeX Info: Redefining \rmfamily on input line 2812.
-LaTeX Info: Redefining \sffamily on input line 2812.
-LaTeX Info: Redefining \ttfamily on input line 2812.
+LaTeX Info: Redefining \rmfamily on input line 2797.
+LaTeX Info: Redefining \sffamily on input line 2797.
+LaTeX Info: Redefining \ttfamily on input line 2797.
+LaTeX Info: Redefining \rmfamily on input line 2801.
+LaTeX Info: Redefining \sffamily on input line 2801.
+LaTeX Info: Redefining \ttfamily on input line 2801.
+LaTeX Info: Redefining \rmfamily on input line 2808.
+LaTeX Info: Redefining \sffamily on input line 2808.
+LaTeX Info: Redefining \ttfamily on input line 2808.
+LaTeX Info: Redefining \rmfamily on input line 2815.
+LaTeX Info: Redefining \sffamily on input line 2815.
+LaTeX Info: Redefining \ttfamily on input line 2815.
+LaTeX Info: Redefining \rmfamily on input line 2815.
+LaTeX Info: Redefining \sffamily on input line 2815.
+LaTeX Info: Redefining \ttfamily on input line 2815.
 
-Underfull \hbox (badness 10000) in paragraph at lines 2810--2813
+Underfull \hbox (badness 10000) in paragraph at lines 2813--2816
 [] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۴.۴۱:  اس سوال کو صرف اس صورت میں ح
 ل کرنے کی کوشش کریں اگر آپ سمتیہ علم الاحصاء سے واقف ہوں۔ سوال [][]۱.۱۴[][] []ک
 و عمومیت دیتے[]
  []
 
 [182]
-LaTeX Info: Redefining \rmfamily on input line 2818.
-LaTeX Info: Redefining \sffamily on input line 2818.
-LaTeX Info: Redefining \ttfamily on input line 2818.
-LaTeX Info: Redefining \rmfamily on input line 2822.
-LaTeX Info: Redefining \sffamily on input line 2822.
-LaTeX Info: Redefining \ttfamily on input line 2822.
+LaTeX Info: Redefining \rmfamily on input line 2821.
+LaTeX Info: Redefining \sffamily on input line 2821.
+LaTeX Info: Redefining \ttfamily on input line 2821.
+LaTeX Info: Redefining \rmfamily on input line 2825.
+LaTeX Info: Redefining \sffamily on input line 2825.
+LaTeX Info: Redefining \ttfamily on input line 2825.
 
-Underfull \hbox (badness 10000) in paragraph at lines 2825--2828
+Underfull \hbox (badness 10000) in paragraph at lines 2828--2831
 []\TU/JameelNooriNastaleeq(2)/b/n/10 جہاں $\OML/zplm/m/it/10 V$ \TU/JameelNoori
 Nastaleeq(2)/b/n/10 ایک مقررہ حجم اور $\OML/zplm/m/it/10 S$ \TU/JameelNooriNast
 aleeq(2)/b/n/10 اس کی سرحدی سطح ہے۔ دوسرے الفاظ میں، کسی سطح سے احتمال کا اخراج
 ، اس بند حجم میں ذرہ پائے جانے کے احتمال میں[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 2841.
-LaTeX Info: Redefining \sffamily on input line 2841.
-LaTeX Info: Redefining \ttfamily on input line 2841.
-LaTeX Info: Redefining \rmfamily on input line 2841.
-LaTeX Info: Redefining \sffamily on input line 2841.
-LaTeX Info: Redefining \ttfamily on input line 2841.
-LaTeX Info: Redefining \rmfamily on input line 2848.
-LaTeX Info: Redefining \sffamily on input line 2848.
-LaTeX Info: Redefining \ttfamily on input line 2848.
+LaTeX Info: Redefining \rmfamily on input line 2844.
+LaTeX Info: Redefining \sffamily on input line 2844.
+LaTeX Info: Redefining \ttfamily on input line 2844.
+LaTeX Info: Redefining \rmfamily on input line 2844.
+LaTeX Info: Redefining \sffamily on input line 2844.
+LaTeX Info: Redefining \ttfamily on input line 2844.
+LaTeX Info: Redefining \rmfamily on input line 2851.
+LaTeX Info: Redefining \sffamily on input line 2851.
+LaTeX Info: Redefining \ttfamily on input line 2851.
 
-Underfull \hbox (badness 2980) in paragraph at lines 2848--2849
+Underfull \hbox (badness 2980) in paragraph at lines 2851--2852
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 زمینی حال میں ہائیڈروجن (مساوات [][]۴.۸۰
 [][][]) کے لیے حرکیہ فضا میں تفاعل موج تلاش کریں۔  \TU/JameelNooriNastaleeq(2)/
 m/n/9 اشارہ: \TU/JameelNooriNastaleeq(2)/b/n/10 کروی محدد استعمال کرتے ہوئے قطب
 ی محور کو $\OML/cmm/b/it/10 p$ \TU/JameelNooriNastaleeq(2)/b/n/10 کے[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 2857.
-LaTeX Info: Redefining \sffamily on input line 2857.
-LaTeX Info: Redefining \ttfamily on input line 2857.
+LaTeX Info: Redefining \rmfamily on input line 2860.
+LaTeX Info: Redefining \sffamily on input line 2860.
+LaTeX Info: Redefining \ttfamily on input line 2860.
 [183]
-LaTeX Info: Redefining \rmfamily on input line 2884.
-LaTeX Info: Redefining \sffamily on input line 2884.
-LaTeX Info: Redefining \ttfamily on input line 2884.
+LaTeX Info: Redefining \rmfamily on input line 2887.
+LaTeX Info: Redefining \sffamily on input line 2887.
+LaTeX Info: Redefining \ttfamily on input line 2887.
 
-Underfull \hbox (badness 10000) in paragraph at lines 2886--2888
+Underfull \hbox (badness 10000) in paragraph at lines 2889--2891
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 اپنے جواب کو ایک چھوٹے عدد $\OML/zplm/m/
 it/10 ^^O \OMS/zplm/m/n/10 ^^Q \OT1/ppl/m/n/10 2\OML/zplm/m/it/10 b\OT1/zplm/m/
 n/10 /\OML/zplm/m/it/10 a$ \TU/JameelNooriNastaleeq(2)/b/n/10 کے طاقتی تسلسل کے
  روپ میں لکھ کر دکھائیں کہ قلیل رتبی جزو کعبی:[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 2896.
-LaTeX Info: Redefining \sffamily on input line 2896.
-LaTeX Info: Redefining \ttfamily on input line 2896.
+LaTeX Info: Redefining \rmfamily on input line 2899.
+LaTeX Info: Redefining \sffamily on input line 2899.
+LaTeX Info: Redefining \ttfamily on input line 2899.
 
-Underfull \hbox (badness 10000) in paragraph at lines 2904--2905
+Underfull \hbox (badness 10000) in paragraph at lines 2907--2908
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 دکھائیں کے ان احوال کی $\OML/zplm/m/it/1
 0 r\OT1/zplm/m/n/10 (\OML/zplm/m/it/10 ^^[[]\OT1/zplm/m/n/10 )$ \TU/JameelNoori
 Nastaleeq(2)/b/n/10 میں ”عدم یقینیت“ $\OMS/zplm/m/n/10 h\OML/zplm/m/it/10 r\OMS
@@ -4364,7 +4374,7 @@ Nastaleeq(2)/b/n/10 میں ”عدم یقینیت“ $\OMS/zplm/m/n/10 h\OML/zpl
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2904--2905
+Underfull \hbox (badness 10000) in paragraph at lines 2907--2908
 []\TU/JameelNooriNastaleeq(2)/b/n/10 ہے ( یوں $\OML/zplm/m/it/10 n$ \TU/JameelN
 ooriNastaleeq(2)/b/n/10 کی بڑی قیمت کے لیے یہ نظام کلاسیکی نظر آنا شروع ہوتا ہے
 ، جس میں دائری مدار پہچانے جا سکتے ہیں)۔ رداسی تفاعل امواج کا خاکہ، $\OML/zplm/
@@ -4372,14 +4382,14 @@ m/it/10 n$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی[]
  []
 
 [184]
-LaTeX Info: Redefining \rmfamily on input line 2907.
-LaTeX Info: Redefining \sffamily on input line 2907.
-LaTeX Info: Redefining \ttfamily on input line 2907.
-LaTeX Info: Redefining \rmfamily on input line 2908.
-LaTeX Info: Redefining \sffamily on input line 2908.
-LaTeX Info: Redefining \ttfamily on input line 2908.
+LaTeX Info: Redefining \rmfamily on input line 2910.
+LaTeX Info: Redefining \sffamily on input line 2910.
+LaTeX Info: Redefining \ttfamily on input line 2910.
+LaTeX Info: Redefining \rmfamily on input line 2911.
+LaTeX Info: Redefining \sffamily on input line 2911.
+LaTeX Info: Redefining \ttfamily on input line 2911.
 
-Underfull \hbox (badness 10000) in paragraph at lines 2906--2910
+Underfull \hbox (badness 10000) in paragraph at lines 2909--2913
 [] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۴.۴۷: \TU/AASameerSagarNastaleeqBol
 d(0)/m/n/10 ہم مکان طیفی خطوط:[][][][] \TU/JameelNooriNastaleeq(2)/b/n/10 کلیہ 
 رڈبرگ (مساوات[][]۴.۹۳[][][]) کے تحت ابتدائی اور اختتامی احوال کے صدر کوانٹائی ا
@@ -4387,7 +4397,7 @@ d(0)/m/n/10 ہم مکان طیفی خطوط:[][][][] \TU/JameelNooriNastaleeq(2)
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2906--2910
+Underfull \hbox (badness 10000) in paragraph at lines 2909--2913
 []\TU/JameelNooriNastaleeq(2)/b/n/10 ہائیڈروجن طیف کے لکیر کا طول موج تعین کرتے
  ہیں۔ ایسی دو منفرد جوڑیاں $\OMS/zplm/m/n/10 f\OML/zplm/m/it/10 n[]\OT1/ppl/m/n
 /10 , \OML/zplm/m/it/10 n[]\OMS/zplm/m/n/10 g$ \TU/JameelNooriNastaleeq(2)/b/n/
@@ -4395,11 +4405,11 @@ Underfull \hbox (badness 10000) in paragraph at lines 2906--2910
 یک ہی قیمت دیتے ہوں، مثلاً[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 2943.
-LaTeX Info: Redefining \sffamily on input line 2943.
-LaTeX Info: Redefining \ttfamily on input line 2943.
+LaTeX Info: Redefining \rmfamily on input line 2946.
+LaTeX Info: Redefining \sffamily on input line 2946.
+LaTeX Info: Redefining \ttfamily on input line 2946.
 
-Underfull \hbox (badness 10000) in paragraph at lines 2941--2944
+Underfull \hbox (badness 10000) in paragraph at lines 2944--2947
 [] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۴.۵۰:  []فرض کریں ہم جانتے ہیں کہ $
 \OT1/ppl/m/n/10 1\OT1/zplm/m/n/10 /\OT1/ppl/m/n/10 2$ \TU/JameelNooriNastaleeq(
 2)/b/n/10 چکر کے دو ذرات یکتا تنظیم ([][]۴.۱۷۸[][][]) میں پائے جاتے ہیں۔مان لیں
@@ -4407,7 +4417,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 2941--2944
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2941--2944
+Underfull \hbox (badness 10000) in paragraph at lines 2944--2947
 []\TU/JameelNooriNastaleeq(2)/b/n/10 1 کے چکری زاویائی حرکیہ کا جزو $\OML/zplm/
 m/it/10 S[]$\TU/JameelNooriNastaleeq(2)/b/n/10 ہے۔ اسی طرح مان لیں کہ اکائی سمت
 یہ $[]$ کے رخ ذرہ 2 کے چکری زاویائی حرکیہ کا جزو $\OML/zplm/m/it/10 S[] $ \TU/J
@@ -4415,20 +4425,20 @@ ameelNooriNastaleeq(2)/b/n/10 ہے۔ درج ذیل[]
  []
 
 [185]
-LaTeX Info: Redefining \rmfamily on input line 2955.
-LaTeX Info: Redefining \sffamily on input line 2955.
-LaTeX Info: Redefining \ttfamily on input line 2955.
-LaTeX Info: Redefining \rmfamily on input line 2955.
-LaTeX Info: Redefining \sffamily on input line 2955.
-LaTeX Info: Redefining \ttfamily on input line 2955.
-LaTeX Info: Redefining \rmfamily on input line 2956.
-LaTeX Info: Redefining \sffamily on input line 2956.
-LaTeX Info: Redefining \ttfamily on input line 2956.
-LaTeX Info: Redefining \rmfamily on input line 2956.
-LaTeX Info: Redefining \sffamily on input line 2956.
-LaTeX Info: Redefining \ttfamily on input line 2956.
+LaTeX Info: Redefining \rmfamily on input line 2958.
+LaTeX Info: Redefining \sffamily on input line 2958.
+LaTeX Info: Redefining \ttfamily on input line 2958.
+LaTeX Info: Redefining \rmfamily on input line 2958.
+LaTeX Info: Redefining \sffamily on input line 2958.
+LaTeX Info: Redefining \ttfamily on input line 2958.
+LaTeX Info: Redefining \rmfamily on input line 2959.
+LaTeX Info: Redefining \sffamily on input line 2959.
+LaTeX Info: Redefining \ttfamily on input line 2959.
+LaTeX Info: Redefining \rmfamily on input line 2959.
+LaTeX Info: Redefining \sffamily on input line 2959.
+LaTeX Info: Redefining \ttfamily on input line 2959.
 
-Underfull \hbox (badness 10000) in paragraph at lines 2954--2957
+Underfull \hbox (badness 10000) in paragraph at lines 2957--2960
 []\TU/JameelNooriNastaleeq(2)/b/n/10 مساوات [][]۴.۱۷۹[][] []تا مساوات [][]۴.۱۸۲
 [][] []کی ترکیب استعمال کریں۔ اگر آپ یہ جاننے سے قاصر ہوں کہ (مثلاً) $\OML/zplm
 /m/it/10 S[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 حال $\OMS/zplm/m/n/10 j\OML/zp
@@ -4436,11 +4446,11 @@ lm/m/it/10 s[]m[]\OMS/zplm/m/n/10 i$ \TU/JameelNooriNastaleeq(2)/b/n/10 کو ک�
 کرتا ہے، تب[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 2962.
-LaTeX Info: Redefining \sffamily on input line 2962.
-LaTeX Info: Redefining \ttfamily on input line 2962.
+LaTeX Info: Redefining \rmfamily on input line 2965.
+LaTeX Info: Redefining \sffamily on input line 2965.
+LaTeX Info: Redefining \ttfamily on input line 2965.
 
-Underfull \hbox (badness 10000) in paragraph at lines 2964--2967
+Underfull \hbox (badness 10000) in paragraph at lines 2967--2970
 [] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۴.۵۲: [](ہمیشہ کی طرح $\OML/zplm/m/
 it/10 S[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی امتیازی احوال کو اساس لیتے ہوئ
 ے) $\OT1/ppl/m/n/10 3\OT1/zplm/m/n/10 /\OT1/ppl/m/n/10 2$\TU/JameelNooriNastale
@@ -4448,20 +4458,20 @@ eq(2)/b/n/10 چکر ذرہ کے لیے قالب $\OML/zplm/m/it/10 S[]$ \TU/Jame
 eq(2)/b/n/10 تلاش کریں۔ امتیازی مساوات حل[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 2969.
-LaTeX Info: Redefining \sffamily on input line 2969.
-LaTeX Info: Redefining \ttfamily on input line 2969.
-LaTeX Info: Redefining \rmfamily on input line 2969.
-LaTeX Info: Redefining \sffamily on input line 2969.
-LaTeX Info: Redefining \ttfamily on input line 2969.
-LaTeX Info: Redefining \rmfamily on input line 2969.
-LaTeX Info: Redefining \sffamily on input line 2969.
-LaTeX Info: Redefining \ttfamily on input line 2969.
-LaTeX Info: Redefining \rmfamily on input line 2969.
-LaTeX Info: Redefining \sffamily on input line 2969.
-LaTeX Info: Redefining \ttfamily on input line 2969.
+LaTeX Info: Redefining \rmfamily on input line 2972.
+LaTeX Info: Redefining \sffamily on input line 2972.
+LaTeX Info: Redefining \ttfamily on input line 2972.
+LaTeX Info: Redefining \rmfamily on input line 2972.
+LaTeX Info: Redefining \sffamily on input line 2972.
+LaTeX Info: Redefining \ttfamily on input line 2972.
+LaTeX Info: Redefining \rmfamily on input line 2972.
+LaTeX Info: Redefining \sffamily on input line 2972.
+LaTeX Info: Redefining \ttfamily on input line 2972.
+LaTeX Info: Redefining \rmfamily on input line 2972.
+LaTeX Info: Redefining \sffamily on input line 2972.
+LaTeX Info: Redefining \ttfamily on input line 2972.
 
-Underfull \hbox (badness 10000) in paragraph at lines 2967--2971
+Underfull \hbox (badness 10000) in paragraph at lines 2970--2974
 [] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۴.۵۳:  مساوات [][]۴.۱۴۵[][] []اور م
 ساوات [][]۴.۱۴۷[][] []میں $\OT1/ppl/m/n/10 1\OT1/zplm/m/n/10 /\OT1/ppl/m/n/10 2
 $ \TU/JameelNooriNastaleeq(2)/b/n/10 چکر، سوال [][]۴.۳۱[][] []میں $\OT1/ppl/m/n
@@ -4474,26 +4484,26 @@ b/n/10 چکر کے قالبوں کی بات کی[]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [186]
-LaTeX Info: Redefining \rmfamily on input line 2982.
-LaTeX Info: Redefining \sffamily on input line 2982.
-LaTeX Info: Redefining \ttfamily on input line 2982.
-LaTeX Info: Redefining \rmfamily on input line 2986.
-LaTeX Info: Redefining \sffamily on input line 2986.
-LaTeX Info: Redefining \ttfamily on input line 2986.
-LaTeX Info: Redefining \rmfamily on input line 2986.
-LaTeX Info: Redefining \sffamily on input line 2986.
-LaTeX Info: Redefining \ttfamily on input line 2986.
-LaTeX Info: Redefining \rmfamily on input line 2986.
-LaTeX Info: Redefining \sffamily on input line 2986.
-LaTeX Info: Redefining \ttfamily on input line 2986.
-LaTeX Info: Redefining \rmfamily on input line 2986.
-LaTeX Info: Redefining \sffamily on input line 2986.
-LaTeX Info: Redefining \ttfamily on input line 2986.
-LaTeX Info: Redefining \rmfamily on input line 2986.
-LaTeX Info: Redefining \sffamily on input line 2986.
-LaTeX Info: Redefining \ttfamily on input line 2986.
+LaTeX Info: Redefining \rmfamily on input line 2985.
+LaTeX Info: Redefining \sffamily on input line 2985.
+LaTeX Info: Redefining \ttfamily on input line 2985.
+LaTeX Info: Redefining \rmfamily on input line 2989.
+LaTeX Info: Redefining \sffamily on input line 2989.
+LaTeX Info: Redefining \ttfamily on input line 2989.
+LaTeX Info: Redefining \rmfamily on input line 2989.
+LaTeX Info: Redefining \sffamily on input line 2989.
+LaTeX Info: Redefining \ttfamily on input line 2989.
+LaTeX Info: Redefining \rmfamily on input line 2989.
+LaTeX Info: Redefining \sffamily on input line 2989.
+LaTeX Info: Redefining \ttfamily on input line 2989.
+LaTeX Info: Redefining \rmfamily on input line 2989.
+LaTeX Info: Redefining \sffamily on input line 2989.
+LaTeX Info: Redefining \ttfamily on input line 2989.
+LaTeX Info: Redefining \rmfamily on input line 2989.
+LaTeX Info: Redefining \sffamily on input line 2989.
+LaTeX Info: Redefining \ttfamily on input line 2989.
 
-Underfull \hbox (badness 10000) in paragraph at lines 2985--2987
+Underfull \hbox (badness 10000) in paragraph at lines 2988--2990
 []\TU/JameelNooriNastaleeq(2)/b/n/10 آپ کو جزو $\OML/zplm/m/it/10 B[]$ \TU/Jame
 elNooriNastaleeq(2)/b/n/10 تعین کرنا ہو گا (جس کی قیمت تلاش کیے بغیر میں نے ذکر
  مساوات [][]۴.۳۲[][] []میں کیا)۔ مساوات [][]۴.۱۲۰[][][]، مساوات [][]۴.۱۲۱[][][]
@@ -4501,7 +4511,7 @@ elNooriNastaleeq(2)/b/n/10 تعین کرنا ہو گا (جس کی قیمت تل�
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 2985--2987
+Underfull \hbox (badness 10000) in paragraph at lines 2988--2990
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 استعمال کرتے ہوئے $\OML/zplm/m/it/10 B[]
 $ \TU/JameelNooriNastaleeq(2)/b/n/10 کی صورت میں $\OML/zplm/m/it/10 B[]$ \TU/Ja
 meelNooriNastaleeq(2)/b/n/10 کا کلیہ توالی دریافت کریں۔ اس کو $\OML/zplm/m/it/1
@@ -4510,24 +4520,24 @@ meelNooriNastaleeq(2)/b/n/10 کا کلیہ توالی دریافت کریں۔ ا
  []
 
 [187]
-Underfull \hbox (badness 10000) in paragraph at lines 3012--3013
+Underfull \hbox (badness 10000) in paragraph at lines 3015--3016
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 آپ چکر کا $\OML/zplm/m/it/10 z$ \TU/Jame
 elNooriNastaleeq(2)/b/n/10 جزو اور منبع سے فاصلہ کی پیمائش کرتے ہیں (یاد رہے کہ
  یہ ہم آہنگ قابل مشاہدہ ہیں)۔ ایک ذرے کا رداس $\OML/zplm/m/it/10 r$ \TU/JameelN
 ooriNastaleeq(2)/b/n/10 پر اور ہم میدان ہونے کی[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 3022.
-LaTeX Info: Redefining \sffamily on input line 3022.
-LaTeX Info: Redefining \ttfamily on input line 3022.
-LaTeX Info: Redefining \rmfamily on input line 3022.
-LaTeX Info: Redefining \sffamily on input line 3022.
-LaTeX Info: Redefining \ttfamily on input line 3022.
-LaTeX Info: Redefining \rmfamily on input line 3022.
-LaTeX Info: Redefining \sffamily on input line 3022.
-LaTeX Info: Redefining \ttfamily on input line 3022.
+LaTeX Info: Redefining \rmfamily on input line 3025.
+LaTeX Info: Redefining \sffamily on input line 3025.
+LaTeX Info: Redefining \ttfamily on input line 3025.
+LaTeX Info: Redefining \rmfamily on input line 3025.
+LaTeX Info: Redefining \sffamily on input line 3025.
+LaTeX Info: Redefining \ttfamily on input line 3025.
+LaTeX Info: Redefining \rmfamily on input line 3025.
+LaTeX Info: Redefining \sffamily on input line 3025.
+LaTeX Info: Redefining \ttfamily on input line 3025.
 
-Underfull \hbox (badness 2285) in paragraph at lines 3021--3024
+Underfull \hbox (badness 2285) in paragraph at lines 3024--3027
 []\TU/JameelNooriNastaleeq(2)/b/n/10 (جہاں $\OML/zplm/m/it/10 '$ \TU/JameelNoor
 iNastaleeq(2)/b/n/10 اختیاری زاویہ ہے)۔اسی کی وجہ سے $\OML/zplm/m/it/10 L[]\OT1
 /zplm/m/n/10 /\U/msb/m/n/10 }$ \TU/JameelNooriNastaleeq(2)/b/n/10 کو $\OML/zplm
@@ -4538,7 +4548,7 @@ eqBold(0)/m/n/10 گھومنے کا پیداکار[][][][] \TU/JameelNooriNastale
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3029--3031
+Underfull \hbox (badness 10000) in paragraph at lines 3032--3034
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 محور $\OML/zplm/m/it/10 x$ \TU/JameelNoo
 riNastaleeq(2)/b/n/10 کے لحاظ سے$\OT1/ppl/m/n/10 180[]$ \TU/JameelNooriNastalee
 q(2)/b/n/10 گھومنے کو ظاہر کرنے والا $\OT1/zplm/m/n/10 (\OT1/ppl/m/n/10 2 \OMS/
@@ -4548,52 +4558,40 @@ zplm/m/n/10 ^^B \OT1/ppl/m/n/10 2\OT1/zplm/m/n/10 )$ \TU/JameelNooriNastaleeq(2
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3033--3035
+Underfull \hbox (badness 10000) in paragraph at lines 3036--3038
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 محور $\OML/zplm/m/it/10 z$ \TU/JameelNoo
 riNastaleeq(2)/b/n/10 کے لحاظ سے $\OT1/ppl/m/n/10 360[]$ \TU/JameelNooriNastale
 eq(2)/b/n/10 زاویہ گھومنے کو ظاہر کرنے والا قالب تیار کریں۔ کیا جواب آپ کی توقع
 ات کے مطابق ہے؟ ایسا نہ ہونے کی صورت میں[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 3041.
-LaTeX Info: Redefining \sffamily on input line 3041.
-LaTeX Info: Redefining \ttfamily on input line 3041.
+LaTeX Info: Redefining \rmfamily on input line 3044.
+LaTeX Info: Redefining \sffamily on input line 3044.
+LaTeX Info: Redefining \ttfamily on input line 3044.
 
-Underfull \hbox (badness 10000) in paragraph at lines 3039--3042
+Underfull \hbox (badness 10000) in paragraph at lines 3042--3045
 [] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۴.۵۷:  زاویائی حرکیہ کے بنیادی تعوی
 ضی رشتے (مساوات [][]۴.۹۹[][][]) امتیازی قیمتوں کی ( عدد صحیح قیمتوں کے ساتھ سات
 ھ) نصف عدد صحیح قیمتوں کی[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3039--3042
+Underfull \hbox (badness 10000) in paragraph at lines 3042--3045
 []\TU/JameelNooriNastaleeq(2)/b/n/10 جو نصف عددی قیمتوں کو خارج کرتی ہے۔ ہم مست
 قل $\OML/zplm/m/it/10 a$ \TU/JameelNooriNastaleeq(2)/b/n/10 جس کا بُعد لمبائی ہ
 و (مثلاً، ہائیڈروجن پر بات کرتے ہوئے رداس بوہر) لیتے ہوئے درج ذیل عاملین[]
  []
 
 [188]
-LaTeX Info: Redefining \rmfamily on input line 3060.
-LaTeX Info: Redefining \sffamily on input line 3060.
-LaTeX Info: Redefining \ttfamily on input line 3060.
+LaTeX Info: Redefining \rmfamily on input line 3063.
+LaTeX Info: Redefining \sffamily on input line 3063.
+LaTeX Info: Redefining \ttfamily on input line 3063.
 
-Underfull \hbox (badness 10000) in paragraph at lines 3059--3062
+Underfull \hbox (badness 10000) in paragraph at lines 3062--3065
 []\TU/JameelNooriNastaleeq(2)/b/n/10 الجبرائی نظریہ میں ہیملٹنی کے روپ اور باضا
 بطہ تعویضی رشتوں سے یہ اخذ کیا گیا)۔ اس کو استعمال کرتے ہوئے اخذ کریں کہ $\OML/
 zplm/m/it/10 L[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی امتیازی قیمتیں لازماً[]
 
- []
-
-LaTeX Info: Redefining \rmfamily on input line 3065.
-LaTeX Info: Redefining \sffamily on input line 3065.
-LaTeX Info: Redefining \ttfamily on input line 3065.
-
-Underfull \hbox (badness 10000) in paragraph at lines 3063--3066
-[] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۴.۵۸:  عمومی حال (مساوات [][]۴.۱۳۹[
-][][]) میں $\OT1/ppl/m/n/10 1\OT1/zplm/m/n/10 /\OT1/ppl/m/n/10 2$ \TU/JameelNoo
-riNastaleeq(2)/b/n/10 چکر کے $\OML/zplm/m/it/10 S[]$ \TU/JameelNooriNastaleeq(2
-)/b/n/10 اور $\OML/zplm/m/it/10 S[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی اقل 
-عدم یقینیت کے لیے شرط معلوم کریں ( یعنی، فقرہ[]
  []
 
 LaTeX Info: Redefining \rmfamily on input line 3068.
@@ -4601,6 +4599,18 @@ LaTeX Info: Redefining \sffamily on input line 3068.
 LaTeX Info: Redefining \ttfamily on input line 3068.
 
 Underfull \hbox (badness 10000) in paragraph at lines 3066--3069
+[] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۴.۵۸:  عمومی حال (مساوات [][]۴.۱۳۹[
+][][]) میں $\OT1/ppl/m/n/10 1\OT1/zplm/m/n/10 /\OT1/ppl/m/n/10 2$ \TU/JameelNoo
+riNastaleeq(2)/b/n/10 چکر کے $\OML/zplm/m/it/10 S[]$ \TU/JameelNooriNastaleeq(2
+)/b/n/10 اور $\OML/zplm/m/it/10 S[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 کی اقل 
+عدم یقینیت کے لیے شرط معلوم کریں ( یعنی، فقرہ[]
+ []
+
+LaTeX Info: Redefining \rmfamily on input line 3071.
+LaTeX Info: Redefining \sffamily on input line 3071.
+LaTeX Info: Redefining \ttfamily on input line 3071.
+
+Underfull \hbox (badness 10000) in paragraph at lines 3069--3072
 [] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۴.۵۹: []کلاسیکی برقی حرکیات میں ایک
  ذرہ، جس کا بار $\OML/zplm/m/it/10 q$ \TU/JameelNooriNastaleeq(2)/b/n/10 ہو اور
  جو برقی میدان $\OML/cmm/b/it/10 E$ \TU/JameelNooriNastaleeq(2)/b/n/10 اور مقنا
@@ -4608,34 +4618,34 @@ Underfull \hbox (badness 10000) in paragraph at lines 3066--3069
 ML/cmm/b/it/10 v$ \TU/JameelNooriNastaleeq(2)/b/n/10 کے ساتھ حرکت[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 3072.
-LaTeX Info: Redefining \sffamily on input line 3072.
-LaTeX Info: Redefining \ttfamily on input line 3072.
+LaTeX Info: Redefining \rmfamily on input line 3075.
+LaTeX Info: Redefining \sffamily on input line 3075.
+LaTeX Info: Redefining \ttfamily on input line 3075.
 
-Underfull \hbox (badness 10000) in paragraph at lines 3071--3073
+Underfull \hbox (badness 10000) in paragraph at lines 3074--3076
 []\TU/JameelNooriNastaleeq(2)/b/n/10 پیش کرتا ہے۔اس قوت کو کسی بھی عددیہ مخفیہ 
 توانائی تفاعل کے ڈھلوان کی صورت میں نہیں لکھا جا سکتا ہے لہٰذا مساوات شروڈنگر ا
 پنی اصلی روپ (مساوات[]
  []
 
 [189]
-LaTeX Info: Redefining \rmfamily on input line 3093.
-LaTeX Info: Redefining \sffamily on input line 3093.
-LaTeX Info: Redefining \ttfamily on input line 3093.
-LaTeX Info: Redefining \rmfamily on input line 3106.
-LaTeX Info: Redefining \sffamily on input line 3106.
-LaTeX Info: Redefining \ttfamily on input line 3106.
-LaTeX Info: Redefining \rmfamily on input line 3120.
-LaTeX Info: Redefining \sffamily on input line 3120.
-LaTeX Info: Redefining \ttfamily on input line 3120.
-LaTeX Info: Redefining \rmfamily on input line 3120.
-LaTeX Info: Redefining \sffamily on input line 3120.
-LaTeX Info: Redefining \ttfamily on input line 3120.
-LaTeX Info: Redefining \rmfamily on input line 3124.
-LaTeX Info: Redefining \sffamily on input line 3124.
-LaTeX Info: Redefining \ttfamily on input line 3124.
+LaTeX Info: Redefining \rmfamily on input line 3096.
+LaTeX Info: Redefining \sffamily on input line 3096.
+LaTeX Info: Redefining \ttfamily on input line 3096.
+LaTeX Info: Redefining \rmfamily on input line 3109.
+LaTeX Info: Redefining \sffamily on input line 3109.
+LaTeX Info: Redefining \ttfamily on input line 3109.
+LaTeX Info: Redefining \rmfamily on input line 3123.
+LaTeX Info: Redefining \sffamily on input line 3123.
+LaTeX Info: Redefining \ttfamily on input line 3123.
+LaTeX Info: Redefining \rmfamily on input line 3123.
+LaTeX Info: Redefining \sffamily on input line 3123.
+LaTeX Info: Redefining \ttfamily on input line 3123.
+LaTeX Info: Redefining \rmfamily on input line 3127.
+LaTeX Info: Redefining \sffamily on input line 3127.
+LaTeX Info: Redefining \ttfamily on input line 3127.
 
-Underfull \hbox (badness 10000) in paragraph at lines 3122--3125
+Underfull \hbox (badness 10000) in paragraph at lines 3125--3128
 [] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۴.۶۱: [][ پس منظر جاننے کی خاطر سوا
 ل [][]۴.۵۹[][] []پر نظر ڈالیں۔] کلاسیکی برقی حرکیات میں مخفیے $\OML/cmm/b/it/10
  A$ \TU/JameelNooriNastaleeq(2)/b/n/10 اور $\OML/zplm/m/it/10 '$ \TU/JameelNoor
@@ -4644,17 +4654,17 @@ taleeq(2)/m/n/9 طبی[]
  []
 
 [190]
-LaTeX Info: Redefining \rmfamily on input line 3132.
-LaTeX Info: Redefining \sffamily on input line 3132.
-LaTeX Info: Redefining \ttfamily on input line 3132.
-LaTeX Info: Redefining \rmfamily on input line 3132.
-LaTeX Info: Redefining \sffamily on input line 3132.
-LaTeX Info: Redefining \ttfamily on input line 3132.
-LaTeX Info: Redefining \rmfamily on input line 3132.
-LaTeX Info: Redefining \sffamily on input line 3132.
-LaTeX Info: Redefining \ttfamily on input line 3132.
+LaTeX Info: Redefining \rmfamily on input line 3135.
+LaTeX Info: Redefining \sffamily on input line 3135.
+LaTeX Info: Redefining \ttfamily on input line 3135.
+LaTeX Info: Redefining \rmfamily on input line 3135.
+LaTeX Info: Redefining \sffamily on input line 3135.
+LaTeX Info: Redefining \ttfamily on input line 3135.
+LaTeX Info: Redefining \rmfamily on input line 3135.
+LaTeX Info: Redefining \sffamily on input line 3135.
+LaTeX Info: Redefining \ttfamily on input line 3135.
 
-Underfull \hbox (badness 10000) in paragraph at lines 3130--3134
+Underfull \hbox (badness 10000) in paragraph at lines 3133--3137
 []\TU/JameelNooriNastaleeq(2)/b/n/10 (جہاں $\OT1/zplm/m/n/10 ^^C$ \TU/JameelNoo
 riNastaleeq(2)/b/n/10 مقام اور وقت کا ایک اختیاری حقیقی تفاعل ہے) بھی وہی میدان
  دیتے ہیں جو $\OML/zplm/m/it/10 '$ \TU/JameelNooriNastaleeq(2)/b/n/10 اور $\OML
@@ -4663,22 +4673,22 @@ riNastaleeq(2)/b/n/10 مقام اور وقت کا ایک اختیاری حقیق
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 3134--3135
+Underfull \hbox (badness 10000) in paragraph at lines 3137--3138
 [][]\TU/JameelNooriNastaleeq(2)/b/n/10 کوانٹائی میکانیات میں مخفیہ کا کردار زیا
 دہ براہ راست پایا جاتا ہے اور ہم جاننا چاہیں گے کہ آیا یہ نظریہ ماپ غیر متغیر ر
 ہتا ہے یا نہیں۔ دکھائیں کہ ماپ تبادلہ[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 3138.
-LaTeX Info: Redefining \sffamily on input line 3138.
-LaTeX Info: Redefining \ttfamily on input line 3138.
-LaTeX Info: Redefining \rmfamily on input line 3138.
-LaTeX Info: Redefining \sffamily on input line 3138.
-LaTeX Info: Redefining \ttfamily on input line 3138.
+LaTeX Info: Redefining \rmfamily on input line 3141.
+LaTeX Info: Redefining \sffamily on input line 3141.
+LaTeX Info: Redefining \ttfamily on input line 3141.
+LaTeX Info: Redefining \rmfamily on input line 3141.
+LaTeX Info: Redefining \sffamily on input line 3141.
+LaTeX Info: Redefining \ttfamily on input line 3141.
 LaTeX Font Info:    Font shape `TU/AASameerSagarNastaleeqBold(0)/m/n' will be
-(Font)              scaled to size 8.0pt on input line 3138.
+(Font)              scaled to size 8.0pt on input line 3141.
 
-Underfull \hbox (badness 10000) in paragraph at lines 3138--3138
+Underfull \hbox (badness 10000) in paragraph at lines 3141--3141
 [][][]\TU/JameelNooriNastaleeq(0)/m/n/8 یعنی $\OMS/zplm/m/n/8 h\OML/cmm/b/it/8 
 r\OMS/zplm/m/n/8 i$\TU/JameelNooriNastaleeq(0)/m/n/8 ، $[]\OMS/zplm/m/n/8 h\OML
 /cmm/b/it/8 r\OMS/zplm/m/n/8 i\OT1/zplm/m/n/8 / [] \OML/zplm/m/it/8 t$\TU/Jamee
@@ -4690,25 +4700,25 @@ t/8 p$ \TU/JameelNooriNastaleeq(0)/m/n/8 کو عامل $\OT1/zplm/m/n/8 (\U/msb/
 meelNooriNastaleeq(0)/m/n/8 ظاہر کرتا ہے) تبدیل ہو گا، تاہم جیسا ہم نے[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 3138.
-LaTeX Info: Redefining \sffamily on input line 3138.
-LaTeX Info: Redefining \ttfamily on input line 3138.
+LaTeX Info: Redefining \rmfamily on input line 3141.
+LaTeX Info: Redefining \sffamily on input line 3141.
+LaTeX Info: Redefining \ttfamily on input line 3141.
 
-Underfull \hbox (badness 10000) in paragraph at lines 3137--3139
+Underfull \hbox (badness 10000) in paragraph at lines 3140--3142
 []\TU/JameelNooriNastaleeq(2)/b/n/10 مساوات شروڈنگر ( مساوات [][]۴.۲۰۵[][][]) ک
 و مطمئن کرتا ہے۔ چونکہ $\OT1/zplm/m/n/10 ^^I$ \TU/JameelNooriNastaleeq(2)/b/n/1
 0 اور $\OT1/zplm/m/n/10 ^^I[]$ \TU/JameelNooriNastaleeq(2)/b/n/10 میں صرف ہیتی 
 جزو ضربی کا فرق پایا جاتا ہے لہٰذا یہ ایک ہی طبی حال[][] کو[]
  []
 
-LaTeX Info: Redefining \rmfamily on input line 3142.
-LaTeX Info: Redefining \sffamily on input line 3142.
-LaTeX Info: Redefining \ttfamily on input line 3142.
-LaTeX Info: Redefining \rmfamily on input line 3142.
-LaTeX Info: Redefining \sffamily on input line 3142.
-LaTeX Info: Redefining \ttfamily on input line 3142.
+LaTeX Info: Redefining \rmfamily on input line 3145.
+LaTeX Info: Redefining \sffamily on input line 3145.
+LaTeX Info: Redefining \ttfamily on input line 3145.
+LaTeX Info: Redefining \rmfamily on input line 3145.
+LaTeX Info: Redefining \sffamily on input line 3145.
+LaTeX Info: Redefining \ttfamily on input line 3145.
 
-Underfull \hbox (badness 10000) in paragraph at lines 3140--3143
+Underfull \hbox (badness 10000) in paragraph at lines 3143--3146
 [] \TU/JameelNooriNastaleeq(2)/b/n/10 سوال  ۴.۶۲:  ہائیڈروجنی جوہروں کے چند ابت
 دائی تفاعلات موج جدول [][]۴.۸[][] []میں پیش کیے گئے ہیں۔ انہیں مساوات [][]۴.۸۹[
 ][] []کی مدد سے حاصل کریں۔ آپ کو[]
